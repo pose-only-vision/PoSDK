@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_Herz-Jesus-P8_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "strecha",
+  "scene": "Herz-Jesus-P8",
+  "arm": "blind_auto",
+  "input_views": 8,
+  "registered_views": 8,
+  "raw_keypoints_total": 217958,
+  "raw_keypoints_mean_per_view": 27244.75,
+  "candidate_pairs": 28,
+  "verified_pairs": 28,
+  "rotation_graph_edges": 28,
+  "raw_total_matches": 90573,
+  "init_tracks_total": 27334,
+  "init_two_view_tracks": 13233,
+  "init_multiview_tracks": 14101,
+  "init_observations_total": 83850,
+  "tracks_total": 26819,
+  "two_view_tracks": 12996,
+  "multiview_tracks": 13823,
+  "observations_total": 82437,
+  "track_length_mean": 3.0738,
+  "har_source_tracks": 26819,
+  "triangulated_points_3d": 23644,
+  "view_breakdown": {
+    "input_views": 8,
+    "c_plus_r_views": 8,
+    "core_views": 8,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 8,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

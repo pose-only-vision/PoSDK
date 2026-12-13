@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Piazza_del_Popolo_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Piazza_del_Popolo",
+  "arm": "glomap_optk",
+  "input_views": 2251,
+  "registered_views": 1176,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 142772,
+  "verified_pairs": 23854,
+  "init_tracks_total": 347837,
+  "tracks_total": 119851,
+  "two_view_tracks": null,
+  "multiview_tracks": 119851,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 119851
+}

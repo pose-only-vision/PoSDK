@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Ellis_Island_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Ellis_Island",
+  "arm": "glomap_optk",
+  "input_views": 2587,
+  "registered_views": 1057,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 135019,
+  "verified_pairs": 35315,
+  "init_tracks_total": 426796,
+  "tracks_total": 156355,
+  "two_view_tracks": null,
+  "multiview_tracks": 156355,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 156355
+}

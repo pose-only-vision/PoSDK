@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_barcelona_cath_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "barcelona_cath",
+  "arm": "blind_auto",
+  "input_views": 177,
+  "registered_views": 177,
+  "raw_keypoints_total": 1724304,
+  "raw_keypoints_mean_per_view": 9741.83,
+  "candidate_pairs": 9632,
+  "verified_pairs": 4417,
+  "rotation_graph_edges": 4413,
+  "raw_total_matches": 4897468,
+  "init_tracks_total": 150443,
+  "init_two_view_tracks": 55622,
+  "init_multiview_tracks": 94821,
+  "init_observations_total": 1105249,
+  "tracks_total": 139413,
+  "two_view_tracks": 48426,
+  "multiview_tracks": 90987,
+  "observations_total": 1040587,
+  "track_length_mean": 7.4641,
+  "har_source_tracks": 139476,
+  "triangulated_points_3d": 119940,
+  "view_breakdown": {
+    "input_views": 177,
+    "c_plus_r_views": 177,
+    "core_views": 177,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 177,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_linkoping_dkyrka_glomap_optk",
+  "dataset": "lund",
+  "scene": "linkoping_dkyrka",
+  "arm": "glomap_optk",
+  "input_views": 537,
+  "registered_views": 537,
+  "raw_keypoints_total": 6822240,
+  "raw_keypoints_mean_per_view": 12704.36,
+  "candidate_pairs": 34663,
+  "verified_pairs": 16094,
+  "init_tracks_total": 610913,
+  "tracks_total": 352268,
+  "two_view_tracks": null,
+  "multiview_tracks": 352268,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 352268
+}

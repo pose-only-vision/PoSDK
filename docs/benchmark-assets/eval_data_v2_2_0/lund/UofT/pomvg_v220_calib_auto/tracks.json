@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_UofT_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "UofT",
+  "arm": "auto",
+  "input_views": 77,
+  "registered_views": 77,
+  "raw_keypoints_total": 513514,
+  "raw_keypoints_mean_per_view": 6669.01,
+  "candidate_pairs": 2926,
+  "verified_pairs": 2655,
+  "rotation_graph_edges": 2655,
+  "raw_total_matches": 2283310,
+  "init_tracks_total": 36235,
+  "init_two_view_tracks": 11484,
+  "init_multiview_tracks": 24751,
+  "init_observations_total": 324718,
+  "tracks_total": 33909,
+  "two_view_tracks": 10247,
+  "multiview_tracks": 23662,
+  "observations_total": 299137,
+  "track_length_mean": 8.8218,
+  "har_source_tracks": 33944,
+  "triangulated_points_3d": 28713,
+  "view_breakdown": {
+    "input_views": 77,
+    "c_plus_r_views": 77,
+    "core_views": 77,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 77,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

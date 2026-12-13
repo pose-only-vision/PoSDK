@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_orebro_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "orebro",
+  "arm": "blind_auto",
+  "input_views": 761,
+  "registered_views": 761,
+  "raw_keypoints_total": 6604537,
+  "raw_keypoints_mean_per_view": 8678.76,
+  "candidate_pairs": 41446,
+  "verified_pairs": 37125,
+  "rotation_graph_edges": 36947,
+  "raw_total_matches": 57943734,
+  "init_tracks_total": 357566,
+  "init_two_view_tracks": 125501,
+  "init_multiview_tracks": 232065,
+  "init_observations_total": 4692326,
+  "tracks_total": 303963,
+  "two_view_tracks": 82721,
+  "multiview_tracks": 221242,
+  "observations_total": 4280696,
+  "track_length_mean": 14.083,
+  "har_source_tracks": 304958,
+  "triangulated_points_3d": 241335,
+  "view_breakdown": {
+    "input_views": 761,
+    "c_plus_r_views": 761,
+    "core_views": 759,
+    "pose_recoverable_views": 2,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 761,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

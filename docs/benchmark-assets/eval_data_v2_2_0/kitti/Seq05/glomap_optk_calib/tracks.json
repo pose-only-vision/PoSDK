@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "kitti_Seq05_glomap_optk",
+  "dataset": "kitti",
+  "scene": "Seq05",
+  "arm": "glomap_optk",
+  "input_views": 5522,
+  "registered_views": 5522,
+  "raw_keypoints_total": 28315398,
+  "raw_keypoints_mean_per_view": 5127.74,
+  "candidate_pairs": 346194,
+  "verified_pairs": 256517,
+  "init_tracks_total": 2558365,
+  "tracks_total": 1243604,
+  "two_view_tracks": null,
+  "multiview_tracks": 1243604,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 1243604
+}

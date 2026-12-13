@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_facade_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "facade",
+  "arm": "calib_auto",
+  "input_views": 76,
+  "registered_views": 76,
+  "raw_keypoints_total": 2280000,
+  "raw_keypoints_mean_per_view": 30000.0,
+  "candidate_pairs": 2842,
+  "verified_pairs": 1333,
+  "rotation_graph_edges": 1305,
+  "raw_total_matches": 2043525,
+  "init_tracks_total": 200428,
+  "init_two_view_tracks": 91813,
+  "init_multiview_tracks": 108615,
+  "init_observations_total": 884842,
+  "tracks_total": 192704,
+  "two_view_tracks": 90894,
+  "multiview_tracks": 101810,
+  "observations_total": 806841,
+  "track_length_mean": 4.1869,
+  "har_source_tracks": 192814,
+  "triangulated_points_3d": 170661,
+  "view_breakdown": {
+    "input_views": 76,
+    "c_plus_r_views": 76,
+    "core_views": 76,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 76,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

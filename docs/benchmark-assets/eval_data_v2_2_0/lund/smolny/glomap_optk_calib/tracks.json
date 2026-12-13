@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_smolny_glomap_optk",
+  "dataset": "lund",
+  "scene": "smolny",
+  "arm": "glomap_optk",
+  "input_views": 131,
+  "registered_views": 131,
+  "raw_keypoints_total": 1824639,
+  "raw_keypoints_mean_per_view": 13928.54,
+  "candidate_pairs": 7201,
+  "verified_pairs": 7201,
+  "init_tracks_total": 153478,
+  "tracks_total": 83851,
+  "two_view_tracks": null,
+  "multiview_tracks": 83851,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 83851
+}

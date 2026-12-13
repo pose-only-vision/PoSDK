@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_bonsai_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "bonsai",
+  "arm": "glomap_optk",
+  "input_views": 292,
+  "registered_views": 292,
+  "raw_keypoints_total": 3466924,
+  "raw_keypoints_mean_per_view": 11873.03,
+  "candidate_pairs": 17125,
+  "verified_pairs": 13567,
+  "init_tracks_total": 348544,
+  "tracks_total": 232261,
+  "two_view_tracks": null,
+  "multiview_tracks": 232261,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 232261
+}

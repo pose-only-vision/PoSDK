@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_bridge_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d_test",
+  "scene": "bridge",
+  "arm": "calib_auto",
+  "input_views": 110,
+  "registered_views": 110,
+  "raw_keypoints_total": 3210271,
+  "raw_keypoints_mean_per_view": 29184.28,
+  "candidate_pairs": 5598,
+  "verified_pairs": 1211,
+  "rotation_graph_edges": 1165,
+  "raw_total_matches": 958267,
+  "init_tracks_total": 297063,
+  "init_two_view_tracks": 181846,
+  "init_multiview_tracks": 115217,
+  "init_observations_total": 881895,
+  "tracks_total": 268595,
+  "two_view_tracks": 171850,
+  "multiview_tracks": 96745,
+  "observations_total": 750818,
+  "track_length_mean": 2.7954,
+  "har_source_tracks": 268713,
+  "triangulated_points_3d": 236659,
+  "view_breakdown": {
+    "input_views": 110,
+    "c_plus_r_views": 110,
+    "core_views": 110,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 110,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

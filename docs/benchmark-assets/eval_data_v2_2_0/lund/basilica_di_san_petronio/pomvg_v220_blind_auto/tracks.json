@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_basilica_di_san_petronio_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "basilica_di_san_petronio",
+  "arm": "blind_auto",
+  "input_views": 334,
+  "registered_views": 334,
+  "raw_keypoints_total": 2166735,
+  "raw_keypoints_mean_per_view": 6487.23,
+  "candidate_pairs": 18180,
+  "verified_pairs": 15956,
+  "rotation_graph_edges": 15918,
+  "raw_total_matches": 19771038,
+  "init_tracks_total": 131561,
+  "init_two_view_tracks": 38415,
+  "init_multiview_tracks": 93146,
+  "init_observations_total": 1676336,
+  "tracks_total": 124478,
+  "two_view_tracks": 32025,
+  "multiview_tracks": 92453,
+  "observations_total": 1562907,
+  "track_length_mean": 12.5557,
+  "har_source_tracks": 124763,
+  "triangulated_points_3d": 95915,
+  "view_breakdown": {
+    "input_views": 334,
+    "c_plus_r_views": 334,
+    "core_views": 334,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 334,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

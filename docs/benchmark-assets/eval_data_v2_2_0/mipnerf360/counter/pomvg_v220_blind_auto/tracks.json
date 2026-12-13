@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_counter_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "counter",
+  "arm": "blind_auto",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 1160573,
+  "raw_keypoints_mean_per_view": 4835.72,
+  "candidate_pairs": 12605,
+  "verified_pairs": 2596,
+  "rotation_graph_edges": 2596,
+  "raw_total_matches": 1361868,
+  "init_tracks_total": 130454,
+  "init_two_view_tracks": 54894,
+  "init_multiview_tracks": 75560,
+  "init_observations_total": 613292,
+  "tracks_total": 114659,
+  "two_view_tracks": 52982,
+  "multiview_tracks": 61677,
+  "observations_total": 502722,
+  "track_length_mean": 4.3845,
+  "har_source_tracks": 114787,
+  "triangulated_points_3d": 92278,
+  "view_breakdown": {
+    "input_views": 240,
+    "c_plus_r_views": 240,
+    "core_views": 240,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 240,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Trafalgar_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Trafalgar",
+  "arm": "auto",
+  "input_views": 15685,
+  "registered_views": 6045,
+  "raw_keypoints_total": 138376396,
+  "raw_keypoints_mean_per_view": 8822.21,
+  "candidate_pairs": 1195641,
+  "verified_pairs": 118221,
+  "rotation_graph_edges": 100408,
+  "raw_total_matches": 44982593,
+  "init_tracks_total": 5904617,
+  "init_two_view_tracks": 3871129,
+  "init_multiview_tracks": 2033488,
+  "init_observations_total": 26676320,
+  "tracks_total": 1157127,
+  "two_view_tracks": 748910,
+  "multiview_tracks": 408217,
+  "observations_total": 5619028,
+  "track_length_mean": 4.856,
+  "har_source_tracks": 1235373,
+  "triangulated_points_3d": 668095,
+  "view_breakdown": {
+    "input_views": 15685,
+    "c_plus_r_views": 6045,
+    "core_views": 5302,
+    "pose_recoverable_views": 743,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 6045,
+    "unregistered_views": 9640
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

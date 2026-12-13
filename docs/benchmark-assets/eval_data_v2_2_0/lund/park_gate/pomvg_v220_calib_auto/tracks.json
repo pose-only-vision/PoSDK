@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_park_gate_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "park_gate",
+  "arm": "auto",
+  "input_views": 34,
+  "registered_views": 34,
+  "raw_keypoints_total": 366044,
+  "raw_keypoints_mean_per_view": 10766.0,
+  "candidate_pairs": 561,
+  "verified_pairs": 561,
+  "rotation_graph_edges": 560,
+  "raw_total_matches": 740293,
+  "init_tracks_total": 25108,
+  "init_two_view_tracks": 11011,
+  "init_multiview_tracks": 14097,
+  "init_observations_total": 144889,
+  "tracks_total": 23771,
+  "two_view_tracks": 10155,
+  "multiview_tracks": 13616,
+  "observations_total": 140213,
+  "track_length_mean": 5.8985,
+  "har_source_tracks": 23775,
+  "triangulated_points_3d": 18058,
+  "view_breakdown": {
+    "input_views": 34,
+    "c_plus_r_views": 34,
+    "core_views": 34,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 34,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

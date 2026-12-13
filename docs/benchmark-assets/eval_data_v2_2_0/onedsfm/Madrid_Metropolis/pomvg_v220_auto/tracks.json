@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Madrid_Metropolis_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Madrid_Metropolis",
+  "arm": "auto",
+  "input_views": 1344,
+  "registered_views": 372,
+  "raw_keypoints_total": 15966547,
+  "raw_keypoints_mean_per_view": 11879.87,
+  "candidate_pairs": 106301,
+  "verified_pairs": 10801,
+  "rotation_graph_edges": 6292,
+  "raw_total_matches": 3677079,
+  "init_tracks_total": 818128,
+  "init_two_view_tracks": 542005,
+  "init_multiview_tracks": 276123,
+  "init_observations_total": 3029266,
+  "tracks_total": 167261,
+  "two_view_tracks": 104155,
+  "multiview_tracks": 63106,
+  "observations_total": 643149,
+  "track_length_mean": 3.8452,
+  "har_source_tracks": 170248,
+  "triangulated_points_3d": 80437,
+  "view_breakdown": {
+    "input_views": 1344,
+    "c_plus_r_views": 372,
+    "core_views": 355,
+    "pose_recoverable_views": 17,
+    "scale_unobservable_views": 0,
+    "attractive_views": 957,
+    "accounted_views": 1329,
+    "unregistered_views": 15
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

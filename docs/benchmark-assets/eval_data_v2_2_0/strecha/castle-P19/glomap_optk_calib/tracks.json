@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_castle-P19_glomap_optk",
+  "dataset": "strecha",
+  "scene": "castle-P19",
+  "arm": "glomap_optk",
+  "input_views": 19,
+  "registered_views": 19,
+  "raw_keypoints_total": 203019,
+  "raw_keypoints_mean_per_view": 10685.21,
+  "candidate_pairs": 171,
+  "verified_pairs": 153,
+  "init_tracks_total": 22771,
+  "tracks_total": 12530,
+  "two_view_tracks": null,
+  "multiview_tracks": 12530,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 12530
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_observatory_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d_test",
+  "scene": "observatory",
+  "arm": "blind_auto",
+  "input_views": 27,
+  "registered_views": 27,
+  "raw_keypoints_total": 777277,
+  "raw_keypoints_mean_per_view": 28788.04,
+  "candidate_pairs": 351,
+  "verified_pairs": 333,
+  "rotation_graph_edges": 333,
+  "raw_total_matches": 756221,
+  "init_tracks_total": 70879,
+  "init_two_view_tracks": 32042,
+  "init_multiview_tracks": 38837,
+  "init_observations_total": 304880,
+  "tracks_total": 67682,
+  "two_view_tracks": 30461,
+  "multiview_tracks": 37221,
+  "observations_total": 290215,
+  "track_length_mean": 4.2879,
+  "har_source_tracks": 67722,
+  "triangulated_points_3d": 53153,
+  "view_breakdown": {
+    "input_views": 27,
+    "c_plus_r_views": 27,
+    "core_views": 27,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 27,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

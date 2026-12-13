@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_boulders_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d_test",
+  "scene": "boulders",
+  "arm": "blind_auto",
+  "input_views": 26,
+  "registered_views": 26,
+  "raw_keypoints_total": 778720,
+  "raw_keypoints_mean_per_view": 29950.77,
+  "candidate_pairs": 325,
+  "verified_pairs": 177,
+  "rotation_graph_edges": 171,
+  "raw_total_matches": 187597,
+  "init_tracks_total": 54532,
+  "init_two_view_tracks": 32695,
+  "init_multiview_tracks": 21837,
+  "init_observations_total": 158849,
+  "tracks_total": 51427,
+  "two_view_tracks": 30822,
+  "multiview_tracks": 20605,
+  "observations_total": 149336,
+  "track_length_mean": 2.9038,
+  "har_source_tracks": 51438,
+  "triangulated_points_3d": 27434,
+  "view_breakdown": {
+    "input_views": 26,
+    "c_plus_r_views": 26,
+    "core_views": 26,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 26,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

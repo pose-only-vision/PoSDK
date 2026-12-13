@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_Herz-Jesus-P8_glomap_optk",
+  "dataset": "strecha",
+  "scene": "Herz-Jesus-P8",
+  "arm": "glomap_optk",
+  "input_views": 8,
+  "registered_views": 8,
+  "raw_keypoints_total": 96226,
+  "raw_keypoints_mean_per_view": 12028.25,
+  "candidate_pairs": 28,
+  "verified_pairs": 28,
+  "init_tracks_total": 12877,
+  "tracks_total": 7253,
+  "two_view_tracks": null,
+  "multiview_tracks": 7253,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 7253
+}

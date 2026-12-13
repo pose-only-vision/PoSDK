@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_kitchen_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "kitchen",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 274479,
+  "raw_keypoints_mean_per_view": 1829.86,
+  "candidate_pairs": 8868,
+  "verified_pairs": 1597,
+  "rotation_graph_edges": 1498,
+  "raw_total_matches": 402421,
+  "init_tracks_total": 29486,
+  "init_two_view_tracks": 11585,
+  "init_multiview_tracks": 17901,
+  "init_observations_total": 161827,
+  "tracks_total": 28763,
+  "two_view_tracks": 12089,
+  "multiview_tracks": 16674,
+  "observations_total": 136042,
+  "track_length_mean": 4.7298,
+  "har_source_tracks": 28820,
+  "triangulated_points_3d": 23333,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

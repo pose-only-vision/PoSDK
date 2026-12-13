@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_courtyard_glomap_optk",
+  "dataset": "eth3d",
+  "scene": "courtyard",
+  "arm": "glomap_optk",
+  "input_views": 38,
+  "registered_views": 38,
+  "raw_keypoints_total": 451938,
+  "raw_keypoints_mean_per_view": 11893.11,
+  "candidate_pairs": 703,
+  "verified_pairs": 427,
+  "init_tracks_total": 46283,
+  "tracks_total": 25126,
+  "two_view_tracks": null,
+  "multiview_tracks": 25126,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 25126
+}

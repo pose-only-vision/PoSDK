@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_courtyard_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "courtyard",
+  "arm": "calib_auto",
+  "input_views": 38,
+  "registered_views": 38,
+  "raw_keypoints_total": 1118894,
+  "raw_keypoints_mean_per_view": 29444.58,
+  "candidate_pairs": 694,
+  "verified_pairs": 346,
+  "rotation_graph_edges": 310,
+  "raw_total_matches": 391509,
+  "init_tracks_total": 94750,
+  "init_two_view_tracks": 53756,
+  "init_multiview_tracks": 40994,
+  "init_observations_total": 296905,
+  "tracks_total": 85975,
+  "two_view_tracks": 50423,
+  "multiview_tracks": 35552,
+  "observations_total": 261702,
+  "track_length_mean": 3.0439,
+  "har_source_tracks": 85999,
+  "triangulated_points_3d": 75948,
+  "view_breakdown": {
+    "input_views": 38,
+    "c_plus_r_views": 38,
+    "core_views": 38,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 38,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

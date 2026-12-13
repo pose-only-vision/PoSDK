@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_St_Erik_glomap_optk",
+  "dataset": "lund",
+  "scene": "St_Erik",
+  "arm": "glomap_optk",
+  "input_views": 47,
+  "registered_views": 46,
+  "raw_keypoints_total": 528075,
+  "raw_keypoints_mean_per_view": 11235.64,
+  "candidate_pairs": 979,
+  "verified_pairs": 657,
+  "init_tracks_total": 50068,
+  "tracks_total": 25134,
+  "two_view_tracks": null,
+  "multiview_tracks": 25134,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 25134
+}

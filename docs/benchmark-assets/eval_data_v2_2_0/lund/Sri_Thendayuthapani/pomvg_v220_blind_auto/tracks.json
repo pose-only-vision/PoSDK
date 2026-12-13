@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Sri_Thendayuthapani_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Sri_Thendayuthapani",
+  "arm": "blind_auto",
+  "input_views": 98,
+  "registered_views": 98,
+  "raw_keypoints_total": 826505,
+  "raw_keypoints_mean_per_view": 8433.72,
+  "candidate_pairs": 4753,
+  "verified_pairs": 2724,
+  "rotation_graph_edges": 2724,
+  "raw_total_matches": 2270479,
+  "init_tracks_total": 77033,
+  "init_two_view_tracks": 41272,
+  "init_multiview_tracks": 35761,
+  "init_observations_total": 440945,
+  "tracks_total": 63912,
+  "two_view_tracks": 32893,
+  "multiview_tracks": 31019,
+  "observations_total": 377768,
+  "track_length_mean": 5.9108,
+  "har_source_tracks": 63935,
+  "triangulated_points_3d": 35650,
+  "view_breakdown": {
+    "input_views": 98,
+    "c_plus_r_views": 98,
+    "core_views": 98,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 98,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

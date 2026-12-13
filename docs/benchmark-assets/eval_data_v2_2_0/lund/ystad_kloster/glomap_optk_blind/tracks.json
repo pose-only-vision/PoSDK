@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_ystad_kloster_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "ystad_kloster",
+  "arm": "glomap_optk_blind",
+  "input_views": 290,
+  "registered_views": 290,
+  "raw_keypoints_total": 3689686,
+  "raw_keypoints_mean_per_view": 12723.06,
+  "candidate_pairs": 17708,
+  "verified_pairs": 12621,
+  "init_tracks_total": 390550,
+  "tracks_total": 213924,
+  "two_view_tracks": null,
+  "multiview_tracks": 213924,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 213924
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-05-20-bodleian-library-02_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "oxford_spires",
+  "scene": "2024-05-20-bodleian-library-02",
+  "arm": "calib_auto",
+  "input_views": 150,
+  "registered_views": 83,
+  "raw_keypoints_total": 825000,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 8520,
+  "verified_pairs": 492,
+  "rotation_graph_edges": 323,
+  "raw_total_matches": 295416,
+  "init_tracks_total": 46808,
+  "init_two_view_tracks": 25736,
+  "init_multiview_tracks": 21072,
+  "init_observations_total": 202788,
+  "tracks_total": 24913,
+  "two_view_tracks": 25736,
+  "multiview_tracks": 21072,
+  "observations_total": 202788,
+  "track_length_mean": 8.1398,
+  "har_source_tracks": 24913,
+  "triangulated_points_3d": 12701,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 83,
+    "core_views": 83,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 67,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

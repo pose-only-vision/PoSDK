@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Roman_Forum_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Roman_Forum",
+  "arm": "auto",
+  "input_views": 2364,
+  "registered_views": 1319,
+  "raw_keypoints_total": 44317746,
+  "raw_keypoints_mean_per_view": 18746.93,
+  "candidate_pairs": 177605,
+  "verified_pairs": 35426,
+  "rotation_graph_edges": 29549,
+  "raw_total_matches": 12768618,
+  "init_tracks_total": 2294468,
+  "init_two_view_tracks": 1485993,
+  "init_multiview_tracks": 808475,
+  "init_observations_total": 8644028,
+  "tracks_total": 876312,
+  "two_view_tracks": 537589,
+  "multiview_tracks": 338723,
+  "observations_total": 3848573,
+  "track_length_mean": 4.3918,
+  "har_source_tracks": 891991,
+  "triangulated_points_3d": 615000,
+  "view_breakdown": {
+    "input_views": 2364,
+    "c_plus_r_views": 1319,
+    "core_views": 1233,
+    "pose_recoverable_views": 86,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 1319,
+    "unregistered_views": 1045
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

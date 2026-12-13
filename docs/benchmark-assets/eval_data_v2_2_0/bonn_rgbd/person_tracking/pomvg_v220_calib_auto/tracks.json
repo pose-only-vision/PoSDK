@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_person_tracking_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "bonn_rgbd",
+  "scene": "person_tracking",
+  "arm": "calib_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 150792,
+  "raw_keypoints_mean_per_view": 3350.93,
+  "candidate_pairs": 990,
+  "verified_pairs": 450,
+  "rotation_graph_edges": 392,
+  "raw_total_matches": 75047,
+  "init_tracks_total": 13830,
+  "init_two_view_tracks": 6675,
+  "init_multiview_tracks": 7155,
+  "init_observations_total": 52311,
+  "tracks_total": 12261,
+  "two_view_tracks": 6129,
+  "multiview_tracks": 6132,
+  "observations_total": 44211,
+  "track_length_mean": 3.6058,
+  "har_source_tracks": 12267,
+  "triangulated_points_3d": 4312,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

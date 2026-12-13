@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_doge_palace_staircase2_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "doge_palace_staircase2",
+  "arm": "glomap_optk_blind",
+  "input_views": 22,
+  "registered_views": 22,
+  "raw_keypoints_total": 254024,
+  "raw_keypoints_mean_per_view": 11546.55,
+  "candidate_pairs": 231,
+  "verified_pairs": 231,
+  "init_tracks_total": 32664,
+  "tracks_total": 18261,
+  "two_view_tracks": null,
+  "multiview_tracks": 18261,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 18261
+}
