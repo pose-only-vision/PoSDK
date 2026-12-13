@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_bicycle_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "bicycle",
+  "arm": "calib_auto",
+  "input_views": 194,
+  "registered_views": 193,
+  "raw_keypoints_total": 1067000,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 10309,
+  "verified_pairs": 1219,
+  "rotation_graph_edges": 1219,
+  "raw_total_matches": 463286,
+  "init_tracks_total": 76446,
+  "init_two_view_tracks": 39536,
+  "init_multiview_tracks": 36910,
+  "init_observations_total": 309651,
+  "tracks_total": 66125,
+  "two_view_tracks": 37539,
+  "multiview_tracks": 28586,
+  "observations_total": 237160,
+  "track_length_mean": 3.5865,
+  "har_source_tracks": 66186,
+  "triangulated_points_3d": 51892,
+  "view_breakdown": {
+    "input_views": 194,
+    "c_plus_r_views": 193,
+    "core_views": 193,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 1,
+    "accounted_views": 194,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

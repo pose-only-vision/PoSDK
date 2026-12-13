@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_doge_palace_staircase1_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "doge_palace_staircase1",
+  "arm": "auto",
+  "input_views": 10,
+  "registered_views": 10,
+  "raw_keypoints_total": 130407,
+  "raw_keypoints_mean_per_view": 13040.7,
+  "candidate_pairs": 45,
+  "verified_pairs": 45,
+  "rotation_graph_edges": 45,
+  "raw_total_matches": 184001,
+  "init_tracks_total": 19083,
+  "init_two_view_tracks": 6122,
+  "init_multiview_tracks": 12961,
+  "init_observations_total": 82860,
+  "tracks_total": 18615,
+  "two_view_tracks": 5875,
+  "multiview_tracks": 12740,
+  "observations_total": 81676,
+  "track_length_mean": 4.3876,
+  "har_source_tracks": 18616,
+  "triangulated_points_3d": 14884,
+  "view_breakdown": {
+    "input_views": 10,
+    "c_plus_r_views": 10,
+    "core_views": 10,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 10,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

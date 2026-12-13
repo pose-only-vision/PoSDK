@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_relief_2_glomap_optk_blind",
+  "dataset": "eth3d",
+  "scene": "relief_2",
+  "arm": "glomap_optk_blind",
+  "input_views": 31,
+  "registered_views": 31,
+  "raw_keypoints_total": 406055,
+  "raw_keypoints_mean_per_view": 13098.55,
+  "candidate_pairs": 446,
+  "verified_pairs": 322,
+  "init_tracks_total": 39091,
+  "tracks_total": 21968,
+  "two_view_tracks": null,
+  "multiview_tracks": 21968,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 21968
+}

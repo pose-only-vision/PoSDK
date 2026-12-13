@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Gendarmenmarkt_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Gendarmenmarkt",
+  "arm": "auto",
+  "input_views": 1463,
+  "registered_views": 840,
+  "raw_keypoints_total": 19835099,
+  "raw_keypoints_mean_per_view": 13557.83,
+  "candidate_pairs": 114965,
+  "verified_pairs": 23932,
+  "rotation_graph_edges": 19144,
+  "raw_total_matches": 6847962,
+  "init_tracks_total": 1167833,
+  "init_two_view_tracks": 713167,
+  "init_multiview_tracks": 454666,
+  "init_observations_total": 4721767,
+  "tracks_total": 411434,
+  "two_view_tracks": 256300,
+  "multiview_tracks": 155134,
+  "observations_total": 1558589,
+  "track_length_mean": 3.7882,
+  "har_source_tracks": 421793,
+  "triangulated_points_3d": 257443,
+  "view_breakdown": {
+    "input_views": 1463,
+    "c_plus_r_views": 840,
+    "core_views": 818,
+    "pose_recoverable_views": 22,
+    "scale_unobservable_views": 0,
+    "attractive_views": 552,
+    "accounted_views": 1392,
+    "unregistered_views": 71
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

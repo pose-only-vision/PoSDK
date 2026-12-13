@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_grey_white_room_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "grey_white_room",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 195616,
+  "raw_keypoints_mean_per_view": 1304.11,
+  "candidate_pairs": 8548,
+  "verified_pairs": 2061,
+  "rotation_graph_edges": 1843,
+  "raw_total_matches": 384450,
+  "init_tracks_total": 19112,
+  "init_two_view_tracks": 6825,
+  "init_multiview_tracks": 12287,
+  "init_observations_total": 124498,
+  "tracks_total": 18857,
+  "two_view_tracks": 7340,
+  "multiview_tracks": 11517,
+  "observations_total": 96981,
+  "track_length_mean": 5.143,
+  "har_source_tracks": 18886,
+  "triangulated_points_3d": 11161,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

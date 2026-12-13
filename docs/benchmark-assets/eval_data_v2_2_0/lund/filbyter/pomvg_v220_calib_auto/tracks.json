@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_filbyter_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "filbyter",
+  "arm": "auto",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 193643,
+  "raw_keypoints_mean_per_view": 4841.07,
+  "candidate_pairs": 780,
+  "verified_pairs": 144,
+  "rotation_graph_edges": 143,
+  "raw_total_matches": 78214,
+  "init_tracks_total": 23469,
+  "init_two_view_tracks": 13087,
+  "init_multiview_tracks": 10382,
+  "init_observations_total": 70665,
+  "tracks_total": 19060,
+  "two_view_tracks": 11421,
+  "multiview_tracks": 7639,
+  "observations_total": 54381,
+  "track_length_mean": 2.8531,
+  "har_source_tracks": 19066,
+  "triangulated_points_3d": 12237,
+  "view_breakdown": {
+    "input_views": 40,
+    "c_plus_r_views": 40,
+    "core_views": 40,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 40,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

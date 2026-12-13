@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-05-20-bodleian-library-02_glomap_optk",
+  "dataset": "oxford_spires",
+  "scene": "2024-05-20-bodleian-library-02",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 70,
+  "raw_keypoints_total": 1044182,
+  "raw_keypoints_mean_per_view": 6961.21,
+  "candidate_pairs": 7271,
+  "verified_pairs": 1104,
+  "init_tracks_total": 36093,
+  "tracks_total": 16261,
+  "two_view_tracks": null,
+  "multiview_tracks": 16261,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 16261
+}

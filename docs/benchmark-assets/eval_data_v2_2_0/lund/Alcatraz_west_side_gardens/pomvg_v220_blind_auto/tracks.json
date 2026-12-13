@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Alcatraz_west_side_gardens_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Alcatraz_west_side_gardens",
+  "arm": "blind_auto",
+  "input_views": 419,
+  "registered_views": 419,
+  "raw_keypoints_total": 3576247,
+  "raw_keypoints_mean_per_view": 8535.2,
+  "candidate_pairs": 26355,
+  "verified_pairs": 18244,
+  "rotation_graph_edges": 18168,
+  "raw_total_matches": 13598954,
+  "init_tracks_total": 331035,
+  "init_two_view_tracks": 142191,
+  "init_multiview_tracks": 188844,
+  "init_observations_total": 2117809,
+  "tracks_total": 294307,
+  "two_view_tracks": 126679,
+  "multiview_tracks": 167628,
+  "observations_total": 1907778,
+  "track_length_mean": 6.4823,
+  "har_source_tracks": 294655,
+  "triangulated_points_3d": 125638,
+  "view_breakdown": {
+    "input_views": 419,
+    "c_plus_r_views": 419,
+    "core_views": 419,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 419,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_synchronous2_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "bonn_rgbd",
+  "scene": "synchronous2",
+  "arm": "calib_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 116713,
+  "raw_keypoints_mean_per_view": 2593.62,
+  "candidate_pairs": 990,
+  "verified_pairs": 990,
+  "rotation_graph_edges": 990,
+  "raw_total_matches": 421358,
+  "init_tracks_total": 8896,
+  "init_two_view_tracks": 2654,
+  "init_multiview_tracks": 6242,
+  "init_observations_total": 77526,
+  "tracks_total": 7875,
+  "two_view_tracks": 2275,
+  "multiview_tracks": 5600,
+  "observations_total": 69100,
+  "track_length_mean": 8.7746,
+  "har_source_tracks": 7892,
+  "triangulated_points_3d": 1499,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

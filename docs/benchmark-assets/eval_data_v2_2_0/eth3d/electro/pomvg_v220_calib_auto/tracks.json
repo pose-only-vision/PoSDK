@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_electro_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "electro",
+  "arm": "calib_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 1180614,
+  "raw_keypoints_mean_per_view": 26235.87,
+  "candidate_pairs": 990,
+  "verified_pairs": 317,
+  "rotation_graph_edges": 304,
+  "raw_total_matches": 180840,
+  "init_tracks_total": 71186,
+  "init_two_view_tracks": 46282,
+  "init_multiview_tracks": 24904,
+  "init_observations_total": 191845,
+  "tracks_total": 62163,
+  "two_view_tracks": 40994,
+  "multiview_tracks": 21169,
+  "observations_total": 162712,
+  "track_length_mean": 2.6175,
+  "har_source_tracks": 62177,
+  "triangulated_points_3d": 31777,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

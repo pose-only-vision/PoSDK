@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_ahlstromer_glomap_optk",
+  "dataset": "lund",
+  "scene": "ahlstromer",
+  "arm": "glomap_optk",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 546754,
+  "raw_keypoints_mean_per_view": 13668.85,
+  "candidate_pairs": 770,
+  "verified_pairs": 453,
+  "init_tracks_total": 75084,
+  "tracks_total": 38537,
+  "two_view_tracks": null,
+  "multiview_tracks": 38537,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 38537
+}

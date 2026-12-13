@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_lejonet_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "lejonet",
+  "arm": "glomap_optk_blind",
+  "input_views": 368,
+  "registered_views": 368,
+  "raw_keypoints_total": 4641085,
+  "raw_keypoints_mean_per_view": 12611.64,
+  "candidate_pairs": 21968,
+  "verified_pairs": 13633,
+  "init_tracks_total": 454863,
+  "tracks_total": 269949,
+  "two_view_tracks": null,
+  "multiview_tracks": 269949,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 269949
+}

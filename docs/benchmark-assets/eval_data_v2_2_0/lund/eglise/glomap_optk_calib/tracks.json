@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_eglise_glomap_optk",
+  "dataset": "lund",
+  "scene": "eglise",
+  "arm": "glomap_optk",
+  "input_views": 85,
+  "registered_views": 85,
+  "raw_keypoints_total": 1137351,
+  "raw_keypoints_mean_per_view": 13380.6,
+  "candidate_pairs": 3570,
+  "verified_pairs": 3569,
+  "init_tracks_total": 97138,
+  "tracks_total": 59015,
+  "two_view_tracks": null,
+  "multiview_tracks": 59015,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 59015
+}

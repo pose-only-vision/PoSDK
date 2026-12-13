@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_stump_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "stump",
+  "arm": "glomap_optk",
+  "input_views": 125,
+  "registered_views": 125,
+  "raw_keypoints_total": 1736977,
+  "raw_keypoints_mean_per_view": 13895.82,
+  "candidate_pairs": 3482,
+  "verified_pairs": 1554,
+  "init_tracks_total": 109596,
+  "tracks_total": 39754,
+  "two_view_tracks": null,
+  "multiview_tracks": 39754,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 39754
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_door_glomap_optk",
+  "dataset": "eth3d_test",
+  "scene": "door",
+  "arm": "glomap_optk",
+  "input_views": 7,
+  "registered_views": 7,
+  "raw_keypoints_total": 89714,
+  "raw_keypoints_mean_per_view": 12816.29,
+  "candidate_pairs": 21,
+  "verified_pairs": 21,
+  "init_tracks_total": 7814,
+  "tracks_total": 4769,
+  "two_view_tracks": null,
+  "multiview_tracks": 4769,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 4769
+}

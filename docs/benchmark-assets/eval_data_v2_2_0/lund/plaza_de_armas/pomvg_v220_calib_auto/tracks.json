@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_plaza_de_armas_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "plaza_de_armas",
+  "arm": "auto",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 1227014,
+  "raw_keypoints_mean_per_view": 5112.56,
+  "candidate_pairs": 10890,
+  "verified_pairs": 10813,
+  "rotation_graph_edges": 10805,
+  "raw_total_matches": 11034976,
+  "init_tracks_total": 73236,
+  "init_two_view_tracks": 28202,
+  "init_multiview_tracks": 45034,
+  "init_observations_total": 829930,
+  "tracks_total": 59848,
+  "two_view_tracks": 18268,
+  "multiview_tracks": 41580,
+  "observations_total": 747877,
+  "track_length_mean": 12.4963,
+  "har_source_tracks": 60007,
+  "triangulated_points_3d": 35796,
+  "view_breakdown": {
+    "input_views": 240,
+    "c_plus_r_views": 240,
+    "core_views": 240,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 240,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_relief_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "relief",
+  "arm": "calib_auto",
+  "input_views": 31,
+  "registered_views": 31,
+  "raw_keypoints_total": 910609,
+  "raw_keypoints_mean_per_view": 29374.48,
+  "candidate_pairs": 465,
+  "verified_pairs": 273,
+  "rotation_graph_edges": 259,
+  "raw_total_matches": 527134,
+  "init_tracks_total": 90005,
+  "init_two_view_tracks": 44633,
+  "init_multiview_tracks": 45372,
+  "init_observations_total": 336151,
+  "tracks_total": 84979,
+  "two_view_tracks": 42146,
+  "multiview_tracks": 42833,
+  "observations_total": 316598,
+  "track_length_mean": 3.7256,
+  "har_source_tracks": 85005,
+  "triangulated_points_3d": 75533,
+  "view_breakdown": {
+    "input_views": 31,
+    "c_plus_r_views": 31,
+    "core_views": 31,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 31,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

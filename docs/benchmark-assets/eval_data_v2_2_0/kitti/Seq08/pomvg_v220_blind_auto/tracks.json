@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "kitti_Seq08_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "kitti",
+  "scene": "Seq08",
+  "arm": "blind_auto",
+  "input_views": 8142,
+  "registered_views": 8142,
+  "raw_keypoints_total": 43727243,
+  "raw_keypoints_mean_per_view": 5370.58,
+  "candidate_pairs": 453341,
+  "verified_pairs": 365766,
+  "rotation_graph_edges": 362551,
+  "raw_total_matches": 97134776,
+  "init_tracks_total": 3850207,
+  "init_two_view_tracks": 1864158,
+  "init_multiview_tracks": 1986049,
+  "init_observations_total": 22530530,
+  "tracks_total": 3787020,
+  "two_view_tracks": 1864158,
+  "multiview_tracks": 1986049,
+  "observations_total": 22530530,
+  "track_length_mean": 5.9494,
+  "har_source_tracks": 3787020,
+  "triangulated_points_3d": 2162115,
+  "view_breakdown": {
+    "input_views": 8142,
+    "c_plus_r_views": 8142,
+    "core_views": 8142,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 8142,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

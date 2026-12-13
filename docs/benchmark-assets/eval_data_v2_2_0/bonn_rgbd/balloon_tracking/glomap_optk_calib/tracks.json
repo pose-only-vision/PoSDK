@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_balloon_tracking_glomap_optk",
+  "dataset": "bonn_rgbd",
+  "scene": "balloon_tracking",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 43,
+  "raw_keypoints_total": 44233,
+  "raw_keypoints_mean_per_view": 982.96,
+  "candidate_pairs": 823,
+  "verified_pairs": 776,
+  "init_tracks_total": 4793,
+  "tracks_total": 2946,
+  "two_view_tracks": null,
+  "multiview_tracks": 2946,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 2946
+}

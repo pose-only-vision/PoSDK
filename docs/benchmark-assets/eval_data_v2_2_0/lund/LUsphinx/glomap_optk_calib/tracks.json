@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_LUsphinx_glomap_optk",
+  "dataset": "lund",
+  "scene": "LUsphinx",
+  "arm": "glomap_optk",
+  "input_views": 70,
+  "registered_views": 70,
+  "raw_keypoints_total": 787885,
+  "raw_keypoints_mean_per_view": 11255.5,
+  "candidate_pairs": 2106,
+  "verified_pairs": 1187,
+  "init_tracks_total": 78095,
+  "tracks_total": 44151,
+  "two_view_tracks": null,
+  "multiview_tracks": 44151,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 44151
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_doge_palace_room4_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "doge_palace_room4",
+  "arm": "blind_auto",
+  "input_views": 52,
+  "registered_views": 52,
+  "raw_keypoints_total": 613636,
+  "raw_keypoints_mean_per_view": 11800.69,
+  "candidate_pairs": 1326,
+  "verified_pairs": 826,
+  "rotation_graph_edges": 818,
+  "raw_total_matches": 959222,
+  "init_tracks_total": 71483,
+  "init_two_view_tracks": 28463,
+  "init_multiview_tracks": 43020,
+  "init_observations_total": 356488,
+  "tracks_total": 68353,
+  "two_view_tracks": 27154,
+  "multiview_tracks": 41199,
+  "observations_total": 342930,
+  "track_length_mean": 5.017,
+  "har_source_tracks": 68368,
+  "triangulated_points_3d": 54648,
+  "view_breakdown": {
+    "input_views": 52,
+    "c_plus_r_views": 52,
+    "core_views": 52,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 52,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

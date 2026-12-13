@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_office_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "office",
+  "arm": "blind_auto",
+  "input_views": 26,
+  "registered_views": 26,
+  "raw_keypoints_total": 239707,
+  "raw_keypoints_mean_per_view": 9219.5,
+  "candidate_pairs": 325,
+  "verified_pairs": 137,
+  "rotation_graph_edges": 136,
+  "raw_total_matches": 52039,
+  "init_tracks_total": 18773,
+  "init_two_view_tracks": 11470,
+  "init_multiview_tracks": 7303,
+  "init_observations_total": 51335,
+  "tracks_total": 16658,
+  "two_view_tracks": 10388,
+  "multiview_tracks": 6270,
+  "observations_total": 44384,
+  "track_length_mean": 2.6644,
+  "har_source_tracks": 16663,
+  "triangulated_points_3d": 13423,
+  "view_breakdown": {
+    "input_views": 26,
+    "c_plus_r_views": 26,
+    "core_views": 26,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 26,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

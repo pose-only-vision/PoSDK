@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_castle-P30_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "strecha",
+  "scene": "castle-P30",
+  "arm": "calib_auto",
+  "input_views": 30,
+  "registered_views": 30,
+  "raw_keypoints_total": 500652,
+  "raw_keypoints_mean_per_view": 16688.4,
+  "candidate_pairs": 434,
+  "verified_pairs": 244,
+  "rotation_graph_edges": 234,
+  "raw_total_matches": 343531,
+  "init_tracks_total": 53756,
+  "init_two_view_tracks": 23167,
+  "init_multiview_tracks": 30589,
+  "init_observations_total": 206649,
+  "tracks_total": 49127,
+  "two_view_tracks": 22051,
+  "multiview_tracks": 27076,
+  "observations_total": 184404,
+  "track_length_mean": 3.7536,
+  "har_source_tracks": 49135,
+  "triangulated_points_3d": 43769,
+  "view_breakdown": {
+    "input_views": 30,
+    "c_plus_r_views": 30,
+    "core_views": 30,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 30,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

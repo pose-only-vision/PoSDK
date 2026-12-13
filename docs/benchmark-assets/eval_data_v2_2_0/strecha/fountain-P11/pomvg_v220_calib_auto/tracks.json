@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_fountain-P11_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "strecha",
+  "scene": "fountain-P11",
+  "arm": "calib_auto",
+  "input_views": 11,
+  "registered_views": 11,
+  "raw_keypoints_total": 312878,
+  "raw_keypoints_mean_per_view": 28443.45,
+  "candidate_pairs": 55,
+  "verified_pairs": 53,
+  "rotation_graph_edges": 53,
+  "raw_total_matches": 255476,
+  "init_tracks_total": 47057,
+  "init_two_view_tracks": 18557,
+  "init_multiview_tracks": 28500,
+  "init_observations_total": 171913,
+  "tracks_total": 46430,
+  "two_view_tracks": 18250,
+  "multiview_tracks": 28180,
+  "observations_total": 169625,
+  "track_length_mean": 3.6533,
+  "har_source_tracks": 46435,
+  "triangulated_points_3d": 41736,
+  "view_breakdown": {
+    "input_views": 11,
+    "c_plus_r_views": 11,
+    "core_views": 11,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 11,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

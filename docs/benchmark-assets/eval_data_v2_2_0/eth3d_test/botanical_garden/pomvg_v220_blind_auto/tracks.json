@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_botanical_garden_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d_test",
+  "scene": "botanical_garden",
+  "arm": "blind_auto",
+  "input_views": 30,
+  "registered_views": 30,
+  "raw_keypoints_total": 900000,
+  "raw_keypoints_mean_per_view": 30000.0,
+  "candidate_pairs": 433,
+  "verified_pairs": 132,
+  "rotation_graph_edges": 130,
+  "raw_total_matches": 86497,
+  "init_tracks_total": 36615,
+  "init_two_view_tracks": 25523,
+  "init_multiview_tracks": 11092,
+  "init_observations_total": 95030,
+  "tracks_total": 30921,
+  "two_view_tracks": 21436,
+  "multiview_tracks": 9485,
+  "observations_total": 80323,
+  "track_length_mean": 2.5977,
+  "har_source_tracks": 30926,
+  "triangulated_points_3d": 16833,
+  "view_breakdown": {
+    "input_views": 30,
+    "c_plus_r_views": 30,
+    "core_views": 30,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 30,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

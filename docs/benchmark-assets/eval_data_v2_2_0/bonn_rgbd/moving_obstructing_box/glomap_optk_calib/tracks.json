@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_moving_obstructing_box_glomap_optk",
+  "dataset": "bonn_rgbd",
+  "scene": "moving_obstructing_box",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 40,
+  "raw_keypoints_total": 36540,
+  "raw_keypoints_mean_per_view": 812.0,
+  "candidate_pairs": 333,
+  "verified_pairs": 310,
+  "init_tracks_total": 5064,
+  "tracks_total": 2505,
+  "two_view_tracks": null,
+  "multiview_tracks": 2505,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 2505
+}

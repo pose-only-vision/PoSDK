@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_moving_obstructing_box_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "bonn_rgbd",
+  "scene": "moving_obstructing_box",
+  "arm": "blind_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 101516,
+  "raw_keypoints_mean_per_view": 2255.91,
+  "candidate_pairs": 982,
+  "verified_pairs": 238,
+  "rotation_graph_edges": 209,
+  "raw_total_matches": 44160,
+  "init_tracks_total": 9403,
+  "init_two_view_tracks": 4600,
+  "init_multiview_tracks": 4803,
+  "init_observations_total": 33386,
+  "tracks_total": 8469,
+  "two_view_tracks": 4309,
+  "multiview_tracks": 4160,
+  "observations_total": 27960,
+  "track_length_mean": 3.3015,
+  "har_source_tracks": 8472,
+  "triangulated_points_3d": 1403,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 44,
+    "core_views": 44,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 1,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

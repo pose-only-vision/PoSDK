@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_san_marco_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "san_marco",
+  "arm": "blind_auto",
+  "input_views": 1498,
+  "registered_views": 1498,
+  "raw_keypoints_total": 10857394,
+  "raw_keypoints_mean_per_view": 7247.93,
+  "candidate_pairs": 122491,
+  "verified_pairs": 120101,
+  "rotation_graph_edges": 119541,
+  "raw_total_matches": 112651773,
+  "init_tracks_total": 530076,
+  "init_two_view_tracks": 202627,
+  "init_multiview_tracks": 327449,
+  "init_observations_total": 7716680,
+  "tracks_total": 452413,
+  "two_view_tracks": 159095,
+  "multiview_tracks": 293318,
+  "observations_total": 6446611,
+  "track_length_mean": 14.2494,
+  "har_source_tracks": 453909,
+  "triangulated_points_3d": 290770,
+  "view_breakdown": {
+    "input_views": 1498,
+    "c_plus_r_views": 1498,
+    "core_views": 1498,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 1498,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

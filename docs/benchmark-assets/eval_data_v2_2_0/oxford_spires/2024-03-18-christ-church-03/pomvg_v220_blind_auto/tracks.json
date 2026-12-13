@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-18-christ-church-03_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-18-christ-church-03",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 149,
+  "raw_keypoints_total": 809060,
+  "raw_keypoints_mean_per_view": 5393.73,
+  "candidate_pairs": 8587,
+  "verified_pairs": 1301,
+  "rotation_graph_edges": 1247,
+  "raw_total_matches": 453935,
+  "init_tracks_total": 49303,
+  "init_two_view_tracks": 26174,
+  "init_multiview_tracks": 23129,
+  "init_observations_total": 233413,
+  "tracks_total": 39524,
+  "two_view_tracks": 24294,
+  "multiview_tracks": 15230,
+  "observations_total": 137031,
+  "track_length_mean": 3.467,
+  "har_source_tracks": 39627,
+  "triangulated_points_3d": 30746,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 149,
+    "core_views": 148,
+    "pose_recoverable_views": 1,
+    "scale_unobservable_views": 0,
+    "attractive_views": 1,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

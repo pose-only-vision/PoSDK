@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_carlsten_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "carlsten",
+  "arm": "blind_auto",
+  "input_views": 1160,
+  "registered_views": 1160,
+  "raw_keypoints_total": 9644742,
+  "raw_keypoints_mean_per_view": 8314.43,
+  "candidate_pairs": 68232,
+  "verified_pairs": 53571,
+  "rotation_graph_edges": 52845,
+  "raw_total_matches": 64402841,
+  "init_tracks_total": 681958,
+  "init_two_view_tracks": 245147,
+  "init_multiview_tracks": 436811,
+  "init_observations_total": 6914946,
+  "tracks_total": 635151,
+  "two_view_tracks": 214897,
+  "multiview_tracks": 420254,
+  "observations_total": 6505993,
+  "track_length_mean": 10.2432,
+  "har_source_tracks": 636195,
+  "triangulated_points_3d": 483907,
+  "view_breakdown": {
+    "input_views": 1160,
+    "c_plus_r_views": 1160,
+    "core_views": 1160,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 1160,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

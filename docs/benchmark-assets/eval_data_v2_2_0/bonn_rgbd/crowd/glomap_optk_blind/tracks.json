@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_crowd_glomap_optk",
+  "dataset": "bonn_rgbd",
+  "scene": "crowd",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 46306,
+  "raw_keypoints_mean_per_view": 1029.02,
+  "candidate_pairs": 989,
+  "verified_pairs": 986,
+  "init_tracks_total": 3615,
+  "tracks_total": 2301,
+  "two_view_tracks": null,
+  "multiview_tracks": 2301,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 2301
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_botanical_garden_glomap_optk_blind",
+  "dataset": "eth3d_test",
+  "scene": "botanical_garden",
+  "arm": "glomap_optk_blind",
+  "input_views": 30,
+  "registered_views": 30,
+  "raw_keypoints_total": 342657,
+  "raw_keypoints_mean_per_view": 11421.9,
+  "candidate_pairs": 190,
+  "verified_pairs": 143,
+  "init_tracks_total": 18977,
+  "tracks_total": 6074,
+  "two_view_tracks": null,
+  "multiview_tracks": 6074,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 6074
+}

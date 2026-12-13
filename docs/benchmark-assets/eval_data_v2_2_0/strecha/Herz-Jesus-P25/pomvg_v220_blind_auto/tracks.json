@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_Herz-Jesus-P25_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "strecha",
+  "scene": "Herz-Jesus-P25",
+  "arm": "blind_auto",
+  "input_views": 25,
+  "registered_views": 25,
+  "raw_keypoints_total": 659092,
+  "raw_keypoints_mean_per_view": 26363.68,
+  "candidate_pairs": 298,
+  "verified_pairs": 248,
+  "rotation_graph_edges": 247,
+  "raw_total_matches": 432276,
+  "init_tracks_total": 72339,
+  "init_two_view_tracks": 35606,
+  "init_multiview_tracks": 36733,
+  "init_observations_total": 277459,
+  "tracks_total": 70198,
+  "two_view_tracks": 34682,
+  "multiview_tracks": 35516,
+  "observations_total": 269734,
+  "track_length_mean": 3.8425,
+  "har_source_tracks": 70208,
+  "triangulated_points_3d": 63738,
+  "view_breakdown": {
+    "input_views": 25,
+    "c_plus_r_views": 25,
+    "core_views": 25,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 25,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}
