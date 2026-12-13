@@ -8,7 +8,6 @@ tocdepth: 1
 :::{container} platform-section-tabs
 **Platform Installation**
 [Evaluation Results (v2.1.1)](results.rst)
-[Evaluation Results (v2.1.3)](results_v2_1_3.rst)
 [Evaluation Results (v3.0.0)](results_v3_0_0.rst)
 :::
 

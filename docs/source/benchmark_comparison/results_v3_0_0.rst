@@ -5,7 +5,6 @@ Evaluation Results (v3.0.0)
 
    :doc:`Platform Installation <installation>`
    :doc:`Evaluation Results (v2.1.1) <results>`
-   :doc:`Evaluation Results (v2.1.3) <results_v2_1_3>`
    **Evaluation Results (v3.0.0)**
 
 .. only:: html

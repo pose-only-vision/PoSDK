@@ -13,10 +13,6 @@
    profiler
    evaluator_manager
    serialization
-   video_sequence_format
-   seq_sfm_v2
-   persistent_multiblock_pose_only_pipeline
-   persistent_multiblock_release_gate
    configuration_files
 
 

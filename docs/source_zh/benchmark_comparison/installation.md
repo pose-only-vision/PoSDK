@@ -8,7 +8,6 @@ tocdepth: 1
 :::{container} platform-section-tabs
 **平台安装**
 [评测结果 (v2.1.1)](results.rst)
-[评测结果 (v2.1.3)](results_v2_1_3.rst)
 [评测结果 (v3.0.0)](results_v3_0_0.rst)
 :::
 
