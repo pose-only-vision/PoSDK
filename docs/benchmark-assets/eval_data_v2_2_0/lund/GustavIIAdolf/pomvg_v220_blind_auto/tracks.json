@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_GustavIIAdolf_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "GustavIIAdolf",
+  "arm": "blind_auto",
+  "input_views": 57,
+  "registered_views": 57,
+  "raw_keypoints_total": 216299,
+  "raw_keypoints_mean_per_view": 3794.72,
+  "candidate_pairs": 1596,
+  "verified_pairs": 469,
+  "rotation_graph_edges": 469,
+  "raw_total_matches": 323534,
+  "init_tracks_total": 28080,
+  "init_two_view_tracks": 10334,
+  "init_multiview_tracks": 17746,
+  "init_observations_total": 137946,
+  "tracks_total": 26445,
+  "two_view_tracks": 10385,
+  "multiview_tracks": 16060,
+  "observations_total": 126515,
+  "track_length_mean": 4.7841,
+  "har_source_tracks": 26454,
+  "triangulated_points_3d": 22361,
+  "view_breakdown": {
+    "input_views": 57,
+    "c_plus_r_views": 57,
+    "core_views": 57,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 57,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

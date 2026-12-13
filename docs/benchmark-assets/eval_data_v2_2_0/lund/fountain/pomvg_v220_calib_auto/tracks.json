@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_fountain_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "fountain",
+  "arm": "auto",
+  "input_views": 14,
+  "registered_views": 14,
+  "raw_keypoints_total": 106085,
+  "raw_keypoints_mean_per_view": 7577.5,
+  "candidate_pairs": 91,
+  "verified_pairs": 91,
+  "rotation_graph_edges": 91,
+  "raw_total_matches": 181422,
+  "init_tracks_total": 15108,
+  "init_two_view_tracks": 4849,
+  "init_multiview_tracks": 10259,
+  "init_observations_total": 71675,
+  "tracks_total": 14758,
+  "two_view_tracks": 4678,
+  "multiview_tracks": 10080,
+  "observations_total": 70529,
+  "track_length_mean": 4.779,
+  "har_source_tracks": 14759,
+  "triangulated_points_3d": 12450,
+  "view_breakdown": {
+    "input_views": 14,
+    "c_plus_r_views": 14,
+    "core_views": 14,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 14,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

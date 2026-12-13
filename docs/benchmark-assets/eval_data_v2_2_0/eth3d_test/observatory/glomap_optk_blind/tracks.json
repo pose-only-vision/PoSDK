@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_observatory_glomap_optk_blind",
+  "dataset": "eth3d_test",
+  "scene": "observatory",
+  "arm": "glomap_optk_blind",
+  "input_views": 27,
+  "registered_views": 27,
+  "raw_keypoints_total": 317894,
+  "raw_keypoints_mean_per_view": 11773.85,
+  "candidate_pairs": 345,
+  "verified_pairs": 333,
+  "init_tracks_total": 32232,
+  "tracks_total": 17757,
+  "two_view_tracks": null,
+  "multiview_tracks": 17757,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 17757
+}

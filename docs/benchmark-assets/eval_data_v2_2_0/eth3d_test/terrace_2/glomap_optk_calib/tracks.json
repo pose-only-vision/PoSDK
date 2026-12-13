@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_terrace_2_glomap_optk",
+  "dataset": "eth3d_test",
+  "scene": "terrace_2",
+  "arm": "glomap_optk",
+  "input_views": 13,
+  "registered_views": 13,
+  "raw_keypoints_total": 102488,
+  "raw_keypoints_mean_per_view": 7883.69,
+  "candidate_pairs": 78,
+  "verified_pairs": 78,
+  "init_tracks_total": 10780,
+  "tracks_total": 6333,
+  "two_view_tracks": null,
+  "multiview_tracks": 6333,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 6333
+}

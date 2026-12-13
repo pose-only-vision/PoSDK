@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "tum_dynamic_walking_rpy_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "tum_dynamic",
+  "scene": "walking_rpy",
+  "arm": "blind_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 137541,
+  "raw_keypoints_mean_per_view": 3056.47,
+  "candidate_pairs": 990,
+  "verified_pairs": 527,
+  "rotation_graph_edges": 483,
+  "raw_total_matches": 71164,
+  "init_tracks_total": 11623,
+  "init_two_view_tracks": 5821,
+  "init_multiview_tracks": 5802,
+  "init_observations_total": 45041,
+  "tracks_total": 9260,
+  "two_view_tracks": 4952,
+  "multiview_tracks": 4308,
+  "observations_total": 33720,
+  "track_length_mean": 3.6415,
+  "har_source_tracks": 9273,
+  "triangulated_points_3d": 2828,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

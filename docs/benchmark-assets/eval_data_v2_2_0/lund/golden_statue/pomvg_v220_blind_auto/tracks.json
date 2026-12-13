@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_golden_statue_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "golden_statue",
+  "arm": "blind_auto",
+  "input_views": 18,
+  "registered_views": 18,
+  "raw_keypoints_total": 135283,
+  "raw_keypoints_mean_per_view": 7515.72,
+  "candidate_pairs": 153,
+  "verified_pairs": 111,
+  "rotation_graph_edges": 111,
+  "raw_total_matches": 126074,
+  "init_tracks_total": 18901,
+  "init_two_view_tracks": 7976,
+  "init_multiview_tracks": 10925,
+  "init_observations_total": 73211,
+  "tracks_total": 17846,
+  "two_view_tracks": 7521,
+  "multiview_tracks": 10325,
+  "observations_total": 70143,
+  "track_length_mean": 3.9305,
+  "har_source_tracks": 17857,
+  "triangulated_points_3d": 12227,
+  "view_breakdown": {
+    "input_views": 18,
+    "c_plus_r_views": 18,
+    "core_views": 18,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 18,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

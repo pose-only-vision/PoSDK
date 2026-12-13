@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_barcelona_modern_museum_ceiling_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "barcelona_modern_museum_ceiling",
+  "arm": "blind_auto",
+  "input_views": 133,
+  "registered_views": 133,
+  "raw_keypoints_total": 1253956,
+  "raw_keypoints_mean_per_view": 9428.24,
+  "candidate_pairs": 6957,
+  "verified_pairs": 5920,
+  "rotation_graph_edges": 5741,
+  "raw_total_matches": 5469567,
+  "init_tracks_total": 114574,
+  "init_two_view_tracks": 38892,
+  "init_multiview_tracks": 75682,
+  "init_observations_total": 920516,
+  "tracks_total": 101471,
+  "two_view_tracks": 34777,
+  "multiview_tracks": 66694,
+  "observations_total": 798431,
+  "track_length_mean": 7.8686,
+  "har_source_tracks": 101570,
+  "triangulated_points_3d": 83594,
+  "view_breakdown": {
+    "input_views": 133,
+    "c_plus_r_views": 133,
+    "core_views": 133,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 133,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

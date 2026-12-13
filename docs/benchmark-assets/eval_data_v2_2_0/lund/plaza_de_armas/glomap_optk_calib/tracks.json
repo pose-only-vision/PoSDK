@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_plaza_de_armas_glomap_optk",
+  "dataset": "lund",
+  "scene": "plaza_de_armas",
+  "arm": "glomap_optk",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 3384227,
+  "raw_keypoints_mean_per_view": 14100.95,
+  "candidate_pairs": 14302,
+  "verified_pairs": 14302,
+  "init_tracks_total": 208757,
+  "tracks_total": 111667,
+  "two_view_tracks": null,
+  "multiview_tracks": 111667,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 111667
+}

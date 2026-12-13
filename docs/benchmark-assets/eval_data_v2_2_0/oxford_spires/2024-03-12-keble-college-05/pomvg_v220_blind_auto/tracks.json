@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-12-keble-college-05_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-12-keble-college-05",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 136,
+  "raw_keypoints_total": 800295,
+  "raw_keypoints_mean_per_view": 5335.3,
+  "candidate_pairs": 8032,
+  "verified_pairs": 730,
+  "rotation_graph_edges": 726,
+  "raw_total_matches": 347555,
+  "init_tracks_total": 50623,
+  "init_two_view_tracks": 25809,
+  "init_multiview_tracks": 24814,
+  "init_observations_total": 214048,
+  "tracks_total": 40716,
+  "two_view_tracks": 25809,
+  "multiview_tracks": 24814,
+  "observations_total": 214048,
+  "track_length_mean": 5.2571,
+  "har_source_tracks": 40716,
+  "triangulated_points_3d": 32323,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 136,
+    "core_views": 136,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 11,
+    "accounted_views": 147,
+    "unregistered_views": 3
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

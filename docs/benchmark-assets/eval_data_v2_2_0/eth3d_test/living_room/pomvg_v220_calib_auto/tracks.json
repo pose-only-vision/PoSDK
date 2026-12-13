@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_living_room_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d_test",
+  "scene": "living_room",
+  "arm": "calib_auto",
+  "input_views": 65,
+  "registered_views": 65,
+  "raw_keypoints_total": 1439137,
+  "raw_keypoints_mean_per_view": 22140.57,
+  "candidate_pairs": 2079,
+  "verified_pairs": 733,
+  "rotation_graph_edges": 693,
+  "raw_total_matches": 570247,
+  "init_tracks_total": 155395,
+  "init_two_view_tracks": 97045,
+  "init_multiview_tracks": 58350,
+  "init_observations_total": 455194,
+  "tracks_total": 148506,
+  "two_view_tracks": 95195,
+  "multiview_tracks": 53311,
+  "observations_total": 419998,
+  "track_length_mean": 2.8282,
+  "har_source_tracks": 148542,
+  "triangulated_points_3d": 122418,
+  "view_breakdown": {
+    "input_views": 65,
+    "c_plus_r_views": 65,
+    "core_views": 65,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 65,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Yorkminster_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Yorkminster",
+  "arm": "auto",
+  "input_views": 3368,
+  "registered_views": 532,
+  "raw_keypoints_total": 65617659,
+  "raw_keypoints_mean_per_view": 19482.68,
+  "candidate_pairs": 264409,
+  "verified_pairs": 24404,
+  "rotation_graph_edges": 12106,
+  "raw_total_matches": 15446356,
+  "init_tracks_total": 3213950,
+  "init_two_view_tracks": 2082811,
+  "init_multiview_tracks": 1131139,
+  "init_observations_total": 11832603,
+  "tracks_total": 449993,
+  "two_view_tracks": 270859,
+  "multiview_tracks": 179134,
+  "observations_total": 1897208,
+  "track_length_mean": 4.2161,
+  "har_source_tracks": 468501,
+  "triangulated_points_3d": 305997,
+  "view_breakdown": {
+    "input_views": 3368,
+    "c_plus_r_views": 532,
+    "core_views": 483,
+    "pose_recoverable_views": 49,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 532,
+    "unregistered_views": 2836
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

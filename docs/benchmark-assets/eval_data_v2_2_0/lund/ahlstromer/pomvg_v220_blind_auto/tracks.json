@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_ahlstromer_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "ahlstromer",
+  "arm": "blind_auto",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 133901,
+  "raw_keypoints_mean_per_view": 3347.53,
+  "candidate_pairs": 780,
+  "verified_pairs": 152,
+  "rotation_graph_edges": 152,
+  "raw_total_matches": 83048,
+  "init_tracks_total": 18521,
+  "init_two_view_tracks": 8895,
+  "init_multiview_tracks": 9626,
+  "init_observations_total": 63485,
+  "tracks_total": 16473,
+  "two_view_tracks": 8697,
+  "multiview_tracks": 7776,
+  "observations_total": 53552,
+  "track_length_mean": 3.2509,
+  "har_source_tracks": 16474,
+  "triangulated_points_3d": 12884,
+  "view_breakdown": {
+    "input_views": 40,
+    "c_plus_r_views": 40,
+    "core_views": 40,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 40,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

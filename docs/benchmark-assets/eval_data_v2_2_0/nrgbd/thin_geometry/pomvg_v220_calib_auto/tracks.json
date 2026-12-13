@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_thin_geometry_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "thin_geometry",
+  "arm": "calib_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 185690,
+  "raw_keypoints_mean_per_view": 1237.93,
+  "candidate_pairs": 8219,
+  "verified_pairs": 2682,
+  "rotation_graph_edges": 1597,
+  "raw_total_matches": 495651,
+  "init_tracks_total": 15990,
+  "init_two_view_tracks": 5452,
+  "init_multiview_tracks": 10538,
+  "init_observations_total": 117956,
+  "tracks_total": 14805,
+  "two_view_tracks": 6374,
+  "multiview_tracks": 8431,
+  "observations_total": 77484,
+  "track_length_mean": 5.2336,
+  "har_source_tracks": 14869,
+  "triangulated_points_3d": 6364,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

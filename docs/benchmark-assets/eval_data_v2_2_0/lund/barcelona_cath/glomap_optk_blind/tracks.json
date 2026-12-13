@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_barcelona_cath_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "barcelona_cath",
+  "arm": "glomap_optk_blind",
+  "input_views": 177,
+  "registered_views": 177,
+  "raw_keypoints_total": 2146115,
+  "raw_keypoints_mean_per_view": 12124.94,
+  "candidate_pairs": 9871,
+  "verified_pairs": 6865,
+  "init_tracks_total": 205005,
+  "tracks_total": 129037,
+  "two_view_tracks": null,
+  "multiview_tracks": 129037,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 129037
+}

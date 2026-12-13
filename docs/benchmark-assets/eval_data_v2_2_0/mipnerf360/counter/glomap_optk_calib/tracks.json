@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_counter_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "counter",
+  "arm": "glomap_optk",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 2803487,
+  "raw_keypoints_mean_per_view": 11681.2,
+  "candidate_pairs": 17481,
+  "verified_pairs": 9586,
+  "init_tracks_total": 292267,
+  "tracks_total": 160998,
+  "two_view_tracks": null,
+  "multiview_tracks": 160998,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 160998
+}

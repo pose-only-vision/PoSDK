@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_UofT_glomap_optk",
+  "dataset": "lund",
+  "scene": "UofT",
+  "arm": "glomap_optk",
+  "input_views": 77,
+  "registered_views": 77,
+  "raw_keypoints_total": 924879,
+  "raw_keypoints_mean_per_view": 12011.42,
+  "candidate_pairs": 2926,
+  "verified_pairs": 2889,
+  "init_tracks_total": 74356,
+  "tracks_total": 53283,
+  "two_view_tracks": null,
+  "multiview_tracks": 53283,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 53283
+}

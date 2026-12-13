@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_dkyrkan4_glomap_optk",
+  "dataset": "lund",
+  "scene": "dkyrkan4",
+  "arm": "glomap_optk",
+  "input_views": 1208,
+  "registered_views": 1208,
+  "raw_keypoints_total": 14229667,
+  "raw_keypoints_mean_per_view": 11779.53,
+  "candidate_pairs": 80532,
+  "verified_pairs": 48177,
+  "init_tracks_total": 1205209,
+  "tracks_total": 756598,
+  "two_view_tracks": null,
+  "multiview_tracks": 756598,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 756598
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_vasa_statue_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "vasa_statue",
+  "arm": "auto",
+  "input_views": 18,
+  "registered_views": 18,
+  "raw_keypoints_total": 104609,
+  "raw_keypoints_mean_per_view": 5811.61,
+  "candidate_pairs": 153,
+  "verified_pairs": 128,
+  "rotation_graph_edges": 128,
+  "raw_total_matches": 117390,
+  "init_tracks_total": 16365,
+  "init_two_view_tracks": 6815,
+  "init_multiview_tracks": 9550,
+  "init_observations_total": 60074,
+  "tracks_total": 15636,
+  "two_view_tracks": 6829,
+  "multiview_tracks": 8807,
+  "observations_total": 56392,
+  "track_length_mean": 3.6065,
+  "har_source_tracks": 15637,
+  "triangulated_points_3d": 12191,
+  "view_breakdown": {
+    "input_views": 18,
+    "c_plus_r_views": 18,
+    "core_views": 18,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 18,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_terrains_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "terrains",
+  "arm": "calib_auto",
+  "input_views": 42,
+  "registered_views": 42,
+  "raw_keypoints_total": 1065987,
+  "raw_keypoints_mean_per_view": 25380.64,
+  "candidate_pairs": 861,
+  "verified_pairs": 316,
+  "rotation_graph_edges": 303,
+  "raw_total_matches": 278440,
+  "init_tracks_total": 78476,
+  "init_two_view_tracks": 48494,
+  "init_multiview_tracks": 29982,
+  "init_observations_total": 222980,
+  "tracks_total": 70824,
+  "two_view_tracks": 45305,
+  "multiview_tracks": 25519,
+  "observations_total": 193404,
+  "track_length_mean": 2.7308,
+  "har_source_tracks": 70837,
+  "triangulated_points_3d": 63788,
+  "view_breakdown": {
+    "input_views": 42,
+    "c_plus_r_views": 42,
+    "core_views": 42,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 42,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_LUsphinx_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "LUsphinx",
+  "arm": "blind_auto",
+  "input_views": 70,
+  "registered_views": 70,
+  "raw_keypoints_total": 797199,
+  "raw_keypoints_mean_per_view": 11388.56,
+  "candidate_pairs": 2415,
+  "verified_pairs": 765,
+  "rotation_graph_edges": 764,
+  "raw_total_matches": 726789,
+  "init_tracks_total": 76619,
+  "init_two_view_tracks": 36016,
+  "init_multiview_tracks": 40603,
+  "init_observations_total": 325242,
+  "tracks_total": 66807,
+  "two_view_tracks": 29675,
+  "multiview_tracks": 37132,
+  "observations_total": 293642,
+  "track_length_mean": 4.3954,
+  "har_source_tracks": 66824,
+  "triangulated_points_3d": 49018,
+  "view_breakdown": {
+    "input_views": 70,
+    "c_plus_r_views": 70,
+    "core_views": 70,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 70,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

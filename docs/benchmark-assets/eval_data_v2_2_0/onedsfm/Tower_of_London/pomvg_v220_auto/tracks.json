@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Tower_of_London_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Tower_of_London",
+  "arm": "auto",
+  "input_views": 1576,
+  "registered_views": 572,
+  "raw_keypoints_total": 27051645,
+  "raw_keypoints_mean_per_view": 17164.75,
+  "candidate_pairs": 123953,
+  "verified_pairs": 14825,
+  "rotation_graph_edges": 12481,
+  "raw_total_matches": 7038395,
+  "init_tracks_total": 1297048,
+  "init_two_view_tracks": 818286,
+  "init_multiview_tracks": 478762,
+  "init_observations_total": 4841569,
+  "tracks_total": 361719,
+  "two_view_tracks": 192718,
+  "multiview_tracks": 169001,
+  "observations_total": 1728840,
+  "track_length_mean": 4.7795,
+  "har_source_tracks": 376940,
+  "triangulated_points_3d": 253903,
+  "view_breakdown": {
+    "input_views": 1576,
+    "c_plus_r_views": 572,
+    "core_views": 541,
+    "pose_recoverable_views": 31,
+    "scale_unobservable_views": 0,
+    "attractive_views": 984,
+    "accounted_views": 1556,
+    "unregistered_views": 20
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

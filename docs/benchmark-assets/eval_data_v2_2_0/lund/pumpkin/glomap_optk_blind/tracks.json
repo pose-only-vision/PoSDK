@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_pumpkin_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "pumpkin",
+  "arm": "glomap_optk_blind",
+  "input_views": 196,
+  "registered_views": 196,
+  "raw_keypoints_total": 1916724,
+  "raw_keypoints_mean_per_view": 9779.2,
+  "candidate_pairs": 13396,
+  "verified_pairs": 9820,
+  "init_tracks_total": 190458,
+  "tracks_total": 107646,
+  "two_view_tracks": null,
+  "multiview_tracks": 107646,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 107646
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_meadow_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "meadow",
+  "arm": "calib_auto",
+  "input_views": 15,
+  "registered_views": 15,
+  "raw_keypoints_total": 450000,
+  "raw_keypoints_mean_per_view": 30000.0,
+  "candidate_pairs": 105,
+  "verified_pairs": 47,
+  "rotation_graph_edges": 42,
+  "raw_total_matches": 12434,
+  "init_tracks_total": 6790,
+  "init_two_view_tracks": 5036,
+  "init_multiview_tracks": 1754,
+  "init_observations_total": 16662,
+  "tracks_total": 4447,
+  "two_view_tracks": 3526,
+  "multiview_tracks": 921,
+  "observations_total": 10406,
+  "track_length_mean": 2.34,
+  "har_source_tracks": 4448,
+  "triangulated_points_3d": 1907,
+  "view_breakdown": {
+    "input_views": 15,
+    "c_plus_r_views": 15,
+    "core_views": 15,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 15,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

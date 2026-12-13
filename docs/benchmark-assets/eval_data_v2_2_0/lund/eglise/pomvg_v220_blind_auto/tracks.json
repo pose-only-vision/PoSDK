@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_eglise_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "eglise",
+  "arm": "blind_auto",
+  "input_views": 85,
+  "registered_views": 85,
+  "raw_keypoints_total": 415361,
+  "raw_keypoints_mean_per_view": 4886.6,
+  "candidate_pairs": 3570,
+  "verified_pairs": 2263,
+  "rotation_graph_edges": 2213,
+  "raw_total_matches": 1426671,
+  "init_tracks_total": 37811,
+  "init_two_view_tracks": 15488,
+  "init_multiview_tracks": 22323,
+  "init_observations_total": 245501,
+  "tracks_total": 34808,
+  "two_view_tracks": 14903,
+  "multiview_tracks": 19905,
+  "observations_total": 216264,
+  "track_length_mean": 6.2131,
+  "har_source_tracks": 34851,
+  "triangulated_points_3d": 29883,
+  "view_breakdown": {
+    "input_views": 85,
+    "c_plus_r_views": 85,
+    "core_views": 85,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 85,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

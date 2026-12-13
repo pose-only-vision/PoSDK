@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_vercingetorix_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "vercingetorix",
+  "arm": "auto",
+  "input_views": 69,
+  "registered_views": 69,
+  "raw_keypoints_total": 152818,
+  "raw_keypoints_mean_per_view": 2214.75,
+  "candidate_pairs": 2346,
+  "verified_pairs": 434,
+  "rotation_graph_edges": 434,
+  "raw_total_matches": 175433,
+  "init_tracks_total": 18757,
+  "init_two_view_tracks": 7671,
+  "init_multiview_tracks": 11086,
+  "init_observations_total": 88032,
+  "tracks_total": 14405,
+  "two_view_tracks": 6272,
+  "multiview_tracks": 8133,
+  "observations_total": 61945,
+  "track_length_mean": 4.3002,
+  "har_source_tracks": 14411,
+  "triangulated_points_3d": 9574,
+  "view_breakdown": {
+    "input_views": 69,
+    "c_plus_r_views": 69,
+    "core_views": 69,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 69,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

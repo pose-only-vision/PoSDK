@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Thian_Hook_Keng_temple_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "Thian_Hook_Keng_temple",
+  "arm": "glomap_optk_blind",
+  "input_views": 138,
+  "registered_views": 138,
+  "raw_keypoints_total": 1742227,
+  "raw_keypoints_mean_per_view": 12624.83,
+  "candidate_pairs": 8201,
+  "verified_pairs": 6221,
+  "init_tracks_total": 215422,
+  "tracks_total": 95852,
+  "two_view_tracks": null,
+  "multiview_tracks": 95852,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 95852
+}

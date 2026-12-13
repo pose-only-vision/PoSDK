@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Alcatraz_west_side_gardens_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "Alcatraz_west_side_gardens",
+  "arm": "glomap_optk_blind",
+  "input_views": 419,
+  "registered_views": 419,
+  "raw_keypoints_total": 5384023,
+  "raw_keypoints_mean_per_view": 12849.7,
+  "candidate_pairs": 25361,
+  "verified_pairs": 23944,
+  "init_tracks_total": 583279,
+  "tracks_total": 203253,
+  "two_view_tracks": null,
+  "multiview_tracks": 203253,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 203253
+}

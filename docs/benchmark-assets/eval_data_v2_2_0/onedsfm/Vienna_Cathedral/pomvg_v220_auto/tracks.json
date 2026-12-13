@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Vienna_Cathedral_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Vienna_Cathedral",
+  "arm": "auto",
+  "input_views": 6288,
+  "registered_views": 955,
+  "raw_keypoints_total": 119153901,
+  "raw_keypoints_mean_per_view": 18949.41,
+  "candidate_pairs": 477678,
+  "verified_pairs": 50083,
+  "rotation_graph_edges": 33143,
+  "raw_total_matches": 35053293,
+  "init_tracks_total": 5456902,
+  "init_two_view_tracks": 3547383,
+  "init_multiview_tracks": 1909519,
+  "init_observations_total": 20847007,
+  "tracks_total": 682162,
+  "two_view_tracks": 402847,
+  "multiview_tracks": 279315,
+  "observations_total": 3626320,
+  "track_length_mean": 5.3159,
+  "har_source_tracks": 700938,
+  "triangulated_points_3d": 477805,
+  "view_breakdown": {
+    "input_views": 6288,
+    "c_plus_r_views": 955,
+    "core_views": 863,
+    "pose_recoverable_views": 92,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 955,
+    "unregistered_views": 5333
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

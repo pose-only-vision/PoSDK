@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_treehill_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "treehill",
+  "arm": "blind_auto",
+  "input_views": 141,
+  "registered_views": 141,
+  "raw_keypoints_total": 775500,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 7609,
+  "verified_pairs": 1086,
+  "rotation_graph_edges": 1081,
+  "raw_total_matches": 432139,
+  "init_tracks_total": 60231,
+  "init_two_view_tracks": 31008,
+  "init_multiview_tracks": 29223,
+  "init_observations_total": 241629,
+  "tracks_total": 51926,
+  "two_view_tracks": 29366,
+  "multiview_tracks": 22560,
+  "observations_total": 189150,
+  "track_length_mean": 3.6427,
+  "har_source_tracks": 51956,
+  "triangulated_points_3d": 37047,
+  "view_breakdown": {
+    "input_views": 141,
+    "c_plus_r_views": 141,
+    "core_views": 141,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 141,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

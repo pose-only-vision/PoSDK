@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Notre_Dame_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Notre_Dame",
+  "arm": "glomap_optk",
+  "input_views": 715,
+  "registered_views": 714,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 53294,
+  "verified_pairs": 41237,
+  "init_tracks_total": 365957,
+  "tracks_total": 177934,
+  "two_view_tracks": null,
+  "multiview_tracks": 177934,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 177934
+}

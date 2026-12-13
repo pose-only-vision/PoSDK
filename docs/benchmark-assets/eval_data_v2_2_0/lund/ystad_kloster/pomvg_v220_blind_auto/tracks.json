@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_ystad_kloster_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "ystad_kloster",
+  "arm": "blind_auto",
+  "input_views": 290,
+  "registered_views": 290,
+  "raw_keypoints_total": 3337783,
+  "raw_keypoints_mean_per_view": 11509.6,
+  "candidate_pairs": 16019,
+  "verified_pairs": 8207,
+  "rotation_graph_edges": 8161,
+  "raw_total_matches": 11144665,
+  "init_tracks_total": 289132,
+  "init_two_view_tracks": 103663,
+  "init_multiview_tracks": 185469,
+  "init_observations_total": 2155045,
+  "tracks_total": 272124,
+  "two_view_tracks": 91930,
+  "multiview_tracks": 180194,
+  "observations_total": 2037160,
+  "track_length_mean": 7.4861,
+  "har_source_tracks": 272196,
+  "triangulated_points_3d": 188774,
+  "view_breakdown": {
+    "input_views": 290,
+    "c_plus_r_views": 290,
+    "core_views": 290,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 290,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

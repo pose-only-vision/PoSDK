@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_exhibition_hall_glomap_optk",
+  "dataset": "eth3d_test",
+  "scene": "exhibition_hall",
+  "arm": "glomap_optk",
+  "input_views": 68,
+  "registered_views": 68,
+  "raw_keypoints_total": 889507,
+  "raw_keypoints_mean_per_view": 13080.99,
+  "candidate_pairs": 2274,
+  "verified_pairs": 1827,
+  "init_tracks_total": 99616,
+  "tracks_total": 50538,
+  "two_view_tracks": null,
+  "multiview_tracks": 50538,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 50538
+}

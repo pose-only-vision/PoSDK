@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_uwo2_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "uwo2",
+  "arm": "blind_auto",
+  "input_views": 692,
+  "registered_views": 692,
+  "raw_keypoints_total": 5408804,
+  "raw_keypoints_mean_per_view": 7816.19,
+  "candidate_pairs": 39687,
+  "verified_pairs": 24681,
+  "rotation_graph_edges": 24024,
+  "raw_total_matches": 14678104,
+  "init_tracks_total": 549104,
+  "init_two_view_tracks": 283356,
+  "init_multiview_tracks": 265748,
+  "init_observations_total": 2918591,
+  "tracks_total": 433071,
+  "two_view_tracks": 206657,
+  "multiview_tracks": 226414,
+  "observations_total": 2438051,
+  "track_length_mean": 5.6297,
+  "har_source_tracks": 433622,
+  "triangulated_points_3d": 218985,
+  "view_breakdown": {
+    "input_views": 692,
+    "c_plus_r_views": 692,
+    "core_views": 692,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 692,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

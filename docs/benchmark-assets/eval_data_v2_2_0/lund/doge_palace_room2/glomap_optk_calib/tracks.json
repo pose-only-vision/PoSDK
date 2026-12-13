@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_doge_palace_room2_glomap_optk",
+  "dataset": "lund",
+  "scene": "doge_palace_room2",
+  "arm": "glomap_optk",
+  "input_views": 50,
+  "registered_views": 50,
+  "raw_keypoints_total": 517223,
+  "raw_keypoints_mean_per_view": 10344.46,
+  "candidate_pairs": 1062,
+  "verified_pairs": 835,
+  "init_tracks_total": 67814,
+  "tracks_total": 38365,
+  "two_view_tracks": null,
+  "multiview_tracks": 38365,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 38365
+}

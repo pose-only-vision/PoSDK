@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_morning_apartment_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "morning_apartment",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 291721,
+  "raw_keypoints_mean_per_view": 1944.81,
+  "candidate_pairs": 8426,
+  "verified_pairs": 4905,
+  "rotation_graph_edges": 4641,
+  "raw_total_matches": 992498,
+  "init_tracks_total": 24474,
+  "init_two_view_tracks": 7921,
+  "init_multiview_tracks": 16553,
+  "init_observations_total": 204239,
+  "tracks_total": 24927,
+  "two_view_tracks": 8019,
+  "multiview_tracks": 16908,
+  "observations_total": 185661,
+  "track_length_mean": 7.4482,
+  "har_source_tracks": 25004,
+  "triangulated_points_3d": 16188,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

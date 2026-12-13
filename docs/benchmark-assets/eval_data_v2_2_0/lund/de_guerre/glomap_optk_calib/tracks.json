@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_de_guerre_glomap_optk",
+  "dataset": "lund",
+  "scene": "de_guerre",
+  "arm": "glomap_optk",
+  "input_views": 35,
+  "registered_views": 35,
+  "raw_keypoints_total": 460526,
+  "raw_keypoints_mean_per_view": 13157.89,
+  "candidate_pairs": 595,
+  "verified_pairs": 594,
+  "init_tracks_total": 64295,
+  "tracks_total": 41208,
+  "two_view_tracks": null,
+  "multiview_tracks": 41208,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 41208
+}

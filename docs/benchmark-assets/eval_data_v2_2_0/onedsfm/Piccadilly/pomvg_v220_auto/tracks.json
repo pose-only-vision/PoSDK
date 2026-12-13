@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Piccadilly_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Piccadilly",
+  "arm": "auto",
+  "input_views": 7351,
+  "registered_views": 2576,
+  "raw_keypoints_total": 94224567,
+  "raw_keypoints_mean_per_view": 12817.93,
+  "candidate_pairs": 547935,
+  "verified_pairs": 49036,
+  "rotation_graph_edges": 42079,
+  "raw_total_matches": 24011691,
+  "init_tracks_total": 4170918,
+  "init_two_view_tracks": 2789144,
+  "init_multiview_tracks": 1381774,
+  "init_observations_total": 16793319,
+  "tracks_total": 821617,
+  "two_view_tracks": 521350,
+  "multiview_tracks": 300267,
+  "observations_total": 3536413,
+  "track_length_mean": 4.3042,
+  "har_source_tracks": 889519,
+  "triangulated_points_3d": 459027,
+  "view_breakdown": {
+    "input_views": 7351,
+    "c_plus_r_views": 2576,
+    "core_views": 2274,
+    "pose_recoverable_views": 302,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 2576,
+    "unregistered_views": 4775
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

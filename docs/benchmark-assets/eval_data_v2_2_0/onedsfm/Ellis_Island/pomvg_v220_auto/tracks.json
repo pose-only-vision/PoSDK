@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Ellis_Island_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Ellis_Island",
+  "arm": "auto",
+  "input_views": 2587,
+  "registered_views": 368,
+  "raw_keypoints_total": 37286782,
+  "raw_keypoints_mean_per_view": 14413.14,
+  "candidate_pairs": 207930,
+  "verified_pairs": 15268,
+  "rotation_graph_edges": 12055,
+  "raw_total_matches": 8878970,
+  "init_tracks_total": 1689655,
+  "init_two_view_tracks": 1086846,
+  "init_multiview_tracks": 602809,
+  "init_observations_total": 6517809,
+  "tracks_total": 251976,
+  "two_view_tracks": 150080,
+  "multiview_tracks": 101896,
+  "observations_total": 1114879,
+  "track_length_mean": 4.4245,
+  "har_source_tracks": 253442,
+  "triangulated_points_3d": 150681,
+  "view_breakdown": {
+    "input_views": 2587,
+    "c_plus_r_views": 368,
+    "core_views": 299,
+    "pose_recoverable_views": 69,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 368,
+    "unregistered_views": 2219
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

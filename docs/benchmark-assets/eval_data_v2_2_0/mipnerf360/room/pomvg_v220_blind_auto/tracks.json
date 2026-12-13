@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_room_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "room",
+  "arm": "blind_auto",
+  "input_views": 311,
+  "registered_views": 311,
+  "raw_keypoints_total": 957849,
+  "raw_keypoints_mean_per_view": 3079.9,
+  "candidate_pairs": 17105,
+  "verified_pairs": 10709,
+  "rotation_graph_edges": 10644,
+  "raw_total_matches": 3693638,
+  "init_tracks_total": 87173,
+  "init_two_view_tracks": 31192,
+  "init_multiview_tracks": 55981,
+  "init_observations_total": 670082,
+  "tracks_total": 83981,
+  "two_view_tracks": 32306,
+  "multiview_tracks": 51675,
+  "observations_total": 578039,
+  "track_length_mean": 6.883,
+  "har_source_tracks": 84213,
+  "triangulated_points_3d": 55112,
+  "view_breakdown": {
+    "input_views": 311,
+    "c_plus_r_views": 311,
+    "core_views": 311,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 311,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

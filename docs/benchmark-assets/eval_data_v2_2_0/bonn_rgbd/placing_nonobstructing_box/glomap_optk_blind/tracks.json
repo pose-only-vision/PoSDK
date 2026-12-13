@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_placing_nonobstructing_box_glomap_optk",
+  "dataset": "bonn_rgbd",
+  "scene": "placing_nonobstructing_box",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 46097,
+  "raw_keypoints_mean_per_view": 1024.38,
+  "candidate_pairs": 977,
+  "verified_pairs": 961,
+  "init_tracks_total": 4566,
+  "tracks_total": 2681,
+  "two_view_tracks": null,
+  "multiview_tracks": 2681,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 2681
+}

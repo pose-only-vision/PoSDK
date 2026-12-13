@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Alcatraz_water_tower_glomap_optk",
+  "dataset": "lund",
+  "scene": "Alcatraz_water_tower",
+  "arm": "glomap_optk",
+  "input_views": 172,
+  "registered_views": 172,
+  "raw_keypoints_total": 2701098,
+  "raw_keypoints_mean_per_view": 15704.06,
+  "candidate_pairs": 10278,
+  "verified_pairs": 10278,
+  "init_tracks_total": 214091,
+  "tracks_total": 124124,
+  "two_view_tracks": null,
+  "multiview_tracks": 124124,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 124124
+}

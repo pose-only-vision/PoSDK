@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_kitchen_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "kitchen",
+  "arm": "blind_auto",
+  "input_views": 279,
+  "registered_views": 279,
+  "raw_keypoints_total": 2068229,
+  "raw_keypoints_mean_per_view": 7413.01,
+  "candidate_pairs": 14395,
+  "verified_pairs": 4934,
+  "rotation_graph_edges": 4906,
+  "raw_total_matches": 4292717,
+  "init_tracks_total": 182133,
+  "init_two_view_tracks": 65675,
+  "init_multiview_tracks": 116458,
+  "init_observations_total": 1271971,
+  "tracks_total": 172771,
+  "two_view_tracks": 66001,
+  "multiview_tracks": 106770,
+  "observations_total": 1152620,
+  "track_length_mean": 6.6714,
+  "har_source_tracks": 173007,
+  "triangulated_points_3d": 144971,
+  "view_breakdown": {
+    "input_views": 279,
+    "c_plus_r_views": 279,
+    "core_views": 279,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 279,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

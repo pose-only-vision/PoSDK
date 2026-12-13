@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_porta_san_donato_glomap_optk",
+  "dataset": "lund",
+  "scene": "porta_san_donato",
+  "arm": "glomap_optk",
+  "input_views": 141,
+  "registered_views": 141,
+  "raw_keypoints_total": 1830667,
+  "raw_keypoints_mean_per_view": 12983.45,
+  "candidate_pairs": 8405,
+  "verified_pairs": 8371,
+  "init_tracks_total": 155071,
+  "tracks_total": 90199,
+  "two_view_tracks": null,
+  "multiview_tracks": 90199,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 90199
+}
