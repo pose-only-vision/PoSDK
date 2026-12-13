@@ -3496,8 +3496,595 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function initV220SummaryPngExport(root) {
+    if (!root.classList.contains('benchmark-v220')) return;
+    const isZh = ((root.dataset.lang || document.documentElement.lang || 'zh').toLowerCase().startsWith('zh'));
+    const FONT = '-apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif';
+    const buttons = Array.from(root.querySelectorAll('button[data-export-png]'));
+    if (!buttons.length) return;
+
+    function roundRectPath(ctx, x, y, w, h, r) {
+      const rr = Math.max(0, Math.min(r, w * 0.5, h * 0.5));
+      ctx.beginPath();
+      ctx.moveTo(x + rr, y);
+      ctx.lineTo(x + w - rr, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + rr);
+      ctx.lineTo(x + w, y + h - rr);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - rr, y + h);
+      ctx.lineTo(x + rr, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - rr);
+      ctx.lineTo(x, y + rr);
+      ctx.quadraticCurveTo(x, y, x + rr, y);
+      ctx.closePath();
+    }
+
+    function wrapText(ctx, text, maxW) {
+      const clean = String(text || '').replace(/\s+/g, ' ').trim();
+      if (!clean || maxW <= 20) return [];
+      const lines = [];
+      let cur = '';
+      for (const ch of clean) {
+        const next = cur + ch;
+        if (ctx.measureText(next).width > maxW && cur) {
+          if (ch === ' ') {
+            lines.push(cur);
+            cur = '';
+            continue;
+          }
+          const sp = cur.lastIndexOf(' ');
+          if (sp > cur.length * 0.45 && /[\x20-\x7e]/.test(ch)) {
+            lines.push(cur.slice(0, sp));
+            cur = cur.slice(sp + 1) + ch;
+          } else {
+            lines.push(cur);
+            cur = ch;
+          }
+        } else {
+          cur = next;
+        }
+      }
+      if (cur) lines.push(cur);
+      return lines;
+    }
+
+    function splitHeaderCell(th) {
+      const small = th.querySelector('small');
+      const sub = small ? small.textContent.replace(/\s+/g, ' ').trim() : '';
+      const clone = th.cloneNode(true);
+      clone.querySelectorAll('small').forEach(el => el.remove());
+      const main = clone.textContent.replace(/\s+/g, ' ').trim();
+      const align = th.classList.contains('col-right') ? 'right' : (th.classList.contains('col-left') ? 'left' : 'center');
+      return { main, sub, align };
+    }
+
+    function parseMetricCell(td) {
+      const clone = td.cloneNode(true);
+      const subEl = clone.querySelector('small, .v220-num-sub');
+      const sub = subEl ? subEl.textContent.replace(/\s+/g, ' ').trim() : '';
+      if (subEl) subEl.remove();
+      const ratioEl = td.querySelector('.v220-scene-ratio');
+      const main = clone.textContent.replace(/\s+/g, ' ').trim();
+      const isNa = td.classList.contains('is-na') || main === '—' || main === '-';
+      const isWin = Boolean(td.querySelector('strong.v220-win, .v220-psd-cell.is-win'));
+      const isPartial = Boolean(ratioEl && ratioEl.classList.contains('is-partial'));
+      return { main, sub, isNa, isWin, isPartial };
+    }
+
+    function exportSummaryCardPng(card) {
+      const table = card.querySelector('table.v220-overview-table');
+      if (!table) throw new Error('Summary table missing');
+
+      const title = (card.querySelector('.v220-summary-head h3')?.textContent || '').trim();
+      const subtitle = (card.querySelector('.v220-summary-head p')?.textContent || '').trim();
+      const footNote = (card.querySelector('.bench-method-note.is-compact')?.textContent || '').replace(/\s+/g, ' ').trim();
+      const chips = Array.from(card.querySelectorAll('.v220-legend-items > span')).map(el => ({
+        text: el.textContent.trim(),
+        kind: el.classList.contains('is-pomvg') ? 'pomvg' : (el.classList.contains('is-baseline') ? 'baseline' : 'win')
+      }));
+
+      const headers = Array.from(table.querySelectorAll('thead th')).map(splitHeaderCell);
+      const bodyRows = Array.from(table.querySelectorAll('tbody tr'));
+      const dsGroups = [];
+      const rows = [];
+      let curGroup = null;
+
+      bodyRows.forEach(tr => {
+        const dsTh = tr.querySelector('th.v220-ds-cell');
+        if (dsTh) {
+          curGroup = {
+            name: (dsTh.querySelector('.v220-ds-name')?.textContent || '').trim(),
+            count: (dsTh.querySelector('.v220-ds-count')?.textContent || '').trim(),
+            type: (dsTh.querySelector('.v220-ds-type')?.textContent || '').trim(),
+            isRefFree: dsTh.classList.contains('is-reffree'),
+            rowStart: rows.length,
+            rowCount: 0
+          };
+          dsGroups.push(curGroup);
+        }
+        const cells = Array.from(tr.children).filter(el => !el.classList.contains('v220-ds-cell'));
+        const methodTd = cells[0];
+        const methodMain = (methodTd?.querySelector('.bench-method-main')?.textContent || '').trim();
+        const regimeTxt = (methodTd?.querySelector('.v220-regime-tag')?.textContent || '').trim();
+        const regimeKind = methodTd?.querySelector('.v220-regime-tag')?.classList.contains('is-blind')
+          ? 'blind'
+          : (methodTd?.querySelector('.v220-regime-tag')?.classList.contains('is-exif') ? 'exif' : 'calib');
+        const noteEl = methodTd?.querySelector('.v220-row-note');
+        const noteTxt = noteEl ? noteEl.textContent.replace(/\s+/g, ' ').trim() : '';
+        const noteWarn = Boolean(noteEl && noteEl.classList.contains('is-warn'));
+
+        const timeTd = cells[cells.length - 1];
+        const spTxt = (timeTd?.querySelector('.v220-speedup')?.textContent || '').trim();
+        const tStrong = timeTd?.querySelector('strong.v220-win');
+        const timeVal = (tStrong ? tStrong.textContent : (timeTd?.querySelector('span:not(.v220-speedup)')?.textContent || timeTd?.textContent || '')).trim();
+        const metrics = cells.slice(1, -1).map(parseMetricCell);
+
+        const rowObj = {
+          isPomvg: tr.classList.contains('is-pomvg-row'),
+          isBaseline: tr.classList.contains('is-baseline-row'),
+          isGroupStart: tr.classList.contains('bench-ds-group-start'),
+          isRegimeSplit: tr.classList.contains('bench-regime-split'),
+          methodMain,
+          regimeTxt,
+          regimeKind,
+          noteTxt,
+          noteWarn,
+          metrics,
+          time: { spTxt, val: timeVal, isWin: Boolean(tStrong) }
+        };
+        rows.push(rowObj);
+        if (curGroup) curGroup.rowCount += 1;
+      });
+
+      const mCanvas = document.createElement('canvas');
+      const mCtx = mCanvas.getContext('2d');
+      const colWidths = headers.map((h, ci) => {
+        mCtx.font = `700 12px ${FONT}`;
+        const w1 = mCtx.measureText(h.main).width;
+        mCtx.font = `500 10.5px ${FONT}`;
+        const w2 = h.sub ? mCtx.measureText(h.sub).width : 0;
+        return Math.ceil(Math.max(w1, w2) + 34);
+      });
+      colWidths[0] = Math.max(colWidths[0], 190);
+      dsGroups.forEach(g => {
+        mCtx.font = `700 13px ${FONT}`;
+        const nw = mCtx.measureText(`${g.name} →`).width + 28;
+        mCtx.font = `600 10.5px ${FONT}`;
+        const c1 = g.count ? mCtx.measureText(g.count).width + 12 : 0;
+        mCtx.font = `700 10.5px ${FONT}`;
+        const c2 = g.type ? mCtx.measureText(g.type).width + 12 : 0;
+        const badgeRowW = 14 + c1 + (c2 ? 5 + c2 : 0) + 12;
+        colWidths[0] = Math.max(colWidths[0], Math.ceil(Math.max(nw, badgeRowW)));
+      });
+
+      rows.forEach(r => {
+        mCtx.font = `700 12.5px ${FONT}`;
+        const mW = mCtx.measureText(r.methodMain).width;
+        mCtx.font = `700 10.5px ${FONT}`;
+        const regW = r.regimeTxt ? mCtx.measureText(r.regimeTxt).width + 18 : 0;
+        const noteMinW = r.noteTxt ? 250 : 0;
+        colWidths[1] = Math.max(colWidths[1], Math.ceil(Math.max(mW + regW + 40, noteMinW + 34)));
+
+        r.metrics.forEach((cell, idx) => {
+          const ci = idx + 2;
+          if (ci >= colWidths.length - 1) return;
+          mCtx.font = `${cell.isWin ? 700 : 600} 12px ${FONT}`;
+          const mw = mCtx.measureText(cell.main).width;
+          mCtx.font = `500 10.5px ${FONT}`;
+          const sw = cell.sub ? mCtx.measureText(cell.sub).width : 0;
+          colWidths[ci] = Math.max(colWidths[ci], Math.ceil(Math.max(mw, sw) + 34));
+        });
+
+        mCtx.font = `700 10.5px ${FONT}`;
+        const spW = r.time.spTxt ? mCtx.measureText(r.time.spTxt).width + 20 : 0;
+        mCtx.font = `${r.time.isWin ? 700 : 600} 12px ${FONT}`;
+        const tvW = mCtx.measureText(r.time.val).width;
+        colWidths[colWidths.length - 1] = Math.max(colWidths[colWidths.length - 1], Math.ceil(spW + tvW + 36));
+      });
+
+      const methodNoteMaxW = Math.max(210, colWidths[1] - 36);
+      const rowHeights = rows.map(r => {
+        let h = 44;
+        if (r.noteTxt) {
+          mCtx.font = `500 10.5px ${FONT}`;
+          r.noteLines = wrapText(mCtx, r.noteTxt, methodNoteMaxW - 14);
+          h += r.noteLines.length * 14 + 14;
+        } else {
+          r.noteLines = [];
+        }
+        return h;
+      });
+      dsGroups.forEach(g => {
+        const minGroupH = 68;
+        let sum = 0;
+        for (let i = 0; i < g.rowCount; i += 1) sum += rowHeights[g.rowStart + i];
+        if (sum < minGroupH && g.rowCount > 0) {
+          const extra = Math.ceil((minGroupH - sum) / g.rowCount);
+          for (let i = 0; i < g.rowCount; i += 1) rowHeights[g.rowStart + i] += extra;
+        }
+      });
+
+      const tableW = colWidths.reduce((a, b) => a + b, 0);
+      const cardPad = 28;
+      const totalW = tableW + cardPad * 2;
+      const headerH = 54;
+      const bodyH = rowHeights.reduce((a, b) => a + b, 0);
+
+      mCtx.font = `700 20px ${FONT}`;
+      const titleLines = wrapText(mCtx, title, tableW);
+      mCtx.font = `400 12.5px ${FONT}`;
+      const subLines = wrapText(mCtx, subtitle, tableW);
+      mCtx.font = `400 11.5px ${FONT}`;
+      const footLines = wrapText(mCtx, footNote, tableW - 24);
+
+      const topTitleH = titleLines.length * 26 + (subLines.length ? subLines.length * 18 + 6 : 0);
+      const legendH = 38;
+      const footH = footLines.length ? footLines.length * 17 + 22 : 0;
+      const totalH = cardPad + topTitleH + legendH + headerH + bodyH + (footH ? footH + 14 : 0) + cardPad;
+
+      const dpr = Math.min(2, Math.floor(16000 / Math.max(1, totalH)) || 1);
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.round(totalW * dpr);
+      canvas.height = Math.round(totalH * dpr);
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+      ctx.textBaseline = 'middle';
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, totalW, totalH);
+
+      let curY = cardPad;
+      ctx.fillStyle = '#0f172a';
+      ctx.font = `700 20px ${FONT}`;
+      ctx.textAlign = 'left';
+      titleLines.forEach(ln => {
+        ctx.fillText(ln, cardPad, curY + 13);
+        curY += 26;
+      });
+      if (subLines.length) {
+        curY += 4;
+        ctx.fillStyle = '#475569';
+        ctx.font = `400 12.5px ${FONT}`;
+        subLines.forEach(ln => {
+          ctx.fillText(ln, cardPad, curY + 9);
+          curY += 18;
+        });
+      }
+      curY += 10;
+
+      // Legend bar
+      let lx = cardPad;
+      chips.forEach(ch => {
+        ctx.font = `600 11.5px ${FONT}`;
+        const tw = ctx.measureText(ch.text).width;
+        const dot = ch.kind === 'win' ? 0 : 12;
+        const pw = tw + 22 + dot;
+        roundRectPath(ctx, lx, curY, pw, 26, 13);
+        if (ch.kind === 'pomvg') {
+          ctx.fillStyle = '#eff6ff';
+          ctx.fill();
+          ctx.strokeStyle = '#bfdbfe';
+          ctx.stroke();
+          ctx.fillStyle = '#2563eb';
+          ctx.beginPath();
+          ctx.arc(lx + 13, curY + 13, 4, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#1d4ed8';
+        } else if (ch.kind === 'baseline') {
+          ctx.fillStyle = '#fff7ed';
+          ctx.fill();
+          ctx.strokeStyle = '#fed7aa';
+          ctx.stroke();
+          ctx.fillStyle = '#ea580c';
+          ctx.beginPath();
+          ctx.arc(lx + 13, curY + 13, 4, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = '#c2410c';
+        } else {
+          ctx.fillStyle = '#ecfdf5';
+          ctx.fill();
+          ctx.strokeStyle = '#a7f3d0';
+          ctx.stroke();
+          ctx.fillStyle = '#047857';
+        }
+        ctx.textAlign = 'left';
+        ctx.fillText(ch.text, lx + 11 + dot, curY + 13.5);
+        lx += pw + 8;
+      });
+      curY += legendH;
+
+      const tableX = cardPad;
+      const tableY = curY;
+      const tableH = headerH + bodyH;
+      const colXs = [tableX];
+      colWidths.forEach(w => colXs.push(colXs[colXs.length - 1] + w));
+
+      ctx.save();
+      roundRectPath(ctx, tableX, tableY, tableW, tableH, 10);
+      ctx.clip();
+
+      // Table header
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(tableX, tableY, tableW, headerH);
+      headers.forEach((h, ci) => {
+        const cx = colXs[ci];
+        const cw = colWidths[ci];
+        ctx.textAlign = h.align;
+        const tx = h.align === 'left' ? cx + 16 : (h.align === 'right' ? cx + cw - 16 : cx + cw * 0.5);
+        ctx.fillStyle = '#0f172a';
+        ctx.font = `700 12px ${FONT}`;
+        ctx.fillText(h.main, tx, h.sub ? tableY + 20 : tableY + headerH * 0.5);
+        if (h.sub) {
+          ctx.fillStyle = '#64748b';
+          ctx.font = `500 10.5px ${FONT}`;
+          ctx.fillText(h.sub, tx, tableY + 37);
+        }
+      });
+
+      // Table body rows
+      let ry = tableY + headerH;
+      const rowTops = [];
+      rows.forEach((r, ri) => {
+        const rh = rowHeights[ri];
+        rowTops.push(ry);
+        const bg = r.isPomvg ? '#eff6ff' : (r.isBaseline ? '#fff7ed' : '#ffffff');
+        ctx.fillStyle = bg;
+        ctx.fillRect(colXs[1], ry, tableW - colWidths[0], rh);
+
+        // Left bar inside method column
+        ctx.fillStyle = r.isPomvg ? '#1d4ed8' : '#ea580c';
+        ctx.fillRect(colXs[1], ry, 3.5, rh);
+
+        // Method cell
+        const mx = colXs[1] + 16;
+        const methodCenterY = r.noteLines.length ? ry + 21 : ry + rh * 0.5;
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#0f172a';
+        ctx.font = `700 12.5px ${FONT}`;
+        ctx.fillText(r.methodMain, mx, methodCenterY);
+        if (r.regimeTxt) {
+          const mW = ctx.measureText(r.methodMain).width;
+          ctx.font = `700 10.5px ${FONT}`;
+          const pillW = ctx.measureText(r.regimeTxt).width + 14;
+          const px = mx + mW + 8;
+          const py = methodCenterY - 9.5;
+          roundRectPath(ctx, px, py, pillW, 19, 9.5);
+          ctx.fillStyle = r.regimeKind === 'blind' ? '#f5f3ff' : (r.regimeKind === 'exif' ? '#ecfeff' : '#eff6ff');
+          ctx.fill();
+          ctx.strokeStyle = r.regimeKind === 'blind' ? '#ddd6fe' : (r.regimeKind === 'exif' ? '#a5f3fc' : '#bfdbfe');
+          ctx.stroke();
+          ctx.fillStyle = r.regimeKind === 'blind' ? '#6d28d9' : (r.regimeKind === 'exif' ? '#0e7490' : '#1d4ed8');
+          ctx.fillText(r.regimeTxt, px + 7, methodCenterY + 0.5);
+        }
+        if (r.noteLines.length) {
+          const boxX = mx;
+          const boxY = ry + 34;
+          const boxW = methodNoteMaxW;
+          const boxH = r.noteLines.length * 14 + 10;
+          roundRectPath(ctx, boxX, boxY, boxW, boxH, 6);
+          ctx.fillStyle = r.noteWarn ? '#fffbeb' : '#f8fafc';
+          ctx.fill();
+          ctx.strokeStyle = r.noteWarn ? '#fde68a' : '#e2e8f0';
+          ctx.stroke();
+          ctx.fillStyle = r.noteWarn ? '#92400e' : '#475569';
+          ctx.font = `500 10.5px ${FONT}`;
+          r.noteLines.forEach((ln, li) => {
+            ctx.fillText(ln, boxX + 7, boxY + 11 + li * 14);
+          });
+        }
+
+        // Metric cells
+        const winCol = r.isPomvg ? '#1d4ed8' : (r.isBaseline ? '#c2410c' : '#0f172a');
+        r.metrics.forEach((cell, idx) => {
+          const ci = idx + 2;
+          const cx = colXs[ci] + colWidths[ci] * 0.5;
+          ctx.textAlign = 'center';
+          if (cell.isPartial) {
+            ctx.font = `700 11.5px ${FONT}`;
+            const pw = ctx.measureText(cell.main).width + 14;
+            const cy = cell.sub ? ry + 15 : ry + rh * 0.5;
+            roundRectPath(ctx, cx - pw * 0.5, cy - 9.5, pw, 19, 9.5);
+            ctx.fillStyle = '#fef3c7';
+            ctx.fill();
+            ctx.strokeStyle = '#fde68a';
+            ctx.stroke();
+            ctx.fillStyle = '#b45309';
+            ctx.fillText(cell.main, cx, cy + 0.5);
+          } else {
+            ctx.font = `${cell.isWin ? 700 : 600} 12px ${FONT}`;
+            ctx.fillStyle = cell.isNa ? '#94a3b8' : (cell.isWin ? winCol : '#1e293b');
+            ctx.fillText(cell.main, cx, cell.sub ? ry + 16 : ry + rh * 0.5);
+          }
+          if (cell.sub) {
+            ctx.font = `500 10.5px ${FONT}`;
+            ctx.fillStyle = '#64748b';
+            ctx.fillText(cell.sub, cx, ry + 32);
+          }
+        });
+
+        // Total time cell
+        const tcIdx = colWidths.length - 1;
+        const tRight = colXs[tcIdx] + colWidths[tcIdx] - 16;
+        const tcY = ry + rh * 0.5;
+        ctx.textAlign = 'right';
+        ctx.font = `${r.time.isWin ? 700 : 600} 12px ${FONT}`;
+        ctx.fillStyle = r.time.isWin ? winCol : '#1e293b';
+        ctx.fillText(r.time.val, tRight, tcY);
+        if (r.time.spTxt) {
+          const tvW = ctx.measureText(r.time.val).width;
+          ctx.font = `700 10.5px ${FONT}`;
+          const spW = ctx.measureText(r.time.spTxt).width + 12;
+          const spX = tRight - tvW - 8 - spW;
+          roundRectPath(ctx, spX, tcY - 9.5, spW, 19, 9.5);
+          ctx.fillStyle = '#ecfdf5';
+          ctx.fill();
+          ctx.strokeStyle = '#86efac';
+          ctx.stroke();
+          ctx.fillStyle = '#047857';
+          ctx.textAlign = 'center';
+          ctx.fillText(r.time.spTxt, spX + spW * 0.5, tcY + 0.5);
+        }
+
+        // Row horizontal border
+        ctx.beginPath();
+        ctx.lineWidth = r.isGroupStart ? 1.5 : 1;
+        ctx.strokeStyle = r.isGroupStart ? '#cbd5e1' : (r.isRegimeSplit ? '#cbd5e1' : '#e2e8f0');
+        ctx.setLineDash(r.isRegimeSplit && !r.isGroupStart ? [4, 3] : []);
+        const startX = r.isGroupStart ? tableX : colXs[1];
+        ctx.moveTo(startX, ry);
+        ctx.lineTo(tableX + tableW, ry);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ry += rh;
+      });
+
+      // Header bottom divider
+      ctx.beginPath();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.moveTo(tableX, tableY + headerH);
+      ctx.lineTo(tableX + tableW, tableY + headerH);
+      ctx.stroke();
+
+      // Merged rowspan Dataset cells on column 0
+      dsGroups.forEach((g, gi) => {
+        const gy = rowTops[g.rowStart];
+        let gh = 0;
+        for (let i = 0; i < g.rowCount; i += 1) gh += rowHeights[g.rowStart + i];
+        ctx.fillStyle = '#fcfdff';
+        ctx.fillRect(tableX, gy, colWidths[0], gh);
+        ctx.fillStyle = g.isRefFree ? '#6366f1' : '#2563eb';
+        ctx.fillRect(tableX, gy, 3.5, gh);
+        if (gi > 0) {
+          ctx.beginPath();
+          ctx.lineWidth = 1.5;
+          ctx.strokeStyle = '#cbd5e1';
+          ctx.moveTo(tableX, gy);
+          ctx.lineTo(colXs[1], gy);
+          ctx.stroke();
+        }
+        ctx.textAlign = 'left';
+        ctx.fillStyle = '#0f172a';
+        ctx.font = `700 13px ${FONT}`;
+        ctx.fillText(`${g.name} →`, tableX + 14, gy + 21);
+
+        let bx = tableX + 14;
+        const by = gy + 35;
+        ctx.font = `600 10.5px ${FONT}`;
+        const cw1 = ctx.measureText(g.count).width + 12;
+        roundRectPath(ctx, bx, by, cw1, 18, 9);
+        ctx.fillStyle = '#f1f5f9';
+        ctx.fill();
+        ctx.strokeStyle = '#e2e8f0';
+        ctx.stroke();
+        ctx.fillStyle = '#475569';
+        ctx.fillText(g.count, bx + 6, by + 9.5);
+        bx += cw1 + 5;
+
+        if (g.type) {
+          ctx.font = `700 10.5px ${FONT}`;
+          const tw2 = ctx.measureText(g.type).width + 12;
+          if (bx + tw2 <= colXs[1] - 6) {
+            roundRectPath(ctx, bx, by, tw2, 18, 9);
+            ctx.fillStyle = g.isRefFree ? '#eef2ff' : '#ecfdf5';
+            ctx.fill();
+            ctx.strokeStyle = g.isRefFree ? '#c7d2fe' : '#a7f3d0';
+            ctx.stroke();
+            ctx.fillStyle = g.isRefFree ? '#4338ca' : '#047857';
+            ctx.fillText(g.type, bx + 6, by + 9.5);
+          }
+        }
+      });
+
+      // Vertical divider after dataset column
+      ctx.beginPath();
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.moveTo(colXs[1], tableY + headerH);
+      ctx.lineTo(colXs[1], tableY + tableH);
+      ctx.stroke();
+
+      ctx.restore();
+
+      // Table outer border
+      roundRectPath(ctx, tableX, tableY, tableW, tableH, 10);
+      ctx.lineWidth = 1.25;
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.stroke();
+
+      // Footnote box
+      if (footLines.length) {
+        const fy = tableY + tableH + 14;
+        roundRectPath(ctx, tableX, fy, tableW, footH, 8);
+        ctx.fillStyle = '#f8fafc';
+        ctx.fill();
+        ctx.strokeStyle = '#e2e8f0';
+        ctx.stroke();
+        ctx.fillStyle = '#475569';
+        ctx.font = `400 11.5px ${FONT}`;
+        ctx.textAlign = 'left';
+        footLines.forEach((ln, li) => {
+          ctx.fillText(ln, tableX + 12, fy + 18 + li * 17);
+        });
+      }
+      return canvas;
+    }
+
+    buttons.forEach(btn => {
+      const idleLabel = btn.textContent.trim();
+      btn.addEventListener('click', () => {
+        const card = document.getElementById(btn.dataset.exportPng || '');
+        if (!card || btn.disabled) return;
+        btn.disabled = true;
+        btn.classList.add('is-busy');
+        btn.classList.remove('is-done');
+        btn.textContent = isZh ? '正在生成 PNG…' : 'Rendering PNG…';
+        window.requestAnimationFrame(() => {
+          try {
+            const canvas = exportSummaryCardPng(card);
+            const fname = `PoMVG_v3.0.0_Cross_Dataset_Benchmark_Summary_${isZh ? 'zh' : 'en'}.png`;
+            const finish = url => {
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = fname;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              btn.disabled = false;
+              btn.classList.remove('is-busy');
+              btn.classList.add('is-done');
+              btn.textContent = isZh ? '已导出 PNG ✓' : 'Exported PNG ✓';
+              window.setTimeout(() => {
+                btn.classList.remove('is-done');
+                btn.textContent = idleLabel;
+              }, 2400);
+            };
+            if (typeof canvas.toBlob === 'function') {
+              canvas.toBlob(blob => {
+                if (!blob) {
+                  finish(canvas.toDataURL('image/png'));
+                  return;
+                }
+                const objUrl = URL.createObjectURL(blob);
+                finish(objUrl);
+                window.setTimeout(() => URL.revokeObjectURL(objUrl), 30000);
+              }, 'image/png');
+            } else {
+              finish(canvas.toDataURL('image/png'));
+            }
+          } catch (err) {
+            btn.disabled = false;
+            btn.classList.remove('is-busy');
+            btn.textContent = isZh ? '导出失败' : 'Export Failed';
+            window.setTimeout(() => { btn.textContent = idleLabel; }, 2400);
+          }
+        });
+      });
+    });
+  }
+
   initKittiWorkbench(dashboard);
   initV220Cloud3DViewer(dashboard);
+  initV220SummaryPngExport(dashboard);
   update();
   revealTarget(window.location.hash);
 });
