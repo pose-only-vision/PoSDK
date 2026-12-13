@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Union_Square_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Union_Square",
+  "arm": "auto",
+  "input_views": 5961,
+  "registered_views": 786,
+  "raw_keypoints_total": 83036526,
+  "raw_keypoints_mean_per_view": 13929.97,
+  "candidate_pairs": 439933,
+  "verified_pairs": 16001,
+  "rotation_graph_edges": 8416,
+  "raw_total_matches": 12464161,
+  "init_tracks_total": 3278204,
+  "init_two_view_tracks": 2322769,
+  "init_multiview_tracks": 955435,
+  "init_observations_total": 11472893,
+  "tracks_total": 257366,
+  "two_view_tracks": 158773,
+  "multiview_tracks": 98593,
+  "observations_total": 1033045,
+  "track_length_mean": 4.0139,
+  "har_source_tracks": 280564,
+  "triangulated_points_3d": 98758,
+  "view_breakdown": {
+    "input_views": 5961,
+    "c_plus_r_views": 786,
+    "core_views": 673,
+    "pose_recoverable_views": 113,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 786,
+    "unregistered_views": 5175
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

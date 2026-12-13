@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Buddah_tooth_relic_temple_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Buddah_tooth_relic_temple",
+  "arm": "blind_auto",
+  "input_views": 162,
+  "registered_views": 162,
+  "raw_keypoints_total": 965440,
+  "raw_keypoints_mean_per_view": 5959.51,
+  "candidate_pairs": 9054,
+  "verified_pairs": 6217,
+  "rotation_graph_edges": 6160,
+  "raw_total_matches": 3062336,
+  "init_tracks_total": 91525,
+  "init_two_view_tracks": 38431,
+  "init_multiview_tracks": 53094,
+  "init_observations_total": 604991,
+  "tracks_total": 72296,
+  "two_view_tracks": 26761,
+  "multiview_tracks": 45535,
+  "observations_total": 458846,
+  "track_length_mean": 6.3468,
+  "har_source_tracks": 72488,
+  "triangulated_points_3d": 45982,
+  "view_breakdown": {
+    "input_views": 162,
+    "c_plus_r_views": 162,
+    "core_views": 162,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 162,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

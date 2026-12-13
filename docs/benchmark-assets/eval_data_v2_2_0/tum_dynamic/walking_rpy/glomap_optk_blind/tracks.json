@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "tum_dynamic_walking_rpy_glomap_optk",
+  "dataset": "tum_dynamic",
+  "scene": "walking_rpy",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 98860,
+  "raw_keypoints_mean_per_view": 2196.89,
+  "candidate_pairs": 811,
+  "verified_pairs": 686,
+  "init_tracks_total": 9586,
+  "tracks_total": 2642,
+  "two_view_tracks": null,
+  "multiview_tracks": 2642,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 2642
+}

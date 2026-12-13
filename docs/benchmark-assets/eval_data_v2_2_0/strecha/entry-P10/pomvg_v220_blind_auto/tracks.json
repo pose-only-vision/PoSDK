@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_entry-P10_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "strecha",
+  "scene": "entry-P10",
+  "arm": "blind_auto",
+  "input_views": 10,
+  "registered_views": 10,
+  "raw_keypoints_total": 175604,
+  "raw_keypoints_mean_per_view": 17560.4,
+  "candidate_pairs": 45,
+  "verified_pairs": 45,
+  "rotation_graph_edges": 45,
+  "raw_total_matches": 109571,
+  "init_tracks_total": 25244,
+  "init_two_view_tracks": 12286,
+  "init_multiview_tracks": 12958,
+  "init_observations_total": 81886,
+  "tracks_total": 23647,
+  "two_view_tracks": 11696,
+  "multiview_tracks": 11951,
+  "observations_total": 76436,
+  "track_length_mean": 3.2324,
+  "har_source_tracks": 23653,
+  "triangulated_points_3d": 18516,
+  "view_breakdown": {
+    "input_views": 10,
+    "c_plus_r_views": 10,
+    "core_views": 10,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 10,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_flowers_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "flowers",
+  "arm": "blind_auto",
+  "input_views": 173,
+  "registered_views": 111,
+  "raw_keypoints_total": 951500,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 9148,
+  "verified_pairs": 1507,
+  "rotation_graph_edges": 1361,
+  "raw_total_matches": 294791,
+  "init_tracks_total": 63988,
+  "init_two_view_tracks": 35652,
+  "init_multiview_tracks": 28336,
+  "init_observations_total": 229949,
+  "tracks_total": 35035,
+  "two_view_tracks": 21545,
+  "multiview_tracks": 13490,
+  "observations_total": 108243,
+  "track_length_mean": 3.0896,
+  "har_source_tracks": 35037,
+  "triangulated_points_3d": 22670,
+  "view_breakdown": {
+    "input_views": 173,
+    "c_plus_r_views": 111,
+    "core_views": 111,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 62,
+    "accounted_views": 173,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

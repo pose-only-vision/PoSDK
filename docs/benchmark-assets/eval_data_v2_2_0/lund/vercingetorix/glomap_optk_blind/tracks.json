@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_vercingetorix_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "vercingetorix",
+  "arm": "glomap_optk_blind",
+  "input_views": 69,
+  "registered_views": 69,
+  "raw_keypoints_total": 548949,
+  "raw_keypoints_mean_per_view": 7955.78,
+  "candidate_pairs": 2344,
+  "verified_pairs": 1841,
+  "init_tracks_total": 70567,
+  "tracks_total": 42453,
+  "two_view_tracks": null,
+  "multiview_tracks": 42453,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 42453
+}

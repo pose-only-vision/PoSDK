@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "euroc_V1_03_difficult_glomap_optk",
+  "dataset": "euroc",
+  "scene": "V1_03_difficult",
+  "arm": "glomap_optk",
+  "input_views": 180,
+  "registered_views": 147,
+  "raw_keypoints_total": 137718,
+  "raw_keypoints_mean_per_view": 765.1,
+  "candidate_pairs": 2438,
+  "verified_pairs": 2233,
+  "init_tracks_total": 13779,
+  "tracks_total": 8560,
+  "two_view_tracks": null,
+  "multiview_tracks": 8560,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 8560
+}

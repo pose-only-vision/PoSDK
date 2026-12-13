@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-14-blenheim-palace-05_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-14-blenheim-palace-05",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 146,
+  "raw_keypoints_total": 825000,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 8284,
+  "verified_pairs": 1107,
+  "rotation_graph_edges": 1094,
+  "raw_total_matches": 441496,
+  "init_tracks_total": 49737,
+  "init_two_view_tracks": 25637,
+  "init_multiview_tracks": 24100,
+  "init_observations_total": 225360,
+  "tracks_total": 37901,
+  "two_view_tracks": 25637,
+  "multiview_tracks": 24100,
+  "observations_total": 225360,
+  "track_length_mean": 5.946,
+  "har_source_tracks": 37901,
+  "triangulated_points_3d": 27493,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 146,
+    "core_views": 146,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 4,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

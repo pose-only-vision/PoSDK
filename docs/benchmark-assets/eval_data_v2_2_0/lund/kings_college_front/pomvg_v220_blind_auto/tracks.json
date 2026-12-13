@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_kings_college_front_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "kings_college_front",
+  "arm": "blind_auto",
+  "input_views": 328,
+  "registered_views": 328,
+  "raw_keypoints_total": 1812468,
+  "raw_keypoints_mean_per_view": 5525.82,
+  "candidate_pairs": 18727,
+  "verified_pairs": 16389,
+  "rotation_graph_edges": 16256,
+  "raw_total_matches": 14614760,
+  "init_tracks_total": 113793,
+  "init_two_view_tracks": 36977,
+  "init_multiview_tracks": 76816,
+  "init_observations_total": 1405524,
+  "tracks_total": 95436,
+  "two_view_tracks": 24702,
+  "multiview_tracks": 70734,
+  "observations_total": 1228923,
+  "track_length_mean": 12.8769,
+  "har_source_tracks": 95629,
+  "triangulated_points_3d": 71213,
+  "view_breakdown": {
+    "input_views": 328,
+    "c_plus_r_views": 328,
+    "core_views": 328,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 328,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

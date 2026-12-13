@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_NYC_Library_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "NYC_Library",
+  "arm": "glomap_optk",
+  "input_views": 2550,
+  "registered_views": 1000,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 160158,
+  "verified_pairs": 20090,
+  "init_tracks_total": 502630,
+  "tracks_total": 162531,
+  "two_view_tracks": null,
+  "multiview_tracks": 162531,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 162531
+}

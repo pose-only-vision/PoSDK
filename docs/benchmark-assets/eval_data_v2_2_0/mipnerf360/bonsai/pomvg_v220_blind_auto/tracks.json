@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_bonsai_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "bonsai",
+  "arm": "blind_auto",
+  "input_views": 292,
+  "registered_views": 292,
+  "raw_keypoints_total": 1826435,
+  "raw_keypoints_mean_per_view": 6254.91,
+  "candidate_pairs": 15388,
+  "verified_pairs": 8215,
+  "rotation_graph_edges": 7473,
+  "raw_total_matches": 5357298,
+  "init_tracks_total": 147920,
+  "init_two_view_tracks": 50522,
+  "init_multiview_tracks": 97398,
+  "init_observations_total": 1173350,
+  "tracks_total": 141979,
+  "two_view_tracks": 50602,
+  "multiview_tracks": 91377,
+  "observations_total": 1010083,
+  "track_length_mean": 7.1143,
+  "har_source_tracks": 142147,
+  "triangulated_points_3d": 112795,
+  "view_breakdown": {
+    "input_views": 292,
+    "c_plus_r_views": 292,
+    "core_views": 292,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 292,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

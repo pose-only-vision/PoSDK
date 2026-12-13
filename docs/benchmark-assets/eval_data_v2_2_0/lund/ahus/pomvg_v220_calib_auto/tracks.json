@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_ahus_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "ahus",
+  "arm": "auto",
+  "input_views": 800,
+  "registered_views": 797,
+  "raw_keypoints_total": 7617528,
+  "raw_keypoints_mean_per_view": 9521.91,
+  "candidate_pairs": 40105,
+  "verified_pairs": 15725,
+  "rotation_graph_edges": 14949,
+  "raw_total_matches": 11735460,
+  "init_tracks_total": 851571,
+  "init_two_view_tracks": 395611,
+  "init_multiview_tracks": 455960,
+  "init_observations_total": 4224276,
+  "tracks_total": 776673,
+  "two_view_tracks": 350202,
+  "multiview_tracks": 426471,
+  "observations_total": 3927954,
+  "track_length_mean": 5.0574,
+  "har_source_tracks": 778672,
+  "triangulated_points_3d": 510252,
+  "view_breakdown": {
+    "input_views": 800,
+    "c_plus_r_views": 797,
+    "core_views": 796,
+    "pose_recoverable_views": 1,
+    "scale_unobservable_views": 0,
+    "attractive_views": 3,
+    "accounted_views": 800,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

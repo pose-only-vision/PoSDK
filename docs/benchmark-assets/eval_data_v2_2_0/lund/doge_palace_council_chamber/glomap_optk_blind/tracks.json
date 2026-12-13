@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_doge_palace_council_chamber_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "doge_palace_council_chamber",
+  "arm": "glomap_optk_blind",
+  "input_views": 176,
+  "registered_views": 176,
+  "raw_keypoints_total": 2033019,
+  "raw_keypoints_mean_per_view": 11551.24,
+  "candidate_pairs": 10587,
+  "verified_pairs": 7383,
+  "init_tracks_total": 201790,
+  "tracks_total": 128078,
+  "two_view_tracks": null,
+  "multiview_tracks": 128078,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 128078
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_round_church_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "round_church",
+  "arm": "blind_auto",
+  "input_views": 92,
+  "registered_views": 92,
+  "raw_keypoints_total": 683133,
+  "raw_keypoints_mean_per_view": 7425.36,
+  "candidate_pairs": 4186,
+  "verified_pairs": 2452,
+  "rotation_graph_edges": 2452,
+  "raw_total_matches": 1583033,
+  "init_tracks_total": 53167,
+  "init_two_view_tracks": 23562,
+  "init_multiview_tracks": 29605,
+  "init_observations_total": 320367,
+  "tracks_total": 44115,
+  "two_view_tracks": 17798,
+  "multiview_tracks": 26317,
+  "observations_total": 281613,
+  "track_length_mean": 6.3836,
+  "har_source_tracks": 44158,
+  "triangulated_points_3d": 31375,
+  "view_breakdown": {
+    "input_views": 92,
+    "c_plus_r_views": 92,
+    "core_views": 92,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 92,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

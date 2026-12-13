@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_door_glomap_optk",
+  "dataset": "lund",
+  "scene": "door",
+  "arm": "glomap_optk",
+  "input_views": 12,
+  "registered_views": 12,
+  "raw_keypoints_total": 161643,
+  "raw_keypoints_mean_per_view": 13470.25,
+  "candidate_pairs": 66,
+  "verified_pairs": 66,
+  "init_tracks_total": 25671,
+  "tracks_total": 18695,
+  "two_view_tracks": null,
+  "multiview_tracks": 18695,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 18695
+}

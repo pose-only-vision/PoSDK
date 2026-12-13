@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_de_guerre_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "de_guerre",
+  "arm": "blind_auto",
+  "input_views": 35,
+  "registered_views": 35,
+  "raw_keypoints_total": 225831,
+  "raw_keypoints_mean_per_view": 6452.31,
+  "candidate_pairs": 595,
+  "verified_pairs": 327,
+  "rotation_graph_edges": 327,
+  "raw_total_matches": 295898,
+  "init_tracks_total": 29817,
+  "init_two_view_tracks": 11208,
+  "init_multiview_tracks": 18609,
+  "init_observations_total": 135950,
+  "tracks_total": 28159,
+  "two_view_tracks": 11115,
+  "multiview_tracks": 17044,
+  "observations_total": 124473,
+  "track_length_mean": 4.4204,
+  "har_source_tracks": 28177,
+  "triangulated_points_3d": 21312,
+  "view_breakdown": {
+    "input_views": 35,
+    "c_plus_r_views": 35,
+    "core_views": 35,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 35,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Alcatraz_water_tower_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Alcatraz_water_tower",
+  "arm": "blind_auto",
+  "input_views": 172,
+  "registered_views": 172,
+  "raw_keypoints_total": 846562,
+  "raw_keypoints_mean_per_view": 4921.87,
+  "candidate_pairs": 9440,
+  "verified_pairs": 8964,
+  "rotation_graph_edges": 8950,
+  "raw_total_matches": 7148135,
+  "init_tracks_total": 63015,
+  "init_two_view_tracks": 20986,
+  "init_multiview_tracks": 42029,
+  "init_observations_total": 594472,
+  "tracks_total": 58861,
+  "two_view_tracks": 19908,
+  "multiview_tracks": 38953,
+  "observations_total": 538012,
+  "track_length_mean": 9.1404,
+  "har_source_tracks": 59011,
+  "triangulated_points_3d": 37014,
+  "view_breakdown": {
+    "input_views": 172,
+    "c_plus_r_views": 172,
+    "core_views": 172,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 172,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

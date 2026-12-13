@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_StatLib_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "StatLib",
+  "arm": "blind_auto",
+  "input_views": 134,
+  "registered_views": 134,
+  "raw_keypoints_total": 2862576,
+  "raw_keypoints_mean_per_view": 21362.51,
+  "candidate_pairs": 7216,
+  "verified_pairs": 2349,
+  "rotation_graph_edges": 2314,
+  "raw_total_matches": 3014967,
+  "init_tracks_total": 344661,
+  "init_two_view_tracks": 164001,
+  "init_multiview_tracks": 180660,
+  "init_observations_total": 1441982,
+  "tracks_total": 286517,
+  "two_view_tracks": 130232,
+  "multiview_tracks": 156285,
+  "observations_total": 1236815,
+  "track_length_mean": 4.3167,
+  "har_source_tracks": 286608,
+  "triangulated_points_3d": 198590,
+  "view_breakdown": {
+    "input_views": 134,
+    "c_plus_r_views": 134,
+    "core_views": 134,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 134,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Tower_of_London_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Tower_of_London",
+  "arm": "glomap_optk",
+  "input_views": 1576,
+  "registered_views": 866,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 94361,
+  "verified_pairs": 13935,
+  "init_tracks_total": 454769,
+  "tracks_total": 168430,
+  "two_view_tracks": null,
+  "multiview_tracks": 168430,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 168430
+}

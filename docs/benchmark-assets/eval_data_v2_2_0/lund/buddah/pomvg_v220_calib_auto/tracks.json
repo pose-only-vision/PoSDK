@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_buddah_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "buddah",
+  "arm": "auto",
+  "input_views": 322,
+  "registered_views": 322,
+  "raw_keypoints_total": 1529884,
+  "raw_keypoints_mean_per_view": 4751.19,
+  "candidate_pairs": 14995,
+  "verified_pairs": 7493,
+  "rotation_graph_edges": 7491,
+  "raw_total_matches": 5034540,
+  "init_tracks_total": 136167,
+  "init_two_view_tracks": 47605,
+  "init_multiview_tracks": 88562,
+  "init_observations_total": 1057412,
+  "tracks_total": 114196,
+  "two_view_tracks": 41420,
+  "multiview_tracks": 72776,
+  "observations_total": 843880,
+  "track_length_mean": 7.3898,
+  "har_source_tracks": 114319,
+  "triangulated_points_3d": 89987,
+  "view_breakdown": {
+    "input_views": 322,
+    "c_plus_r_views": 322,
+    "core_views": 322,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 322,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

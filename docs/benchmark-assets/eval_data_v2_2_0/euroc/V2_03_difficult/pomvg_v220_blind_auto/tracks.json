@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "euroc_V2_03_difficult_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "euroc",
+  "scene": "V2_03_difficult",
+  "arm": "blind_auto",
+  "input_views": 180,
+  "registered_views": 157,
+  "raw_keypoints_total": 351780,
+  "raw_keypoints_mean_per_view": 1954.33,
+  "candidate_pairs": 10545,
+  "verified_pairs": 1757,
+  "rotation_graph_edges": 1228,
+  "raw_total_matches": 331407,
+  "init_tracks_total": 27634,
+  "init_two_view_tracks": 12758,
+  "init_multiview_tracks": 14876,
+  "init_observations_total": 154305,
+  "tracks_total": 21670,
+  "two_view_tracks": 11100,
+  "multiview_tracks": 10570,
+  "observations_total": 89621,
+  "track_length_mean": 4.1357,
+  "har_source_tracks": 21727,
+  "triangulated_points_3d": 14475,
+  "view_breakdown": {
+    "input_views": 180,
+    "c_plus_r_views": 157,
+    "core_views": 157,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 23,
+    "accounted_views": 180,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

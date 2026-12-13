@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_StatLib_glomap_optk",
+  "dataset": "lund",
+  "scene": "StatLib",
+  "arm": "glomap_optk",
+  "input_views": 134,
+  "registered_views": 134,
+  "raw_keypoints_total": 1376823,
+  "raw_keypoints_mean_per_view": 10274.8,
+  "candidate_pairs": 6694,
+  "verified_pairs": 4034,
+  "init_tracks_total": 193349,
+  "tracks_total": 89374,
+  "two_view_tracks": null,
+  "multiview_tracks": 89374,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 89374
+}

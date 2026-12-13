@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_filbyter_glomap_optk",
+  "dataset": "lund",
+  "scene": "filbyter",
+  "arm": "glomap_optk",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 504802,
+  "raw_keypoints_mean_per_view": 12620.05,
+  "candidate_pairs": 780,
+  "verified_pairs": 372,
+  "init_tracks_total": 54814,
+  "tracks_total": 23496,
+  "two_view_tracks": null,
+  "multiview_tracks": 23496,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 23496
+}

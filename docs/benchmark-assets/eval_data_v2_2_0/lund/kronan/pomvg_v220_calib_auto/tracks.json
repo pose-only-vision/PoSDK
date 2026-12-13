@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_kronan_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "kronan",
+  "arm": "auto",
+  "input_views": 131,
+  "registered_views": 131,
+  "raw_keypoints_total": 1344265,
+  "raw_keypoints_mean_per_view": 10261.56,
+  "candidate_pairs": 6940,
+  "verified_pairs": 4350,
+  "rotation_graph_edges": 4348,
+  "raw_total_matches": 8832354,
+  "init_tracks_total": 80613,
+  "init_two_view_tracks": 32641,
+  "init_multiview_tracks": 47972,
+  "init_observations_total": 819047,
+  "tracks_total": 60690,
+  "two_view_tracks": 15030,
+  "multiview_tracks": 45660,
+  "observations_total": 761042,
+  "track_length_mean": 12.5398,
+  "har_source_tracks": 60742,
+  "triangulated_points_3d": 49454,
+  "view_breakdown": {
+    "input_views": 131,
+    "c_plus_r_views": 131,
+    "core_views": 131,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 131,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

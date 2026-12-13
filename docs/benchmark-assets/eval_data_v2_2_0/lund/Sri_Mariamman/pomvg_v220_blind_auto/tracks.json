@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Sri_Mariamman_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Sri_Mariamman",
+  "arm": "blind_auto",
+  "input_views": 222,
+  "registered_views": 222,
+  "raw_keypoints_total": 1380474,
+  "raw_keypoints_mean_per_view": 6218.35,
+  "candidate_pairs": 11390,
+  "verified_pairs": 6203,
+  "rotation_graph_edges": 5895,
+  "raw_total_matches": 3941901,
+  "init_tracks_total": 157460,
+  "init_two_view_tracks": 58859,
+  "init_multiview_tracks": 98601,
+  "init_observations_total": 978545,
+  "tracks_total": 143662,
+  "two_view_tracks": 54899,
+  "multiview_tracks": 88763,
+  "observations_total": 811032,
+  "track_length_mean": 5.6454,
+  "har_source_tracks": 143820,
+  "triangulated_points_3d": 80322,
+  "view_breakdown": {
+    "input_views": 222,
+    "c_plus_r_views": 222,
+    "core_views": 222,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 222,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

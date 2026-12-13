@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Alamo_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Alamo",
+  "arm": "glomap_optk",
+  "input_views": 2915,
+  "registered_views": 1061,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 155895,
+  "verified_pairs": 28367,
+  "init_tracks_total": 576682,
+  "tracks_total": 151914,
+  "two_view_tracks": null,
+  "multiview_tracks": 151914,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 151914
+}

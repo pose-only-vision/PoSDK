@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Buddah_tooth_relic_temple_glomap_optk",
+  "dataset": "lund",
+  "scene": "Buddah_tooth_relic_temple",
+  "arm": "glomap_optk",
+  "input_views": 162,
+  "registered_views": 162,
+  "raw_keypoints_total": 2191322,
+  "raw_keypoints_mean_per_view": 13526.68,
+  "candidate_pairs": 9550,
+  "verified_pairs": 9422,
+  "init_tracks_total": 212360,
+  "tracks_total": 107863,
+  "two_view_tracks": null,
+  "multiview_tracks": 107863,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 107863
+}

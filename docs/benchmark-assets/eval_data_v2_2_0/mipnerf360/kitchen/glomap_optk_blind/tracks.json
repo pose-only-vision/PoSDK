@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_kitchen_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "kitchen",
+  "arm": "glomap_optk",
+  "input_views": 279,
+  "registered_views": 279,
+  "raw_keypoints_total": 4371487,
+  "raw_keypoints_mean_per_view": 15668.41,
+  "candidate_pairs": 14970,
+  "verified_pairs": 10411,
+  "init_tracks_total": 465191,
+  "tracks_total": 288100,
+  "two_view_tracks": null,
+  "multiview_tracks": 288100,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 288100
+}

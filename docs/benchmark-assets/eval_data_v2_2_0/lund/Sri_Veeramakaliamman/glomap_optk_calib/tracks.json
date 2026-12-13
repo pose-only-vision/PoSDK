@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Sri_Veeramakaliamman_glomap_optk",
+  "dataset": "lund",
+  "scene": "Sri_Veeramakaliamman",
+  "arm": "glomap_optk",
+  "input_views": 157,
+  "registered_views": 157,
+  "raw_keypoints_total": 1957265,
+  "raw_keypoints_mean_per_view": 12466.66,
+  "candidate_pairs": 9555,
+  "verified_pairs": 7082,
+  "init_tracks_total": 153085,
+  "tracks_total": 99179,
+  "two_view_tracks": null,
+  "multiview_tracks": 99179,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 99179
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-20-christ-church-05_glomap_optk",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-20-christ-church-05",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 33,
+  "raw_keypoints_total": 574439,
+  "raw_keypoints_mean_per_view": 3829.59,
+  "candidate_pairs": 2587,
+  "verified_pairs": 546,
+  "init_tracks_total": 17173,
+  "tracks_total": 8973,
+  "two_view_tracks": null,
+  "multiview_tracks": 8973,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 8973
+}

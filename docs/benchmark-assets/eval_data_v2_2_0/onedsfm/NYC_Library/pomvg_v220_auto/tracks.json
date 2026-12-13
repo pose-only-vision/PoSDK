@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_NYC_Library_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "NYC_Library",
+  "arm": "auto",
+  "input_views": 2550,
+  "registered_views": 464,
+  "raw_keypoints_total": 42243840,
+  "raw_keypoints_mean_per_view": 16566.21,
+  "candidate_pairs": 198769,
+  "verified_pairs": 18672,
+  "rotation_graph_edges": 8828,
+  "raw_total_matches": 7942887,
+  "init_tracks_total": 1964918,
+  "init_two_view_tracks": 1275653,
+  "init_multiview_tracks": 689265,
+  "init_observations_total": 7075582,
+  "tracks_total": 292423,
+  "two_view_tracks": 175223,
+  "multiview_tracks": 117200,
+  "observations_total": 1206662,
+  "track_length_mean": 4.1264,
+  "har_source_tracks": 302740,
+  "triangulated_points_3d": 211983,
+  "view_breakdown": {
+    "input_views": 2550,
+    "c_plus_r_views": 464,
+    "core_views": 431,
+    "pose_recoverable_views": 33,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 464,
+    "unregistered_views": 2086
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

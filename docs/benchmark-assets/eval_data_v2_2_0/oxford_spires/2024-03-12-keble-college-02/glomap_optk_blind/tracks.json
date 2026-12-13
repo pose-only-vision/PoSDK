@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-12-keble-college-02_glomap_optk",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-12-keble-college-02",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 128,
+  "raw_keypoints_total": 1076104,
+  "raw_keypoints_mean_per_view": 7174.03,
+  "candidate_pairs": 6861,
+  "verified_pairs": 3772,
+  "init_tracks_total": 105092,
+  "tracks_total": 66449,
+  "two_view_tracks": null,
+  "multiview_tracks": 66449,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 66449
+}
