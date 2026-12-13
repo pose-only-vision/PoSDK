@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_morning_apartment_glomap_optk",
+  "dataset": "nrgbd",
+  "scene": "morning_apartment",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 135465,
+  "raw_keypoints_mean_per_view": 903.1,
+  "candidate_pairs": 6253,
+  "verified_pairs": 6135,
+  "init_tracks_total": 10979,
+  "tracks_total": 7535,
+  "two_view_tracks": null,
+  "multiview_tracks": 7535,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 7535
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Alcatraz_courtyard_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "Alcatraz_courtyard",
+  "arm": "auto",
+  "input_views": 133,
+  "registered_views": 133,
+  "raw_keypoints_total": 887322,
+  "raw_keypoints_mean_per_view": 6671.59,
+  "candidate_pairs": 7113,
+  "verified_pairs": 6004,
+  "rotation_graph_edges": 5996,
+  "raw_total_matches": 7239237,
+  "init_tracks_total": 60753,
+  "init_two_view_tracks": 16874,
+  "init_multiview_tracks": 43879,
+  "init_observations_total": 690530,
+  "tracks_total": 56262,
+  "two_view_tracks": 13483,
+  "multiview_tracks": 42779,
+  "observations_total": 655691,
+  "track_length_mean": 11.6542,
+  "har_source_tracks": 56357,
+  "triangulated_points_3d": 40622,
+  "view_breakdown": {
+    "input_views": 133,
+    "c_plus_r_views": 133,
+    "core_views": 133,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 133,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

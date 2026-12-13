@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Yueh_Hai_Ching_Temple_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Yueh_Hai_Ching_Temple",
+  "arm": "blind_auto",
+  "input_views": 43,
+  "registered_views": 43,
+  "raw_keypoints_total": 348867,
+  "raw_keypoints_mean_per_view": 8113.19,
+  "candidate_pairs": 903,
+  "verified_pairs": 847,
+  "rotation_graph_edges": 846,
+  "raw_total_matches": 517538,
+  "init_tracks_total": 39734,
+  "init_two_view_tracks": 17673,
+  "init_multiview_tracks": 22061,
+  "init_observations_total": 185938,
+  "tracks_total": 36867,
+  "two_view_tracks": 17030,
+  "multiview_tracks": 19837,
+  "observations_total": 165049,
+  "track_length_mean": 4.4769,
+  "har_source_tracks": 36880,
+  "triangulated_points_3d": 24539,
+  "view_breakdown": {
+    "input_views": 43,
+    "c_plus_r_views": 43,
+    "core_views": 43,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 43,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

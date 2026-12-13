@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_delivery_area_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "eth3d",
+  "scene": "delivery_area",
+  "arm": "calib_auto",
+  "input_views": 44,
+  "registered_views": 44,
+  "raw_keypoints_total": 1072353,
+  "raw_keypoints_mean_per_view": 24371.66,
+  "candidate_pairs": 937,
+  "verified_pairs": 305,
+  "rotation_graph_edges": 294,
+  "raw_total_matches": 318521,
+  "init_tracks_total": 102599,
+  "init_two_view_tracks": 60634,
+  "init_multiview_tracks": 41965,
+  "init_observations_total": 294534,
+  "tracks_total": 95630,
+  "two_view_tracks": 58212,
+  "multiview_tracks": 37418,
+  "observations_total": 266801,
+  "track_length_mean": 2.7899,
+  "har_source_tracks": 95641,
+  "triangulated_points_3d": 83001,
+  "view_breakdown": {
+    "input_views": 44,
+    "c_plus_r_views": 44,
+    "core_views": 44,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 44,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_fine_arts_palace_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "fine_arts_palace",
+  "arm": "auto",
+  "input_views": 281,
+  "registered_views": 281,
+  "raw_keypoints_total": 1637977,
+  "raw_keypoints_mean_per_view": 5829.1,
+  "candidate_pairs": 13266,
+  "verified_pairs": 12730,
+  "rotation_graph_edges": 12730,
+  "raw_total_matches": 9893187,
+  "init_tracks_total": 100660,
+  "init_two_view_tracks": 36814,
+  "init_multiview_tracks": 63846,
+  "init_observations_total": 1027233,
+  "tracks_total": 88943,
+  "two_view_tracks": 30689,
+  "multiview_tracks": 58254,
+  "observations_total": 891988,
+  "track_length_mean": 10.0288,
+  "har_source_tracks": 89204,
+  "triangulated_points_3d": 42587,
+  "view_breakdown": {
+    "input_views": 281,
+    "c_plus_r_views": 281,
+    "core_views": 281,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 281,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

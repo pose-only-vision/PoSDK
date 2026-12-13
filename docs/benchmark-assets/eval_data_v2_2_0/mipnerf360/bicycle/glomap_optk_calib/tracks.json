@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_bicycle_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "bicycle",
+  "arm": "glomap_optk",
+  "input_views": 194,
+  "registered_views": 194,
+  "raw_keypoints_total": 2519458,
+  "raw_keypoints_mean_per_view": 12986.9,
+  "candidate_pairs": 7089,
+  "verified_pairs": 3298,
+  "init_tracks_total": 151764,
+  "tracks_total": 59713,
+  "two_view_tracks": null,
+  "multiview_tracks": 59713,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 59713
+}

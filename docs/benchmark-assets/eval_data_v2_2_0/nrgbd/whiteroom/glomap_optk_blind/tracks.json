@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_whiteroom_glomap_optk",
+  "dataset": "nrgbd",
+  "scene": "whiteroom",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 133254,
+  "raw_keypoints_mean_per_view": 888.36,
+  "candidate_pairs": 6787,
+  "verified_pairs": 5672,
+  "init_tracks_total": 11701,
+  "tracks_total": 8813,
+  "two_view_tracks": null,
+  "multiview_tracks": 8813,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 8813
+}

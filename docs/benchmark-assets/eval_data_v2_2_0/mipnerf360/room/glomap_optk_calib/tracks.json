@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_room_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "room",
+  "arm": "glomap_optk",
+  "input_views": 311,
+  "registered_views": 311,
+  "raw_keypoints_total": 2002600,
+  "raw_keypoints_mean_per_view": 6439.23,
+  "candidate_pairs": 20812,
+  "verified_pairs": 13444,
+  "init_tracks_total": 187366,
+  "tracks_total": 105139,
+  "two_view_tracks": null,
+  "multiview_tracks": 105139,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 105139
+}

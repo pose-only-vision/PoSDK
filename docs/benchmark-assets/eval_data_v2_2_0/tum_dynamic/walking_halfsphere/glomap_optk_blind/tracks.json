@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "tum_dynamic_walking_halfsphere_glomap_optk",
+  "dataset": "tum_dynamic",
+  "scene": "walking_halfsphere",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 112152,
+  "raw_keypoints_mean_per_view": 2492.27,
+  "candidate_pairs": 955,
+  "verified_pairs": 890,
+  "init_tracks_total": 9918,
+  "tracks_total": 4432,
+  "two_view_tracks": null,
+  "multiview_tracks": 4432,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 4432
+}

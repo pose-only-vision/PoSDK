@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_GustavIIAdolf_glomap_optk",
+  "dataset": "lund",
+  "scene": "GustavIIAdolf",
+  "arm": "glomap_optk",
+  "input_views": 57,
+  "registered_views": 57,
+  "raw_keypoints_total": 748046,
+  "raw_keypoints_mean_per_view": 13123.61,
+  "candidate_pairs": 1596,
+  "verified_pairs": 1321,
+  "init_tracks_total": 102886,
+  "tracks_total": 61493,
+  "two_view_tracks": null,
+  "multiview_tracks": 61493,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 61493
+}

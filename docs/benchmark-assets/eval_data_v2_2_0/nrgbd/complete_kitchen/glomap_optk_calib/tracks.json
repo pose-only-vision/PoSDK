@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_complete_kitchen_glomap_optk",
+  "dataset": "nrgbd",
+  "scene": "complete_kitchen",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 100601,
+  "raw_keypoints_mean_per_view": 670.67,
+  "candidate_pairs": 2520,
+  "verified_pairs": 2122,
+  "init_tracks_total": 13230,
+  "tracks_total": 8326,
+  "two_view_tracks": null,
+  "multiview_tracks": 8326,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 8326
+}

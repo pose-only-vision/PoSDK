@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_person_tracking_glomap_optk",
+  "dataset": "bonn_rgbd",
+  "scene": "person_tracking",
+  "arm": "glomap_optk",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 59791,
+  "raw_keypoints_mean_per_view": 1328.69,
+  "candidate_pairs": 638,
+  "verified_pairs": 561,
+  "init_tracks_total": 7757,
+  "tracks_total": 4485,
+  "two_view_tracks": null,
+  "multiview_tracks": 4485,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 4485
+}

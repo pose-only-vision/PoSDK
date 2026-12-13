@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Sri_Mariamman_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "Sri_Mariamman",
+  "arm": "glomap_optk_blind",
+  "input_views": 222,
+  "registered_views": 222,
+  "raw_keypoints_total": 2821027,
+  "raw_keypoints_mean_per_view": 12707.33,
+  "candidate_pairs": 15048,
+  "verified_pairs": 13409,
+  "init_tracks_total": 363006,
+  "tracks_total": 179070,
+  "two_view_tracks": null,
+  "multiview_tracks": 179070,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 179070
+}

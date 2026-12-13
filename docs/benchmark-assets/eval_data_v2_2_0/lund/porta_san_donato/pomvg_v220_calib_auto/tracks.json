@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_porta_san_donato_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "porta_san_donato",
+  "arm": "auto",
+  "input_views": 141,
+  "registered_views": 141,
+  "raw_keypoints_total": 965400,
+  "raw_keypoints_mean_per_view": 6846.81,
+  "candidate_pairs": 7671,
+  "verified_pairs": 5502,
+  "rotation_graph_edges": 5492,
+  "raw_total_matches": 4045935,
+  "init_tracks_total": 80818,
+  "init_two_view_tracks": 29689,
+  "init_multiview_tracks": 51129,
+  "init_observations_total": 603743,
+  "tracks_total": 72175,
+  "two_view_tracks": 24962,
+  "multiview_tracks": 47213,
+  "observations_total": 522272,
+  "track_length_mean": 7.2362,
+  "har_source_tracks": 72339,
+  "triangulated_points_3d": 45399,
+  "view_breakdown": {
+    "input_views": 141,
+    "c_plus_r_views": 141,
+    "core_views": 141,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 141,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

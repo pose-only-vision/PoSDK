@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Madrid_Metropolis_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Madrid_Metropolis",
+  "arm": "glomap_optk",
+  "input_views": 1344,
+  "registered_views": 708,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 88001,
+  "verified_pairs": 13824,
+  "init_tracks_total": 271370,
+  "tracks_total": 82170,
+  "two_view_tracks": null,
+  "multiview_tracks": 82170,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 82170
+}

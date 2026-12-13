@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_breakfast_room_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "breakfast_room",
+  "arm": "calib_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 213512,
+  "raw_keypoints_mean_per_view": 1423.41,
+  "candidate_pairs": 8587,
+  "verified_pairs": 3365,
+  "rotation_graph_edges": 2841,
+  "raw_total_matches": 758696,
+  "init_tracks_total": 18366,
+  "init_two_view_tracks": 5529,
+  "init_multiview_tracks": 12837,
+  "init_observations_total": 157301,
+  "tracks_total": 16062,
+  "two_view_tracks": 5631,
+  "multiview_tracks": 10431,
+  "observations_total": 133050,
+  "track_length_mean": 8.2835,
+  "har_source_tracks": 16103,
+  "triangulated_points_3d": 11029,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

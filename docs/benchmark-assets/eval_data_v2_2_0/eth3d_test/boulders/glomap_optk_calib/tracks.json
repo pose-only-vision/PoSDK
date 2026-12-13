@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_boulders_glomap_optk",
+  "dataset": "eth3d_test",
+  "scene": "boulders",
+  "arm": "glomap_optk",
+  "input_views": 26,
+  "registered_views": 26,
+  "raw_keypoints_total": 327765,
+  "raw_keypoints_mean_per_view": 12606.35,
+  "candidate_pairs": 252,
+  "verified_pairs": 178,
+  "init_tracks_total": 34708,
+  "tracks_total": 15557,
+  "two_view_tracks": null,
+  "multiview_tracks": 15557,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 15557
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-13-observatory-quarter-01_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-13-observatory-quarter-01",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 825000,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 8672,
+  "verified_pairs": 806,
+  "rotation_graph_edges": 782,
+  "raw_total_matches": 404028,
+  "init_tracks_total": 52989,
+  "init_two_view_tracks": 26995,
+  "init_multiview_tracks": 25994,
+  "init_observations_total": 234240,
+  "tracks_total": 42556,
+  "two_view_tracks": 24886,
+  "multiview_tracks": 17670,
+  "observations_total": 142569,
+  "track_length_mean": 3.3502,
+  "har_source_tracks": 42610,
+  "triangulated_points_3d": 27605,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 147,
+    "core_views": 147,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 3,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

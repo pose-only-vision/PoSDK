@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_linkoping_dkyrka_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "linkoping_dkyrka",
+  "arm": "blind_auto",
+  "input_views": 537,
+  "registered_views": 537,
+  "raw_keypoints_total": 4990760,
+  "raw_keypoints_mean_per_view": 9293.78,
+  "candidate_pairs": 39312,
+  "verified_pairs": 13565,
+  "rotation_graph_edges": 13301,
+  "raw_total_matches": 8989295,
+  "init_tracks_total": 436400,
+  "init_two_view_tracks": 182179,
+  "init_multiview_tracks": 254221,
+  "init_observations_total": 2608560,
+  "tracks_total": 371443,
+  "two_view_tracks": 141741,
+  "multiview_tracks": 229702,
+  "observations_total": 2266192,
+  "track_length_mean": 6.101,
+  "har_source_tracks": 373178,
+  "triangulated_points_3d": 290310,
+  "view_breakdown": {
+    "input_views": 537,
+    "c_plus_r_views": 537,
+    "core_views": 533,
+    "pose_recoverable_views": 4,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 537,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

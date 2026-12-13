@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_nikolaiI_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "nikolaiI",
+  "arm": "blind_auto",
+  "input_views": 98,
+  "registered_views": 98,
+  "raw_keypoints_total": 541552,
+  "raw_keypoints_mean_per_view": 5526.04,
+  "candidate_pairs": 4753,
+  "verified_pairs": 1024,
+  "rotation_graph_edges": 991,
+  "raw_total_matches": 832026,
+  "init_tracks_total": 64431,
+  "init_two_view_tracks": 23166,
+  "init_multiview_tracks": 41265,
+  "init_observations_total": 338016,
+  "tracks_total": 58845,
+  "two_view_tracks": 24218,
+  "multiview_tracks": 34627,
+  "observations_total": 274094,
+  "track_length_mean": 4.6579,
+  "har_source_tracks": 58875,
+  "triangulated_points_3d": 52194,
+  "view_breakdown": {
+    "input_views": 98,
+    "c_plus_r_views": 98,
+    "core_views": 98,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 98,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

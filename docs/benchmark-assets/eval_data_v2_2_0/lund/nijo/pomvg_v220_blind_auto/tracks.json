@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_nijo_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "nijo",
+  "arm": "blind_auto",
+  "input_views": 19,
+  "registered_views": 19,
+  "raw_keypoints_total": 539715,
+  "raw_keypoints_mean_per_view": 28406.05,
+  "candidate_pairs": 171,
+  "verified_pairs": 170,
+  "rotation_graph_edges": 170,
+  "raw_total_matches": 352934,
+  "init_tracks_total": 60859,
+  "init_two_view_tracks": 29663,
+  "init_multiview_tracks": 31196,
+  "init_observations_total": 216779,
+  "tracks_total": 58333,
+  "two_view_tracks": 28476,
+  "multiview_tracks": 29857,
+  "observations_total": 207582,
+  "track_length_mean": 3.5586,
+  "har_source_tracks": 58343,
+  "triangulated_points_3d": 46182,
+  "view_breakdown": {
+    "input_views": 19,
+    "c_plus_r_views": 19,
+    "core_views": 19,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 19,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

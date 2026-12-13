@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_garden_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "mipnerf360",
+  "scene": "garden",
+  "arm": "calib_auto",
+  "input_views": 185,
+  "registered_views": 185,
+  "raw_keypoints_total": 1017500,
+  "raw_keypoints_mean_per_view": 5500.0,
+  "candidate_pairs": 11504,
+  "verified_pairs": 3349,
+  "rotation_graph_edges": 3348,
+  "raw_total_matches": 1526242,
+  "init_tracks_total": 94459,
+  "init_two_view_tracks": 39439,
+  "init_multiview_tracks": 55020,
+  "init_observations_total": 532933,
+  "tracks_total": 89822,
+  "two_view_tracks": 39534,
+  "multiview_tracks": 50288,
+  "observations_total": 478718,
+  "track_length_mean": 5.3296,
+  "har_source_tracks": 89871,
+  "triangulated_points_3d": 81271,
+  "view_breakdown": {
+    "input_views": 185,
+    "c_plus_r_views": 185,
+    "core_views": 185,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 185,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Montreal_Notre_Dame_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Montreal_Notre_Dame",
+  "arm": "auto",
+  "input_views": 2298,
+  "registered_views": 410,
+  "raw_keypoints_total": 38155058,
+  "raw_keypoints_mean_per_view": 16603.59,
+  "candidate_pairs": 182531,
+  "verified_pairs": 37186,
+  "rotation_graph_edges": 29982,
+  "raw_total_matches": 13142291,
+  "init_tracks_total": 2000737,
+  "init_two_view_tracks": 1261559,
+  "init_multiview_tracks": 739178,
+  "init_observations_total": 8241121,
+  "tracks_total": 169305,
+  "two_view_tracks": 101905,
+  "multiview_tracks": 67400,
+  "observations_total": 645661,
+  "track_length_mean": 3.8136,
+  "har_source_tracks": 2000737,
+  "triangulated_points_3d": 122027,
+  "view_breakdown": {
+    "input_views": 2298,
+    "c_plus_r_views": 410,
+    "core_views": 361,
+    "pose_recoverable_views": 49,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 410,
+    "unregistered_views": 1888
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

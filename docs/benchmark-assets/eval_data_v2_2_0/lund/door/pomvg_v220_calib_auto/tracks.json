@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_door_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "door",
+  "arm": "auto",
+  "input_views": 12,
+  "registered_views": 12,
+  "raw_keypoints_total": 112422,
+  "raw_keypoints_mean_per_view": 9368.5,
+  "candidate_pairs": 66,
+  "verified_pairs": 66,
+  "rotation_graph_edges": 66,
+  "raw_total_matches": 250510,
+  "init_tracks_total": 16256,
+  "init_two_view_tracks": 4529,
+  "init_multiview_tracks": 11727,
+  "init_observations_total": 84526,
+  "tracks_total": 16025,
+  "two_view_tracks": 4389,
+  "multiview_tracks": 11636,
+  "observations_total": 83824,
+  "track_length_mean": 5.2308,
+  "har_source_tracks": 16030,
+  "triangulated_points_3d": 13633,
+  "view_breakdown": {
+    "input_views": 12,
+    "c_plus_r_views": 12,
+    "core_views": 12,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 12,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

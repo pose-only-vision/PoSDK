@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_spilled_blood_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "spilled_blood",
+  "arm": "blind_auto",
+  "input_views": 781,
+  "registered_views": 781,
+  "raw_keypoints_total": 6391660,
+  "raw_keypoints_mean_per_view": 8183.94,
+  "candidate_pairs": 46199,
+  "verified_pairs": 37870,
+  "rotation_graph_edges": 34494,
+  "raw_total_matches": 32146495,
+  "init_tracks_total": 464582,
+  "init_two_view_tracks": 157876,
+  "init_multiview_tracks": 306706,
+  "init_observations_total": 4822006,
+  "tracks_total": 380056,
+  "two_view_tracks": 110427,
+  "multiview_tracks": 269629,
+  "observations_total": 3613237,
+  "track_length_mean": 9.5071,
+  "har_source_tracks": 380724,
+  "triangulated_points_3d": 304667,
+  "view_breakdown": {
+    "input_views": 781,
+    "c_plus_r_views": 781,
+    "core_views": 781,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 781,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

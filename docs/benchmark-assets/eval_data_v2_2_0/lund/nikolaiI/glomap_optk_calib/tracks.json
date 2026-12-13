@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_nikolaiI_glomap_optk",
+  "dataset": "lund",
+  "scene": "nikolaiI",
+  "arm": "glomap_optk",
+  "input_views": 98,
+  "registered_views": 98,
+  "raw_keypoints_total": 1215988,
+  "raw_keypoints_mean_per_view": 12408.04,
+  "candidate_pairs": 4753,
+  "verified_pairs": 4373,
+  "init_tracks_total": 166399,
+  "tracks_total": 100027,
+  "two_view_tracks": null,
+  "multiview_tracks": 100027,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 100027
+}

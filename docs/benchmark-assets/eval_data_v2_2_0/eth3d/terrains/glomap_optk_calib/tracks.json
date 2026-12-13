@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_terrains_glomap_optk",
+  "dataset": "eth3d",
+  "scene": "terrains",
+  "arm": "glomap_optk",
+  "input_views": 42,
+  "registered_views": 42,
+  "raw_keypoints_total": 569052,
+  "raw_keypoints_mean_per_view": 13548.86,
+  "candidate_pairs": 736,
+  "verified_pairs": 336,
+  "init_tracks_total": 43073,
+  "tracks_total": 17109,
+  "two_view_tracks": null,
+  "multiview_tracks": 17109,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 17109
+}

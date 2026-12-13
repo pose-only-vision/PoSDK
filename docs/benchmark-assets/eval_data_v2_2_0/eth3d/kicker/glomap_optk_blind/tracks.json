@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_kicker_glomap_optk_blind",
+  "dataset": "eth3d",
+  "scene": "kicker",
+  "arm": "glomap_optk_blind",
+  "input_views": 31,
+  "registered_views": 31,
+  "raw_keypoints_total": 389014,
+  "raw_keypoints_mean_per_view": 12548.84,
+  "candidate_pairs": 465,
+  "verified_pairs": 257,
+  "init_tracks_total": 25024,
+  "tracks_total": 11292,
+  "two_view_tracks": null,
+  "multiview_tracks": 11292,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 11292
+}

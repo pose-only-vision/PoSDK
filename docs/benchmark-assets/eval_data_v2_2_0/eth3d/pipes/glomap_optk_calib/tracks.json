@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_pipes_glomap_optk",
+  "dataset": "eth3d",
+  "scene": "pipes",
+  "arm": "glomap_optk",
+  "input_views": 14,
+  "registered_views": 14,
+  "raw_keypoints_total": 157535,
+  "raw_keypoints_mean_per_view": 11252.5,
+  "candidate_pairs": 91,
+  "verified_pairs": 62,
+  "init_tracks_total": 9526,
+  "tracks_total": 3102,
+  "two_view_tracks": null,
+  "multiview_tracks": 3102,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 3102
+}
