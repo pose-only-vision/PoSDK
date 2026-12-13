@@ -1,10 +1,10 @@
-# v2.1.1 Installation Guide (GUI Version)
+# v3.0.0 Installation Guide (GUI Version)
 
-v2.1.1 provides the PoMVG graphical interface. On macOS, download the **DMG installer**, install the app and open it. No source build or compiler dependencies are required to run the GUI. **Future feature updates and user documentation will focus on the GUI edition.**
+v3.0.0 provides the PoMVG graphical interface. On macOS, download the **DMG installer**, install the app and open it. No source build or compiler dependencies are required to run the GUI. **Future feature updates and user documentation will focus on the GUI edition.**
 
 ## 1. Download the DMG
 
-Open the [official PoMVG v2.1.1 release page](https://github.com/pose-only-vision/PoSDK/releases/tag/v2.1.1) and download the **`.dmg`** file under **Assets**. Choose the version suitable for your Mac, following the release notes.
+Visit the [official PoSDK website](https://posdk.net) or open the [official PoMVG v3.0.0 release page](https://github.com/pose-only-vision/PoSDK/releases/tag/v3.0.0) and download the macOS **`.dmg`** installer, following the release notes.
 
 **Source code (zip / tar.gz) contains source files, not the GUI installer.**
 

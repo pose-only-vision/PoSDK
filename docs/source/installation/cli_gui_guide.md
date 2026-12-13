@@ -1,6 +1,6 @@
 # Quick Start
 
-Not installed yet? Follow the [v2.1.1 GUI Installation Guide](gui_installation.md) to install the DMG, then return here.
+Not installed yet? Follow the [v3.0.0 GUI Installation Guide](gui_installation.md) to install the DMG, then return here.
 
 Start with the **GUI**, the application you operate with a mouse, and run an existing workflow. Use the **CLI**, the command-line tool, when you want repeatable runs or server jobs. Both can use a saved `.posdk` workflow.
 
@@ -28,7 +28,7 @@ The GUI brings PoMVG's core capabilities into one workspace: run reconstruction,
 | **Performance Profiling Tools** | Inspect recorded module timings, CPU and memory statistics, identify slow steps and export CSV data | Toolbar **Profiler** |
 | **Automatic Evaluation** | Inspect recorded rotation, translation and other accuracy metrics, means, medians and charts; export data | Toolbar **Evaluator** |
 | **Copyright Tracking** | Inspect authors, copyright declarations and dependencies; collect them in a report | Node **Information** tab; **Export → Copyright Information** |
-| **GUI Installation** | v2.1.1 provides a macOS GUI; download the DMG and install it | [v2.1.1 GUI Installation Guide](gui_installation.md) |
+| **GUI Installation** | v3.0.0 provides a macOS GUI; download the DMG and install it | [v3.0.0 GUI Installation Guide](gui_installation.md) |
 | **Bilingual Logging** | Follow Chinese and English logs in Console and choose the interface language | **Console**; **Preferences → Language** |
 | **Platform Integration and Comparison** | Process the same data with installed PoMVG, OpenMVG, COLMAP or GLOMAP modules and compare metrics and point clouds | Workflow library, **Evaluator**, **Visualization**; [benchmark results](../benchmark_comparison/index.rst) |
 
@@ -36,7 +36,7 @@ The GUI brings PoMVG's core capabilities into one workspace: run reconstruction,
 
 **You do not need to develop a plugin to run an existing workflow.** Steps also give the English button names.
 
-Sign in through **Help → PoMVG Account** before running a workflow, including during the trial. GUI and CLI share the login saved in your system credential store. They restore it automatically and check account permissions online before each run or breakpoint resume; the distribution's trial/license checks also apply. A connection failure blocks that run but keeps the saved login for retry. Active use extends the login automatically; 30 days of inactivity or a revoked session requires signing in again.
+Sign in through **Help → PoMVG Account** before running a workflow, including during the trial. GUI and CLI share the login saved in your system credential store and restore it automatically. The first run or breakpoint resume each local calendar day verifies account permissions online. After success, subsequent runs reuse that day's result, including after restarting the GUI or using the CLI. A new day, account change, or logout requires a fresh check. The local trial or license is still checked before every run. If today's account check has not succeeded and the connection is unavailable, execution is blocked while the saved login is kept for retry. Manually checking account status refreshes it online immediately. Active use extends the login automatically; 30 days of inactivity or a revoked session requires signing in again.
 
 An **Active** account also needs a valid trial or license for the current device. Workflows launched by the GUI check device permissions through the running native GUI process; standalone CLI runs restore and verify them locally. If the device identity or credential store is unavailable, unlock the login keychain, allow the installed PoMVG app to access it, and reopen the app.
 
@@ -147,9 +147,21 @@ Skip this section if you only want to run existing algorithms.
 3. Fill in the name and inputs/outputs. Under **Copyright & License → Edit Copyright / Choose License…**, enter the author and holder, choose a license, then preview and confirm the declaration.
 4. Click **Generate** and open the plugin source in IDE.
 5. Edit source in **IDE → Integrated**. Click **© Copyright** at the upper right to edit copyright information. Save, click **Rebuild**, and check the build output.
-6. After a successful build, refresh the plugin and test it in **Plugin Test & Publish**. Return to Modules and place it in your workflow.
+6. After a successful build, refresh the plugin and test it in **Plugin Test & Release**. Return to Modules and place it in your workflow.
 
-For a guided first plugin, use **Help → Tutorials → Create a development plugin**. See the [plugin guide](../basic_development/plugin_guide.md) for details.
+For a guided first plugin, use **Help → Tutorials → Create a development plugin**. After scaffolding, the guide continues with implementation, build, tests and publication. Follow the [GUI plugin development and Marketplace tutorial](../basic_development/plugin_gui_tutorial.md) for a complete example.
+
+### Publish your plugin to Marketplace
+
+For an existing plugin choose **Help → Tutorials → Publish a plugin to Marketplace**, or open **Plugins → Plugin Test & Release**:
+
+1. Select the plugin in **Test**, run Quick and the required algorithm cases, then inspect the report.
+2. In **Release**, select a distribution model, complete the README/dependency disclosure and run preflight.
+3. Once trusted tests and preflight pass, create the signed `.pospkg` and verify installation in a separate environment.
+4. Connect GitHub, inspect the create/append/update repository plan, and explicitly publish the package.
+5. Connect the PoMVG account and click **Publish to posdk.net**, then verify the user installation and example workflow.
+
+GitHub upload and Marketplace registration are separate steps. The [complete tutorial](../basic_development/plugin_gui_tutorial.md) covers controls, files, versions and targets; see [Plugin Test & Release](../basic_development/plugin_test_lab.md) for testing details.
 
 For editing steps, see [Copyright Information](../copyright_tracking.rst).
 

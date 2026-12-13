@@ -27,7 +27,7 @@ Use a direct name for one item, “set” for a collection, and “data package�
 
 PoMVG provides the following built-in DataIO data types for managing storage and serialization of common SfM data:
 
-Loading and saving are distinct capabilities.
+Loading and saving are distinct capabilities. See the <a href="../../zh/basic_development/dataio_file_formats.html">26-type format table (Chinese)</a> for plugin types, containers, and restrictions.
 
 | Built-in data type | Core payload | Load formats | Save formats |
 | --- | --- | --- | --- |

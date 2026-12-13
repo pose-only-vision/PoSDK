@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="24" y="34" font-size="16" font-weight="700" fill="#0f172a">PoMVG — Calib Prior / Blind Mode Selection</text>
+  <text x="24" y="54" font-size="12" fill="#475569">Single general Real Dataset workflow: bind or leave Camera Prior empty to switch between the two prior inputs</text>
+
+  <!-- Left Input Nodes -->
+  <rect x="24" y="84" width="184" height="74" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="38" y="110" font-size="13" font-weight="700" fill="#1e3a8a">Images (Required)</text>
+  <text x="38" y="130" font-size="11.5" fill="#1e40af">Bind input image folder</text>
+  <text x="38" y="147" font-size="11" fill="#3b82f6">data_images</text>
+
+  <rect x="24" y="184" width="184" height="90" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="38" y="210" font-size="13" font-weight="700" fill="#0f172a">Camera Prior (Optional)</text>
+  <text x="38" y="230" font-size="11.5" fill="#334155">Bind calibrated file if known;</text>
+  <text x="38" y="246" font-size="11.5" fill="#334155">leave empty for Blind mode</text>
+  <text x="38" y="263" font-size="11" fill="#64748b">data_camera_models</text>
+
+  <!-- Branch Arrows -->
+  <path d="M 208 112 L 266 112" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 208 210 L 236 210 L 236 130 L 266 130" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 208 134 L 246 134 L 246 228 L 266 228" stroke="#059669" stroke-width="1.8" fill="none" marker-end="url(#arrow-emerald)"/>
+  <path d="M 208 248 L 266 248" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" fill="none" marker-end="url(#arrow-emerald)"/>
+
+  <!-- Mode 1: Calib Prior -->
+  <rect x="274" y="76" width="380" height="106" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="286" y="88" width="124" height="22" rx="6" fill="#dbeafe"/>
+  <text x="295" y="103" font-size="11.5" font-weight="700" fill="#1d4ed8">Mode 1: Calib Prior</text>
+  <text x="418" y="103" font-size="12" font-weight="700" fill="#0f172a">Bind Known Intrinsics (.yaml/.yml/.pb)</text>
+  <text x="288" y="128" font-size="11.5" fill="#334155">• Best for: Pre-calibrated cameras</text>
+  <text x="288" y="147" font-size="11.5" fill="#334155">• Behavior: Loads calibrated priors and refines via Pose Adjustment (PA)</text>
+  <text x="288" y="166" font-size="11" fill="#2563eb">→ Preserves per-view focal length &amp; distortion models</text>
+
+  <!-- Mode 2: Blind -->
+  <rect x="274" y="198" width="380" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+  <rect x="286" y="210" width="102" height="22" rx="6" fill="#d1fae5"/>
+  <text x="295" y="225" font-size="11.5" font-weight="700" fill="#047857">Mode 2: Blind</text>
+  <text x="396" y="225" font-size="12" font-weight="700" fill="#0f172a">Leave Camera Prior Empty (Self-Calib)</text>
+  <text x="288" y="250" font-size="11.5" fill="#334155">• Best for: Uncalibrated images</text>
+  <text x="288" y="269" font-size="11.5" fill="#334155">• Behavior: Auto-initializes fx = fy = 1.2 × max(W, H) by size</text>
+  <text x="288" y="288" font-size="11" fill="#059669">→ Performs 9-DoF pure-pose self-calibration via PA (no manual file)</text>
+
+  <!-- Converge to Pipeline -->
+  <path d="M 654 128 L 690 128 L 690 180 L 716 180" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow-slate)"/>
+  <path d="M 654 252 L 690 252 L 690 208 L 716 208" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow-slate)"/>
+
+  <!-- Right Unified PoMVG Workflow Card -->
+  <rect x="724" y="140" width="172" height="108" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="810" y="199" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0.4" fill="#f8fafc">PoMVG WORKFLOW</text>
+</svg>

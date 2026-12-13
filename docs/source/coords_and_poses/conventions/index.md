@@ -10,5 +10,5 @@ opengv
 opencv
 openmvg
 graphoptim
-colmap
+COLMAP
 ```

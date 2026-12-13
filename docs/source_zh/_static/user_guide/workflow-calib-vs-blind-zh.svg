@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="24" y="34" font-size="16" font-weight="700" fill="#0f172a">PoMVG — Calib Prior / Blind 先验模式选择示意图</text>
+  <text x="24" y="54" font-size="12" fill="#475569">单套 Real Dataset 通用工作流：仅需绑定或留空 Camera Prior 节点即可自动切换两类先验输入</text>
+
+  <!-- Left Input Nodes -->
+  <rect x="24" y="84" width="184" height="74" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="40" y="110" font-size="13" font-weight="700" fill="#1e3a8a">Images 节点 (必选)</text>
+  <text x="40" y="130" font-size="11.5" fill="#1e40af">绑定待重建图像目录</text>
+  <text x="40" y="147" font-size="11" fill="#3b82f6">data_images</text>
+
+  <rect x="24" y="184" width="184" height="90" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="40" y="210" font-size="13" font-weight="700" fill="#0f172a">Camera Prior 节点 (可选)</text>
+  <text x="40" y="230" font-size="11.5" fill="#334155">有内参时绑定相机文件；</text>
+  <text x="40" y="246" font-size="11.5" fill="#334155">无内参时保持路径为空</text>
+  <text x="40" y="263" font-size="11" fill="#64748b">data_camera_models</text>
+
+  <!-- Branch Arrows -->
+  <path d="M 208 112 L 266 112" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 208 210 L 236 210 L 236 130 L 266 130" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 208 134 L 246 134 L 246 228 L 266 228" stroke="#059669" stroke-width="1.8" fill="none" marker-end="url(#arrow-emerald)"/>
+  <path d="M 208 248 L 266 248" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" fill="none" marker-end="url(#arrow-emerald)"/>
+
+  <!-- Mode 1: Calib Prior -->
+  <rect x="274" y="76" width="380" height="106" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+  <rect x="286" y="88" width="128" height="22" rx="6" fill="#dbeafe"/>
+  <text x="296" y="103" font-size="11.5" font-weight="700" fill="#1d4ed8">模式 1：Calib Prior</text>
+  <text x="424" y="103" font-size="12" font-weight="700" fill="#0f172a">绑定已知内参 (.yaml / .yml / .pb)</text>
+  <text x="288" y="128" font-size="11.5" fill="#334155">• 适用场景：已提前标定过相机的图像</text>
+  <text x="288" y="147" font-size="11.5" fill="#334155">• 机制：直接加载标定先验初值，经纯位姿平差（PA）联合精修内参</text>
+  <text x="288" y="166" font-size="11" fill="#2563eb">→ 按视图与相机 ID 精确继承畸变与焦距先验</text>
+
+  <!-- Mode 2: Blind -->
+  <rect x="274" y="198" width="380" height="112" rx="10" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+  <rect x="286" y="210" width="102" height="22" rx="6" fill="#d1fae5"/>
+  <text x="296" y="225" font-size="11.5" font-weight="700" fill="#047857">模式 2：Blind</text>
+  <text x="398" y="225" font-size="12" font-weight="700" fill="#0f172a">Camera Prior 留空（全盲自标定）</text>
+  <text x="288" y="250" font-size="11.5" fill="#334155">• 适用场景：未标定图像（无相机内参先验）</text>
+  <text x="288" y="269" font-size="11.5" fill="#334155">• 机制：按图像分辨率自动分组初始化 fx = fy = 1.2 × max(W, H)</text>
+  <text x="288" y="288" font-size="11" fill="#059669">→ 基于纯位姿成像几何与 PA 完成 9-DoF 全盲自标定</text>
+
+  <!-- Converge to Pipeline -->
+  <path d="M 654 128 L 690 128 L 690 180 L 716 180" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow-slate)"/>
+  <path d="M 654 252 L 690 252 L 690 208 L 716 208" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow-slate)"/>
+
+  <!-- Right Unified PoMVG Workflow Card -->
+  <rect x="724" y="140" width="172" height="108" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="810" y="199" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="0.4" fill="#f8fafc">PoMVG WORKFLOW</text>
+</svg>

@@ -1,7 +1,7 @@
 # v1.0.0 Installation Guide (Historical Source)
 
 ```{note}
-**Future feature updates and user documentation will focus on the GUI edition.** This page preserves older source installation and build instructions for historical reference. New users should follow the [v2.1.1 GUI Installation Guide](gui_installation.md) and install the DMG.
+**Future feature updates and user documentation will focus on the GUI edition.** This page preserves older source installation and build instructions for historical reference. New users should follow the [v3.0.0 GUI Installation Guide](gui_installation.md) and install the DMG.
 ```
 
 The requirements, installation scripts and troubleshooting below apply to v1.0.0.

@@ -2389,3 +2389,6 @@ if (success) {
 - <span style="color:#1976d2;font-weight:bold;">ParamsToRelativePose</span> - 将参数向量转换为相对位姿
   - params `const Eigen::Matrix<double, 6, 1> &`：6维参数向量（前3维为Cayley参数，后3维为平移）
   - 返回 `RelativePose`：相对位姿
+
+---
+

@@ -14,7 +14,7 @@
 
       **New to PoMVG? Start here.**
 
-      - Not installed yet? Follow the :doc:`v2.1.1 GUI Installation Guide <installation/gui_installation>` to download and install the DMG.
+      - Not installed yet? Follow the :doc:`v3.0.0 GUI Installation Guide <installation/gui_installation>` to download and install the DMG.
       - Already installed? Open :doc:`Quick Start <installation/cli_gui_guide>` to associate ETH3D data, switch scenes, run a workflow and view the point cloud.
 
    **Future feature updates and user documentation will focus on the GUI edition.** The v1.0.0 :doc:`installation instructions <installation/installation>` are retained for historical reference.

@@ -19,10 +19,11 @@ Quick Start
 
    **Recommended reading order for beginners**:
 
-   1. First read :doc:`Plugin Development Quick Example <method_example>` to understand the basic plugin development workflow
-   2. Then check :doc:`Data Plugin Interface Details <data_plugins>` and :doc:`Method Plugin Interface Details <method_plugins>` to gain deeper understanding of interface design
-   3. Review :doc:`GUI Plugin Extensions <gui_extensions>` if your plugin ships custom QML
-   4. Finally refer to :ref:`Built-in Type Reference <built-in-type-reference>` to learn about available data types and methods
+   1. Follow :doc:`Develop and publish a plugin in the GUI <plugin_gui_tutorial>` for your first complete plugin
+   2. Read :doc:`Plugin Development Quick Example <method_example>` for interfaces and code structure
+   3. Then check :doc:`Data Plugin Interface Details <data_plugins>` and :doc:`Method Plugin Interface Details <method_plugins>` to gain deeper understanding of interface design
+   4. Review :doc:`GUI Plugin Extensions <gui_extensions>` if your plugin ships custom QML
+   5. Finally refer to :ref:`Built-in Type Reference <built-in-type-reference>` to learn about available data types and methods
 
 Plugin Registration
 -------------------
@@ -230,7 +231,9 @@ This section provides complete plugin development tutorials and interface specif
    :maxdepth: 1
    :caption: Plugin Development
 
+   plugin_gui_tutorial
    plugin_guide
+   plugin_test_lab
    workflow_library
    method_example
    data_plugins

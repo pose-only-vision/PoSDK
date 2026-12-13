@@ -1,10 +1,10 @@
-# v2.1.1 安装说明（GUI 版）
+# v3.0.0 安装说明（GUI 版）
 
-v2.1.1 提供 PoMVG 图形界面。macOS 用户下载 **DMG 安装包**，安装后即可打开使用，无需先编译源码或安装编译依赖。**后续功能更新与用户文档以 GUI 版本为主。**
+v3.0.0 提供 PoMVG 图形界面。macOS 用户下载 **DMG 安装包**，安装后即可打开使用，无需先编译源码或安装编译依赖。**后续功能更新与用户文档以 GUI 版本为主。**
 
 ## 1. 下载 DMG
 
-打开 [PoMVG v2.1.1 官方发布页](https://github.com/pose-only-vision/PoSDK/releases/tag/v2.1.1)，在 **Assets** 中下载后缀为 **`.dmg`** 的安装包。选择适合自己 Mac 的版本，以发布页说明为准。
+访问 [PoSDK 官方网站](https://posdk.net) 或打开 [PoMVG v3.0.0 官方发布页](https://github.com/pose-only-vision/PoSDK/releases/tag/v3.0.0)，下载后缀为 **`.dmg`** 的 macOS 安装包（以发布页说明为准）。
 
 **Source code (zip / tar.gz) 是源码，不是 GUI 安装包。**
 

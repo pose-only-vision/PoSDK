@@ -3,5 +3,11 @@
   "repository": "pose-only-vision/PoSDK",
   "branch": "docs-assets-v2.1.1",
   "revision": "5bc1404f098b7d89376ea7cd7a6885407d21cda8",
-  "manifest_sha256": "d7b33f582d8dde54cd9b0c6a4d55f909833c9cb4819ced40eaa4d2fb65b0caa3"
+  "manifest_sha256": "d7b33f582d8dde54cd9b0c6a4d55f909833c9cb4819ced40eaa4d2fb65b0caa3",
+  "v3_0_0": {
+    "branch": "docs-assets-v3.0.0",
+    "revision": "916388f2ebcc028bfa9b989c0f9f7335c9e3fabe",
+    "manifest_sha256": "36647f95a9a2a68b11c78cc91a973518d1e3a13d581388b64e29ccfa3926909f",
+    "prefix": "eval_data_v2_2_0"
+  }
 }

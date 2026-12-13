@@ -331,6 +331,22 @@ def filter_source(text, docname, allowed, known):
             target = _target(docname, include.group(1), strict=True)
             if target in known and target not in allowed:
                 raise ValueError('已禁止编译的页面不能作为 include 引入：' + target)
+        m_doc_line = re.fullmatch(r':doc:`([^`]+)`', stripped)
+        if m_doc_line:
+            target = _target(docname, m_doc_line.group(1))
+            if target in known and target not in allowed:
+                continue
+        m_md_line = re.fullmatch(r'\[([^\]]+)\]\(([^)]+\.(?:md|rst)(?:#[^)]*)?)\)', stripped)
+        if m_md_line:
+            target = _target(docname, m_md_line.group(2))
+            if target in known and target not in allowed:
+                continue
+        m_bullet = re.match(r'^[*-]\s+(?::doc:`([^`]+)`|\[[^\]]+\]\(([^)]+\.(?:md|rst)(?:#[^)]*)?)\))', stripped)
+        if m_bullet:
+            raw_target = m_bullet.group(1) or m_bullet.group(2)
+            target = _target(docname, raw_target)
+            if target in known and target not in allowed:
+                continue
         def role(match):
             target = _target(docname, match.group(1))
             if target in known and target not in allowed:

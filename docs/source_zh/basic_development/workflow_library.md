@@ -23,6 +23,28 @@ PoMVG GUI 将“插件自身是否能加载”与“多个模块组成的算法�
 
 点击 **Create editable project** 后，GUI 不会直接修改或运行只读内置包，而是先在 `Documents/PoSDK Workflows` 中创建普通 `.posdk` 工程。输出默认写入 `Documents/PoSDK Runs/<workflow-id>`，因此移动 `.app` 后仍然有效，也不会尝试写入 App Bundle。
 
+### PoMVG v3.0.0 实景数据集工作流（Real Dataset）
+
+自 **PoMVG v3.0.0** 起，**Visual Geometry → SfM → Real Dataset** 默认内置工作流组仅保留面向公开评测基准与通用实拍场景的 6 套工作流（不再内置未纳入公开评测的数据集工作流）：
+
+| 工作流名称 | 对应公开评测数据集 | 先验输入模式 |
+| --- | --- | --- |
+| `PoMVG — ETH3D` | ETH3D Train / ETH3D Test | Calib Prior / Blind |
+| `PoMVG — Strecha` | Strecha | Calib Prior / Blind |
+| `PoMVG — KITTI Odometry` | KITTI Odometry（Seq00–Seq10） | Calib Prior / Blind |
+| `PoMVG — Lund SfM` | Lund SfM（4 组历史建筑） | Calib Prior / Blind |
+| `PoMVG — 1DSfM` | 1DSfM（13 组互联网大规模影像） | 官方特征与匹配图输入 |
+| `PoMVG — Calib Prior / Blind` | 已提前标定过相机的图像或未标定图像集 | 绑定内参为 Calib Prior；留空为 Blind |
+
+#### 如何选择 Calib Prior 与 Blind 模式
+
+在通用工作流 **`PoMVG — Calib Prior / Blind`** 中，PoMVG 后端严格基于**纯位姿视觉成像几何（Pose-Only Imaging Geometry）与位姿平差（PA）**理论体系（与传统三维点重投影 `BA` 有本质区别），无需切换工程文件或手工修改求解器参数，只需控制可选节点 `Camera Prior` 即可切换两类先验输入：
+
+1. **模式 1（`Calib Prior`）**：在必选节点 `Images` 中关联影像目录，并在可选节点 `Camera Prior`（`data_camera_models`）绑定已知相机内参文件（`.yaml` / `.yml` / `.pb`）。适用于**已提前标定过相机的图像**，以标定先验为初值经纯位姿平差（`PA`）联合精修位姿与内参。
+2. **模式 2（`Blind` 全盲自标定）**：仅在 `Images` 关联影像目录，保持 `Camera Prior` 路径为空。工作流内建 `blindFallbackFromImages: true` 自动按图像分辨率 `(W, H)` 分组初始化 `fx = fy = 1.2 × max(W, H)` 针孔初值，并基于纯位姿成像几何与 `PA` 完成 9-DoF 全盲自标定，适用于**未标定图像**。
+
+![PoMVG Calib Prior 与 Blind 先验模式选择示意图](../_static/user_guide/workflow-calib-vs-blind-zh.svg)
+
 ### Combine：当前默认 v27
 
 ETH3D、Strecha 和 1DSfM 三个入口当前默认使用 **v27.0.0**，由 `workflows/profiles/current-combined.json` 指定。ETH3D 与 Strecha 共用 HIGH、0.75 匹配比率、双向匹配、每图最多 30,000 特征和 8 线程；1DSfM 读取官方特征与匹配。已有工程不会自动迁移。

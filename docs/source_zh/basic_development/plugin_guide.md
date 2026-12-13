@@ -1,5 +1,7 @@
 # 插件开发、发布与安装指南
 
+> 第一次从 GUI 开发插件，请先阅读 [GUI 插件开发与市场发布教程](plugin_gui_tutorial.md)：它按实际界面串起 SDK 关联、创建、编写、构建、测试、签名和上架。本页保留接口、配置和发行契约的技术细节。
+
 本指南涵盖 PoMVG 插件的完整生命周期：从使用 GUI 的 Developer 工具创建新插件，到使用 AI 辅助开发进行构建和测试，再到发布供他人使用，最后从市场安装插件。
 
 ---
@@ -11,7 +13,7 @@
 PoMVG GUI 提供了内置的脚手架工具，可以生成完整的插件项目。
 
 1. 打开 **PoMVG GUI**
-2. 点击工具栏中的绿色 **Developer** 按钮
+2. 点击工具栏中的 **开发（Develop）** 按钮
 3. 填写对话框：
    - **插件类型**：Method 或 Data
    - **插件名称**：使用 `snake_case` 格式（例如 `my_feature_matcher`）
@@ -198,6 +200,16 @@ output/plugins/methods/posdk_plugin_my_feature_matcher.so      # Linux
 `prepare-release → publisher-init → audit-release → release`，并显示完整日志、
 错误和最终包路径。Developer 创建窗口不再提供另一条直接打包路径。
 
+所有发布模式默认提供英文 `README.md` 和完整中文 `README_zh.md`，顶部放置双向语言链接，
+不随 GUI 界面语言改变。GUI/CLI 创建插件时生成两份模板；发布预检先准备缺失文件及发布者
+公钥，再执行审计。`prepare-release` 自动同步两份文档中受管理的插件 ID、版本、平台和
+端口块，保留手写正文。功能、安装、配置、依赖许可、论文署名、限制或实测证据变更时，
+须同步修改两份正文并核对含义；生成模板不等于自动翻译已有插件说明。
+预检检查文档是否缺失、语言链接和受管理元数据是否过期；两份 README 都进入签名发布清单。
+市场详情页中的文档链接宜使用 GitHub 绝对 URL。仅维护文档时可更新默认分支并重新导入
+同一不可变发布，不替换签名安装包、标签或对应版本源码快照。每次只在隔离的目标仓库副本
+提交当前插件目录，禁止推送其他未发布插件或整个 `PoSDK_github`。
+
 发布页的 **AI 协助打包**会调用 PoMVG 内部 Codex Agent，将权限限制到当前插件
 源码目录，并传入所选模式与诊断日志。Agent 可以修复插件、依赖配方、
 `install.sh`、测试和发布契约并运行构建/预检，但不能自动上传 GitHub Release，
@@ -340,7 +352,7 @@ lock，pip 使用 `--require-hashes`，模型与源码归档固定不可变 revi
 
 ### 4.3 发布到 GitHub（市场）
 
-PoMVG GUI 的插件市场使用 **GitHub Releases** 作为二进制分发后端，posdk.net 只保存元数据、Logo、评分、下载量和已核验的 Release 链接。闭源模式的仓库只需公开 `posdk-marketplace.json`、`manifest.json`、`publisher-key.pem`、供审核的 `install.sh`、可选 README，以及每个平台的 Release 资产；全开源模式则使用完整插件源码仓库。
+PoMVG GUI 的插件市场使用 **GitHub Releases** 作为二进制分发后端，posdk.net 保存元数据、Logo、评分、下载量、README 及已核验的 Release 链接。所有模式均提供 `posdk-marketplace.json`、`manifest.json`、`publisher-key.pem`、供审核的 `install.sh`、英文 `README.md` 和中文 `README_zh.md`，以及每个平台的 Release 资产。`src/` 和 `deps/` 分别按所选插件源码及依赖可见性决定是否提供，只发布当前插件目录。
 
 推荐先在 GUI 的 **插件测试与发布 → 发布** 中完成可信测试、模式化预检和
 **正式检验并打包 .pospkg**。发布页使用本机 GitHub CLI 的浏览器授权，PoMVG

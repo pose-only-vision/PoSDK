@@ -546,6 +546,8 @@ cv::undistort(image_distorted, image_undistorted,
 
 ---
 
+---
+
 ## Error Handling and Debugging
 
 ### Type Checking

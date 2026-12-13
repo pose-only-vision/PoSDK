@@ -1,7 +1,7 @@
 Installation Guide
 ==================
 
-**Future feature updates and user documentation will focus on the GUI edition. New users should start with the v2.1.1 GUI.** The v1.0.0 installation instructions are retained for historical reference.
+**Future feature updates and user documentation will focus on the GUI edition. New users should start with the v3.0.0 GUI.** The v1.0.0 installation instructions are retained for historical reference.
 
 .. list-table::
    :header-rows: 1
@@ -10,7 +10,7 @@ Installation Guide
    * - Version
      - Use
      - Installation
-   * - **v2.1.1 (GUI)**
+   * - **v3.0.0 (GUI)**
      - Run workflows, process datasets and view point clouds in the app
      - :doc:`Download and install the DMG <gui_installation>`
    * - **v1.0.0 (legacy source)**
@@ -19,7 +19,7 @@ Installation Guide
 
 .. tip::
 
-   To install v2.1.1: **download the DMG → drag the app into Applications → open PoMVG**.
+   To install v3.0.0: **download the DMG → drag the app into Applications → open PoMVG**.
    Then follow :doc:`Quick Start <cli_gui_guide>` to run your first ETH3D scene.
 
 Installation by version

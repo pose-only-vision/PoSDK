@@ -7,7 +7,9 @@ tocdepth: 1
 
 :::{container} platform-section-tabs
 **平台安装**
-[评测结果](results.rst)
+[评测结果 (v2.1.1)](results.rst)
+[评测结果 (v2.1.3)](results_v2_1_3.rst)
+[评测结果 (v3.0.0)](results_v3_0_0.rst)
 :::
 
 本页对应 PoSDK GUI 中 **COLMAP Pipeline、OpenMVG Pipeline、GLOMAP Pipeline** 节点双击后打开的“安装、关联与测试”面板。已有可用程序时，直接关联即可；没有可用程序时，再从面板安装。
@@ -83,7 +85,7 @@ COLMAP 节点只安装 COLMAP；OpenMVG 节点只安装 OpenMVG；GLOMAP 节点�
 4. 保存工程并运行工作流，在节点日志中检查完成状态和输出目录。各平台生成的原生模型保存在各自工作目录中；需要由 GUI 统一保存的结果，再连接相应的 **输出控制** 节点。
 5. 查看点云以及 **评估（Evaluator）**、**性能（Profiler）** 记录。计算真值位姿误差需要接入对应的参考数据；只有图像时，可以检查重建结构和恢复数量。
 
-已有对比的输入条件、精度、恢复数量、耗时和重建文件见 [评测结果](results.rst)。
+已有对比的输入条件、精度、恢复数量、耗时和重建文件见 [评测结果 (v3.0.0)](results_v3_0_0.rst)。
 
 ## 常见问题
 

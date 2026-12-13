@@ -2301,3 +2301,5 @@ Ceres cost function for similarity transform optimization
 - <span style="color:#1976d2;font-weight:bold;">ParamsToRelativePose</span> - Convert parameter vector to relative pose
   - params `const Eigen::Matrix<double, 6, 1> &`: 6D parameter vector (first 3 dimensions are Cayley parameters, last 3 are translation)
   - Returns `RelativePose`: Relative pose
+
+---

@@ -9,6 +9,28 @@ Open the library from the **Workflow** button in Behavior Workspace or from **Fi
 
 ## Built-in Workflows
 
+### PoMVG v3.0.0 Real Dataset Workflows
+
+Starting from **PoMVG v3.0.0**, the default built-in workflow library in group **Visual Geometry → SfM → Real Dataset** focuses exclusively on publicly evaluated benchmarks plus a general image reconstruction workflow:
+
+| Workflow Name | Mapped Evaluation Datasets | Prior Input Mode |
+| --- | --- | --- |
+| `PoMVG — ETH3D` | ETH3D Train / ETH3D Test | Calib Prior / Blind (switchable via camera prior) |
+| `PoMVG — Strecha` | Strecha | Calib Prior / Blind |
+| `PoMVG — KITTI Odometry` | KITTI Odometry (Seq00–Seq10) | Calib Prior / Blind |
+| `PoMVG — Lund SfM` | Lund SfM (4 historical scenes) | Calib Prior / Blind |
+| `PoMVG — 1DSfM` | 1DSfM (13 internet photo sets) | Official Feature / Match Graph |
+| `PoMVG — Calib Prior / Blind` | Pre-calibrated camera images or uncalibrated images | `Calib Prior` (bound) or `Blind` (empty) |
+
+#### Choosing Between Calib Prior and Blind Mode
+
+In **`PoMVG — Calib Prior / Blind`**, PoMVG operates strictly under the **Pose-Only Imaging Geometry** theoretical framework (using **Pose Adjustment, `PA`**, fundamentally distinct from point-projection `BA`), and you can switch between the two prior input modes without duplicating pipelines or tuning solver flags:
+
+1. **Mode 1 (`Calib Prior`)**: Keep the required `Images` node pointed at your image folder and bind a calibrated `.yaml`, `.yml`, or `.pb` intrinsic file on the optional `Camera Prior` (`data_camera_models`) node. Best for **pre-calibrated cameras**, jointly refining poses and intrinsics via Pose Adjustment (`PA`).
+2. **Mode 2 (`Blind`)**: Bind only `Images` and leave the `Camera Prior` file path empty (`blindFallbackFromImages: true`). `posdk_runner` automatically groups views by resolution `(W, H)`, initializes pinhole intrinsics at `fx = fy = 1.2 × max(W, H)`, and performs 9-DoF pure-pose self-calibration via `PA`—designed for **uncalibrated images**.
+
+![PoMVG Calib Prior vs Blind Mode Selection](../_static/user_guide/workflow-calib-vs-blind-en.svg)
+
 ### Combine: current default v27
 
 The ETH3D, Strecha and 1DSfM entries currently default to **v27.0.0**, selected by `workflows/profiles/current-combined.json`. ETH3D and Strecha share HIGH, a 0.75 match ratio, mutual matching, up to 30,000 features per image and 8 threads; 1DSfM reads official features and matches. Existing projects are not migrated automatically.

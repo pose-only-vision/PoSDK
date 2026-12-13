@@ -7,7 +7,9 @@ tocdepth: 1
 
 :::{container} platform-section-tabs
 **Platform Installation**
-[Evaluation Results](results.rst)
+[Evaluation Results (v2.1.1)](results.rst)
+[Evaluation Results (v2.1.3)](results_v2_1_3.rst)
+[Evaluation Results (v3.0.0)](results_v3_0_0.rst)
 :::
 
 This page describes the **Install, associate and test** panel opened by double-clicking a **COLMAP Pipeline, OpenMVG Pipeline or GLOMAP Pipeline** node in PoSDK GUI. Associate an existing compatible executable first; install from the panel if none is available.
@@ -83,7 +85,7 @@ The installation panel manages executable installation, association and sample t
 4. Save the project, run the workflow and check the node log for completion and output locations. Native models are stored in each platform's working directory. Connect an appropriate **Output Control** node for results you want the GUI to save.
 5. Inspect the point cloud and the **Evaluator** and **Profiler** records. Ground-truth pose errors require the corresponding reference data; with images alone, inspect reconstruction structure and recovered-view counts.
 
-See [Evaluation Results](results.rst) for the input conditions, accuracy, recovered views, runtime and reconstruction files of existing comparisons.
+See [Evaluation Results (v3.0.0)](results_v3_0_0.rst) for the input conditions, accuracy, recovered views, runtime and reconstruction files of the verified comparisons.
 
 ## Troubleshooting
 

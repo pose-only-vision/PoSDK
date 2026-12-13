@@ -19,9 +19,10 @@
 
    **新手推荐阅读顺序**：
 
-   1. 首先阅读 :doc:`插件开发快速示例 <method_example>`，了解插件开发的基本流程
-   2. 然后查看 :doc:`数据插件接口详解 <data_plugins>` 和 :doc:`方法插件接口详解 <method_plugins>`，深入理解接口设计
-   3. 最后参考 :ref:`内置类型列表 <内置类型参考>`，了解可用的数据类型和方法
+   1. 首先阅读 :doc:`GUI 插件开发与市场发布教程 <plugin_gui_tutorial>`，按界面完成第一个插件
+   2. 然后阅读 :doc:`插件开发快速示例 <method_example>`，了解接口和代码结构
+   3. 然后查看 :doc:`数据插件接口详解 <data_plugins>` 和 :doc:`方法插件接口详解 <method_plugins>`，深入理解接口设计
+   4. 最后参考 :ref:`内置类型列表 <内置类型参考>`，了解可用的数据类型和方法
 
 插件注册
 --------
@@ -209,7 +210,9 @@ PoMVG 使用工厂模式来创建和管理插件。系统会从特定目录加�
    :maxdepth: 1
    :caption: 插件开发
 
+   plugin_gui_tutorial
    plugin_guide
+   plugin_test_lab
    gui_quick_start
    headless_cli_remote_development
    workflow_library

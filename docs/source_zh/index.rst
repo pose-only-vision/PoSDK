@@ -14,7 +14,7 @@
 
       **第一次使用？从快速开始入门。**
 
-      - 还没安装：阅读 :doc:`v2.1.1 GUI 安装说明 <installation/gui_installation>`，下载 DMG 并安装。
+      - 还没安装：阅读 :doc:`v3.0.0 GUI 安装说明 <installation/gui_installation>`，下载 DMG 并安装。
       - 已经安装：打开 :doc:`快速开始 <installation/cli_gui_guide>`，按 ETH3D 示例完成数据关联、切换场景、运行和查看点云。
 
    **后续功能更新与用户文档以 GUI 版本为主。** v1.0.0 的 :doc:`安装说明 <installation/installation>` 保留为历史参考。
@@ -96,7 +96,9 @@
    advanced_development/index
    converters/index
    coords_and_poses/index
+   # task_list/index
    version_history/index
+   # version_log/index
    faq/index
    team/index
    appendices/index

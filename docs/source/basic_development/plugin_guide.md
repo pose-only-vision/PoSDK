@@ -1,5 +1,7 @@
 # Plugin Development, Publishing & Installation Guide
 
+> For your first GUI plugin, start with [Develop a plugin in the GUI and publish it to Marketplace](plugin_gui_tutorial.md). It connects SDK setup, creation, implementation, build, tests, signing and publication using the actual UI. This page retains the detailed interface, configuration and distribution contracts.
+
 This guide covers the current PoMVG plugin lifecycle: scaffold a plugin in the GUI, implement it with the `po_core` interfaces, build it with `add_posdk_plugin(...)`, and distribute it with the package manifest plus the runtime `.posdk.json` sidecar.
 
 ---
@@ -796,7 +798,19 @@ tools/posdk plugin release --source plugins/methods/MyPlugin \
   --output-dir plugins/methods/MyPlugin/dist
 ```
 
-`prepare-release` creates only missing files. `audit-release` is a hard gate:
+The default plugin documentation is English `README.md`, with a complete
+Chinese `README_zh.md` and language links between them, for every publication
+model. GUI and CLI plugin creation generate both. Release preflight first
+prepares missing repository files and the publisher key, then audits the result.
+`prepare-release` synchronizes the managed ID/version/platform/port block in
+both READMEs and preserves authored prose. Review and update installation,
+configuration, dependency licenses, paper attribution, limitations and measured
+evidence in both languages when behavior changes; scaffolding cannot translate
+custom descriptions automatically. Both files are included in the signed
+publication inventory. Commit only the selected plugin directory from an
+isolated destination checkout; never push sibling plugins or the SDK repository.
+
+`prepare-release` creates other repository files only when missing. `audit-release` is a hard gate:
 it reports repository-contract omissions, runtime sidecar failures,
 and non-portable loader dependencies. Dependency class is not a blacklist:
 Python/model environments, external executables, remote services, solvers, and
