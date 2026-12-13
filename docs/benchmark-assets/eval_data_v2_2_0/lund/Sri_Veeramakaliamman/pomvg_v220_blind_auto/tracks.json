@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Sri_Veeramakaliamman_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Sri_Veeramakaliamman",
+  "arm": "blind_auto",
+  "input_views": 157,
+  "registered_views": 157,
+  "raw_keypoints_total": 1139245,
+  "raw_keypoints_mean_per_view": 7256.34,
+  "candidate_pairs": 9168,
+  "verified_pairs": 4534,
+  "rotation_graph_edges": 4512,
+  "raw_total_matches": 2504419,
+  "init_tracks_total": 136329,
+  "init_two_view_tracks": 68899,
+  "init_multiview_tracks": 67430,
+  "init_observations_total": 681119,
+  "tracks_total": 100521,
+  "two_view_tracks": 46659,
+  "multiview_tracks": 53862,
+  "observations_total": 528956,
+  "track_length_mean": 5.2621,
+  "har_source_tracks": 100611,
+  "triangulated_points_3d": 52272,
+  "view_breakdown": {
+    "input_views": 157,
+    "c_plus_r_views": 157,
+    "core_views": 157,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 157,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

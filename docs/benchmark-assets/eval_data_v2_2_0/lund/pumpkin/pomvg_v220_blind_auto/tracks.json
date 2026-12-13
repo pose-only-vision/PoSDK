@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_pumpkin_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "pumpkin",
+  "arm": "blind_auto",
+  "input_views": 196,
+  "registered_views": 196,
+  "raw_keypoints_total": 955277,
+  "raw_keypoints_mean_per_view": 4873.86,
+  "candidate_pairs": 12053,
+  "verified_pairs": 2887,
+  "rotation_graph_edges": 2816,
+  "raw_total_matches": 1520724,
+  "init_tracks_total": 95578,
+  "init_two_view_tracks": 37809,
+  "init_multiview_tracks": 57769,
+  "init_observations_total": 590324,
+  "tracks_total": 84288,
+  "two_view_tracks": 36982,
+  "multiview_tracks": 47306,
+  "observations_total": 496568,
+  "track_length_mean": 5.8913,
+  "har_source_tracks": 84494,
+  "triangulated_points_3d": 72806,
+  "view_breakdown": {
+    "input_views": 196,
+    "c_plus_r_views": 196,
+    "core_views": 196,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 196,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

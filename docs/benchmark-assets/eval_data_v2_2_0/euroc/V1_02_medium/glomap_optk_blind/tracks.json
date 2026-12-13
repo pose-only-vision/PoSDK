@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "euroc_V1_02_medium_glomap_optk",
+  "dataset": "euroc",
+  "scene": "V1_02_medium",
+  "arm": "glomap_optk",
+  "input_views": 180,
+  "registered_views": 179,
+  "raw_keypoints_total": 226321,
+  "raw_keypoints_mean_per_view": 1257.34,
+  "candidate_pairs": 3901,
+  "verified_pairs": 3465,
+  "init_tracks_total": 26846,
+  "tracks_total": 14750,
+  "two_view_tracks": null,
+  "multiview_tracks": 14750,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 14750
+}

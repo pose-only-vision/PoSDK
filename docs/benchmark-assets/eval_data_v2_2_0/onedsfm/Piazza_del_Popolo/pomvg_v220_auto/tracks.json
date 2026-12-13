@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Piazza_del_Popolo_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Piazza_del_Popolo",
+  "arm": "auto",
+  "input_views": 2251,
+  "registered_views": 881,
+  "raw_keypoints_total": 33842575,
+  "raw_keypoints_mean_per_view": 15034.46,
+  "candidate_pairs": 177539,
+  "verified_pairs": 14715,
+  "rotation_graph_edges": 13106,
+  "raw_total_matches": 6790470,
+  "init_tracks_total": 1483994,
+  "init_two_view_tracks": 1013542,
+  "init_multiview_tracks": 470452,
+  "init_observations_total": 5383814,
+  "tracks_total": 333006,
+  "two_view_tracks": 216863,
+  "multiview_tracks": 116143,
+  "observations_total": 1359894,
+  "track_length_mean": 4.0837,
+  "har_source_tracks": 344330,
+  "triangulated_points_3d": 206851,
+  "view_breakdown": {
+    "input_views": 2251,
+    "c_plus_r_views": 881,
+    "core_views": 808,
+    "pose_recoverable_views": 73,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 881,
+    "unregistered_views": 1370
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

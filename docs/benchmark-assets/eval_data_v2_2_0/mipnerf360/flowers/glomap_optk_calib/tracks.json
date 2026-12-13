@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "mipnerf360_flowers_glomap_optk",
+  "dataset": "mipnerf360",
+  "scene": "flowers",
+  "arm": "glomap_optk",
+  "input_views": 173,
+  "registered_views": 173,
+  "raw_keypoints_total": 2064165,
+  "raw_keypoints_mean_per_view": 11931.59,
+  "candidate_pairs": 4872,
+  "verified_pairs": 2847,
+  "init_tracks_total": 134975,
+  "tracks_total": 43017,
+  "two_view_tracks": null,
+  "multiview_tracks": 43017,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 43017
+}

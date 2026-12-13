@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "onedsfm_Yorkminster_glomap_optk",
+  "dataset": "onedsfm",
+  "scene": "Yorkminster",
+  "arm": "glomap_optk",
+  "input_views": 3368,
+  "registered_views": 1901,
+  "raw_keypoints_total": null,
+  "raw_keypoints_mean_per_view": null,
+  "candidate_pairs": 213531,
+  "verified_pairs": 34612,
+  "init_tracks_total": 1124004,
+  "tracks_total": 473668,
+  "two_view_tracks": null,
+  "multiview_tracks": 473668,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 473668
+}

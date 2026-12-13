@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_uwo2_glomap_optk",
+  "dataset": "lund",
+  "scene": "uwo2",
+  "arm": "glomap_optk",
+  "input_views": 692,
+  "registered_views": 692,
+  "raw_keypoints_total": 9111141,
+  "raw_keypoints_mean_per_view": 13166.39,
+  "candidate_pairs": 42166,
+  "verified_pairs": 29678,
+  "init_tracks_total": 941484,
+  "tracks_total": 396980,
+  "two_view_tracks": null,
+  "multiview_tracks": 396980,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 396980
+}

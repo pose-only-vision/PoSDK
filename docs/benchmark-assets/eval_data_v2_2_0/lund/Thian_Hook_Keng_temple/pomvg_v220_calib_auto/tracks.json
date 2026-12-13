@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Thian_Hook_Keng_temple_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "Thian_Hook_Keng_temple",
+  "arm": "auto",
+  "input_views": 138,
+  "registered_views": 138,
+  "raw_keypoints_total": 916650,
+  "raw_keypoints_mean_per_view": 6642.39,
+  "candidate_pairs": 7331,
+  "verified_pairs": 3315,
+  "rotation_graph_edges": 3286,
+  "raw_total_matches": 1739509,
+  "init_tracks_total": 107417,
+  "init_two_view_tracks": 48803,
+  "init_multiview_tracks": 58614,
+  "init_observations_total": 522847,
+  "tracks_total": 95034,
+  "two_view_tracks": 45383,
+  "multiview_tracks": 49651,
+  "observations_total": 440910,
+  "track_length_mean": 4.6395,
+  "har_source_tracks": 95068,
+  "triangulated_points_3d": 46468,
+  "view_breakdown": {
+    "input_views": 138,
+    "c_plus_r_views": 138,
+    "core_views": 138,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 138,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

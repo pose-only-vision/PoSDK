@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_barcelona_modern_museum_ceiling_glomap_optk",
+  "dataset": "lund",
+  "scene": "barcelona_modern_museum_ceiling",
+  "arm": "glomap_optk",
+  "input_views": 133,
+  "registered_views": 133,
+  "raw_keypoints_total": 1604953,
+  "raw_keypoints_mean_per_view": 12067.32,
+  "candidate_pairs": 7312,
+  "verified_pairs": 7302,
+  "init_tracks_total": 163771,
+  "tracks_total": 97748,
+  "two_view_tracks": null,
+  "multiview_tracks": 97748,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 97748
+}

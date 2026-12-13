@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "tum_dynamic_walking_halfsphere_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "tum_dynamic",
+  "scene": "walking_halfsphere",
+  "arm": "blind_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 146981,
+  "raw_keypoints_mean_per_view": 3266.24,
+  "candidate_pairs": 990,
+  "verified_pairs": 718,
+  "rotation_graph_edges": 614,
+  "raw_total_matches": 94239,
+  "init_tracks_total": 11335,
+  "init_two_view_tracks": 5358,
+  "init_multiview_tracks": 5977,
+  "init_observations_total": 50383,
+  "tracks_total": 9769,
+  "two_view_tracks": 4712,
+  "multiview_tracks": 5057,
+  "observations_total": 42283,
+  "track_length_mean": 4.3283,
+  "har_source_tracks": 9777,
+  "triangulated_points_3d": 4791,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

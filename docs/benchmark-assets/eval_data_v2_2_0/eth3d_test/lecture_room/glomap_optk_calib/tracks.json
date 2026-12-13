@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_test_lecture_room_glomap_optk",
+  "dataset": "eth3d_test",
+  "scene": "lecture_room",
+  "arm": "glomap_optk",
+  "input_views": 23,
+  "registered_views": 23,
+  "raw_keypoints_total": 247494,
+  "raw_keypoints_mean_per_view": 10760.61,
+  "candidate_pairs": 240,
+  "verified_pairs": 129,
+  "init_tracks_total": 28707,
+  "tracks_total": 8955,
+  "two_view_tracks": null,
+  "multiview_tracks": 8955,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 8955
+}

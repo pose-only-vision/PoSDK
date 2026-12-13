@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_urbanII_auto",
+  "cohort": "lund_v32_full_20261203",
+  "dataset": "lund",
+  "scene": "urbanII",
+  "arm": "auto",
+  "input_views": 96,
+  "registered_views": 96,
+  "raw_keypoints_total": 582670,
+  "raw_keypoints_mean_per_view": 6069.48,
+  "candidate_pairs": 4560,
+  "verified_pairs": 1033,
+  "rotation_graph_edges": 1033,
+  "raw_total_matches": 860426,
+  "init_tracks_total": 65850,
+  "init_two_view_tracks": 24152,
+  "init_multiview_tracks": 41698,
+  "init_observations_total": 332653,
+  "tracks_total": 60332,
+  "two_view_tracks": 23488,
+  "multiview_tracks": 36844,
+  "observations_total": 278351,
+  "track_length_mean": 4.6137,
+  "har_source_tracks": 60364,
+  "triangulated_points_3d": 47917,
+  "view_breakdown": {
+    "input_views": 96,
+    "c_plus_r_views": 96,
+    "core_views": 96,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 96,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "HIGH",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

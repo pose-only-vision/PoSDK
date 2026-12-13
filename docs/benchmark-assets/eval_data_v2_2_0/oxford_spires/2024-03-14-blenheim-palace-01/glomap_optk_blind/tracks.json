@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-14-blenheim-palace-01_glomap_optk",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-14-blenheim-palace-01",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 130,
+  "raw_keypoints_total": 1039454,
+  "raw_keypoints_mean_per_view": 6929.69,
+  "candidate_pairs": 5666,
+  "verified_pairs": 2519,
+  "init_tracks_total": 44198,
+  "tracks_total": 20469,
+  "two_view_tracks": null,
+  "multiview_tracks": 20469,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 20469
+}

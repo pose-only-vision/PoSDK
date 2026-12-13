@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_Fort_Channing_gate_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "Fort_Channing_gate",
+  "arm": "blind_auto",
+  "input_views": 27,
+  "registered_views": 27,
+  "raw_keypoints_total": 238576,
+  "raw_keypoints_mean_per_view": 8836.15,
+  "candidate_pairs": 351,
+  "verified_pairs": 318,
+  "rotation_graph_edges": 318,
+  "raw_total_matches": 596935,
+  "init_tracks_total": 21632,
+  "init_two_view_tracks": 7061,
+  "init_multiview_tracks": 14571,
+  "init_observations_total": 136248,
+  "tracks_total": 20857,
+  "two_view_tracks": 6534,
+  "multiview_tracks": 14323,
+  "observations_total": 133770,
+  "track_length_mean": 6.4137,
+  "har_source_tracks": 20863,
+  "triangulated_points_3d": 17735,
+  "view_breakdown": {
+    "input_views": 27,
+    "c_plus_r_views": 27,
+    "core_views": 27,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 27,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

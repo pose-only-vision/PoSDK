@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_fountain-P11_glomap_optk",
+  "dataset": "strecha",
+  "scene": "fountain-P11",
+  "arm": "glomap_optk",
+  "input_views": 11,
+  "registered_views": 11,
+  "raw_keypoints_total": 137647,
+  "raw_keypoints_mean_per_view": 12513.36,
+  "candidate_pairs": 55,
+  "verified_pairs": 55,
+  "init_tracks_total": 23158,
+  "tracks_total": 14584,
+  "two_view_tracks": null,
+  "multiview_tracks": 14584,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 14584
+}

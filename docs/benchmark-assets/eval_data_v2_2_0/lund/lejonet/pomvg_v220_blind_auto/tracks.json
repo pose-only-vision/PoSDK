@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_lejonet_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "lejonet",
+  "arm": "blind_auto",
+  "input_views": 368,
+  "registered_views": 368,
+  "raw_keypoints_total": 3483780,
+  "raw_keypoints_mean_per_view": 9466.79,
+  "candidate_pairs": 19303,
+  "verified_pairs": 10516,
+  "rotation_graph_edges": 10460,
+  "raw_total_matches": 16799678,
+  "init_tracks_total": 295487,
+  "init_two_view_tracks": 104894,
+  "init_multiview_tracks": 190593,
+  "init_observations_total": 2342763,
+  "tracks_total": 283238,
+  "two_view_tracks": 98097,
+  "multiview_tracks": 185141,
+  "observations_total": 2240224,
+  "track_length_mean": 7.9093,
+  "har_source_tracks": 283455,
+  "triangulated_points_3d": 201316,
+  "view_breakdown": {
+    "input_views": 368,
+    "c_plus_r_views": 368,
+    "core_views": 368,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 368,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

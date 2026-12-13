@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_kronan_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "kronan",
+  "arm": "glomap_optk_blind",
+  "input_views": 131,
+  "registered_views": 131,
+  "raw_keypoints_total": 1601346,
+  "raw_keypoints_mean_per_view": 12224.02,
+  "candidate_pairs": 6955,
+  "verified_pairs": 6354,
+  "init_tracks_total": 96266,
+  "tracks_total": 61919,
+  "two_view_tracks": null,
+  "multiview_tracks": 61919,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 61919
+}

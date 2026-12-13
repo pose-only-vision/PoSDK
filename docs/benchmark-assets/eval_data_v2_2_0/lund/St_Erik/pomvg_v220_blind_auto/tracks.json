@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_St_Erik_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "St_Erik",
+  "arm": "blind_auto",
+  "input_views": 47,
+  "registered_views": 47,
+  "raw_keypoints_total": 545108,
+  "raw_keypoints_mean_per_view": 11598.04,
+  "candidate_pairs": 1080,
+  "verified_pairs": 396,
+  "rotation_graph_edges": 391,
+  "raw_total_matches": 228266,
+  "init_tracks_total": 51237,
+  "init_two_view_tracks": 27673,
+  "init_multiview_tracks": 23564,
+  "init_observations_total": 169284,
+  "tracks_total": 45082,
+  "two_view_tracks": 23643,
+  "multiview_tracks": 21439,
+  "observations_total": 151821,
+  "track_length_mean": 3.3677,
+  "har_source_tracks": 45098,
+  "triangulated_points_3d": 36470,
+  "view_breakdown": {
+    "input_views": 47,
+    "c_plus_r_views": 47,
+    "core_views": 47,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 47,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_duomo_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "lund",
+  "scene": "duomo",
+  "arm": "blind_auto",
+  "input_views": 1774,
+  "registered_views": 1774,
+  "raw_keypoints_total": 14583690,
+  "raw_keypoints_mean_per_view": 8220.79,
+  "candidate_pairs": 142117,
+  "verified_pairs": 107567,
+  "rotation_graph_edges": 101903,
+  "raw_total_matches": 93110257,
+  "init_tracks_total": 903199,
+  "init_two_view_tracks": 259045,
+  "init_multiview_tracks": 644154,
+  "init_observations_total": 11300742,
+  "tracks_total": 925028,
+  "two_view_tracks": 251138,
+  "multiview_tracks": 673890,
+  "observations_total": 9606790,
+  "track_length_mean": 10.3854,
+  "har_source_tracks": 926813,
+  "triangulated_points_3d": 776346,
+  "view_breakdown": {
+    "input_views": 1774,
+    "c_plus_r_views": 1774,
+    "core_views": 1774,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 1774,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

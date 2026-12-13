@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "1dsfm_Alamo_auto",
+  "cohort": "v220_24t",
+  "dataset": "1dsfm",
+  "scene": "Alamo",
+  "arm": "auto",
+  "input_views": 2915,
+  "registered_views": 703,
+  "raw_keypoints_total": 56107825,
+  "raw_keypoints_mean_per_view": 19247.97,
+  "candidate_pairs": 227419,
+  "verified_pairs": 24990,
+  "rotation_graph_edges": 19179,
+  "raw_total_matches": 15820825,
+  "init_tracks_total": 2401398,
+  "init_two_view_tracks": 1706416,
+  "init_multiview_tracks": 694982,
+  "init_observations_total": 8570566,
+  "tracks_total": 480652,
+  "two_view_tracks": 296603,
+  "multiview_tracks": 184049,
+  "observations_total": 2719626,
+  "track_length_mean": 5.6582,
+  "har_source_tracks": 488084,
+  "triangulated_points_3d": 298318,
+  "view_breakdown": {
+    "input_views": 2915,
+    "c_plus_r_views": 703,
+    "core_views": 668,
+    "pose_recoverable_views": 35,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 703,
+    "unregistered_views": 2212
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "bonn_rgbd_balloon_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "bonn_rgbd",
+  "scene": "balloon",
+  "arm": "blind_auto",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 128324,
+  "raw_keypoints_mean_per_view": 2851.64,
+  "candidate_pairs": 990,
+  "verified_pairs": 746,
+  "rotation_graph_edges": 690,
+  "raw_total_matches": 107543,
+  "init_tracks_total": 11183,
+  "init_two_view_tracks": 5003,
+  "init_multiview_tracks": 6180,
+  "init_observations_total": 52480,
+  "tracks_total": 10087,
+  "two_view_tracks": 4612,
+  "multiview_tracks": 5475,
+  "observations_total": 45868,
+  "track_length_mean": 4.5472,
+  "har_source_tracks": 10100,
+  "triangulated_points_3d": 2907,
+  "view_breakdown": {
+    "input_views": 45,
+    "c_plus_r_views": 45,
+    "core_views": 45,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 45,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

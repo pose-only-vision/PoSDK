@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "oxford_spires_2024-03-13-observatory-quarter-01_glomap_optk",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-13-observatory-quarter-01",
+  "arm": "glomap_optk",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 852368,
+  "raw_keypoints_mean_per_view": 5682.45,
+  "candidate_pairs": 7070,
+  "verified_pairs": 2064,
+  "init_tracks_total": 46853,
+  "tracks_total": 19915,
+  "two_view_tracks": null,
+  "multiview_tracks": 19915,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 19915
+}

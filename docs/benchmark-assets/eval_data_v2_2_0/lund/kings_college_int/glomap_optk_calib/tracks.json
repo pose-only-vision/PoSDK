@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_kings_college_int_glomap_optk",
+  "dataset": "lund",
+  "scene": "kings_college_int",
+  "arm": "glomap_optk",
+  "input_views": 351,
+  "registered_views": 351,
+  "raw_keypoints_total": 3958409,
+  "raw_keypoints_mean_per_view": 11277.52,
+  "candidate_pairs": 24076,
+  "verified_pairs": 14230,
+  "init_tracks_total": 345176,
+  "tracks_total": 186946,
+  "two_view_tracks": null,
+  "multiview_tracks": 186946,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 186946
+}

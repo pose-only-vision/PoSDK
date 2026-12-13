@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "strecha_entry-P10_glomap_optk_blind",
+  "dataset": "strecha",
+  "scene": "entry-P10",
+  "arm": "glomap_optk_blind",
+  "input_views": 10,
+  "registered_views": 10,
+  "raw_keypoints_total": 111444,
+  "raw_keypoints_mean_per_view": 11144.4,
+  "candidate_pairs": 45,
+  "verified_pairs": 45,
+  "init_tracks_total": 15744,
+  "tracks_total": 9594,
+  "two_view_tracks": null,
+  "multiview_tracks": 9594,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 9594
+}

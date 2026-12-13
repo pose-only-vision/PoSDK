@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_park_gate_glomap_optk",
+  "dataset": "lund",
+  "scene": "park_gate",
+  "arm": "glomap_optk",
+  "input_views": 34,
+  "registered_views": 34,
+  "raw_keypoints_total": 383321,
+  "raw_keypoints_mean_per_view": 11274.15,
+  "candidate_pairs": 561,
+  "verified_pairs": 561,
+  "init_tracks_total": 30454,
+  "tracks_total": 18375,
+  "two_view_tracks": null,
+  "multiview_tracks": 18375,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 18375
+}

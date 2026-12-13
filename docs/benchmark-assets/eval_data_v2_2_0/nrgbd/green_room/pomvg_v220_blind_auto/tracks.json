@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_green_room_blind_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "green_room",
+  "arm": "blind_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 200268,
+  "raw_keypoints_mean_per_view": 1335.12,
+  "candidate_pairs": 8227,
+  "verified_pairs": 4181,
+  "rotation_graph_edges": 2774,
+  "raw_total_matches": 653729,
+  "init_tracks_total": 16363,
+  "init_two_view_tracks": 5697,
+  "init_multiview_tracks": 10666,
+  "init_observations_total": 126432,
+  "tracks_total": 15897,
+  "two_view_tracks": 6048,
+  "multiview_tracks": 9849,
+  "observations_total": 101479,
+  "track_length_mean": 6.3835,
+  "har_source_tracks": 16011,
+  "triangulated_points_3d": 8095,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

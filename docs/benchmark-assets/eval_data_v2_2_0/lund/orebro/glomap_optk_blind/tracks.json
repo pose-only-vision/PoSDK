@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_orebro_glomap_optk_blind",
+  "dataset": "lund",
+  "scene": "orebro",
+  "arm": "glomap_optk_blind",
+  "input_views": 761,
+  "registered_views": 761,
+  "raw_keypoints_total": 9932051,
+  "raw_keypoints_mean_per_view": 13051.32,
+  "candidate_pairs": 44594,
+  "verified_pairs": 42319,
+  "init_tracks_total": 610289,
+  "tracks_total": 388486,
+  "two_view_tracks": null,
+  "multiview_tracks": 388486,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 388486
+}

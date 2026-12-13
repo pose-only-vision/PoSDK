@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "lund_vasa_statue_glomap_optk",
+  "dataset": "lund",
+  "scene": "vasa_statue",
+  "arm": "glomap_optk",
+  "input_views": 18,
+  "registered_views": 18,
+  "raw_keypoints_total": 285725,
+  "raw_keypoints_mean_per_view": 15873.61,
+  "candidate_pairs": 153,
+  "verified_pairs": 153,
+  "init_tracks_total": 54536,
+  "tracks_total": 27780,
+  "two_view_tracks": null,
+  "multiview_tracks": 27780,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 27780
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "nrgbd_staircase_calib_auto",
+  "cohort": "v220_24t",
+  "dataset": "nrgbd",
+  "scene": "staircase",
+  "arm": "calib_auto",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 465485,
+  "raw_keypoints_mean_per_view": 3103.23,
+  "candidate_pairs": 8522,
+  "verified_pairs": 1275,
+  "rotation_graph_edges": 1096,
+  "raw_total_matches": 428611,
+  "init_tracks_total": 48179,
+  "init_two_view_tracks": 20903,
+  "init_multiview_tracks": 27276,
+  "init_observations_total": 229667,
+  "tracks_total": 43793,
+  "two_view_tracks": 20982,
+  "multiview_tracks": 22811,
+  "observations_total": 188823,
+  "track_length_mean": 4.3117,
+  "har_source_tracks": 43857,
+  "triangulated_points_3d": 30544,
+  "view_breakdown": {
+    "input_views": 150,
+    "c_plus_r_views": 150,
+    "core_views": 150,
+    "pose_recoverable_views": 0,
+    "scale_unobservable_views": 0,
+    "attractive_views": 0,
+    "accounted_views": 150,
+    "unregistered_views": 0
+  },
+  "cofem_encoding": {
+    "preset": "AUTO",
+    "first_octave": 0,
+    "retrieval_backend": "VOCAB_TREE"
+  }
+}

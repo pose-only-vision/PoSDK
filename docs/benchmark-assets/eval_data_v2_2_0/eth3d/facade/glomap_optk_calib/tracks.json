@@ -1,0 +1,20 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "case_id": "eth3d_facade_glomap_optk",
+  "dataset": "eth3d",
+  "scene": "facade",
+  "arm": "glomap_optk",
+  "input_views": 76,
+  "registered_views": 76,
+  "raw_keypoints_total": 958273,
+  "raw_keypoints_mean_per_view": 12608.86,
+  "candidate_pairs": 2710,
+  "verified_pairs": 1868,
+  "init_tracks_total": 105194,
+  "tracks_total": 63907,
+  "two_view_tracks": null,
+  "multiview_tracks": 63907,
+  "observations_total": null,
+  "track_length_mean": null,
+  "triangulated_points_3d": 63907
+}
