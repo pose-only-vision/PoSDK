@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "kitti",
+  "scene": "Seq05",
+  "arm": "calib",
+  "input_views": 5522,
+  "registered_views": 5522,
+  "raw_keypoints_total": 28315398,
+  "verified_pairs": 257371,
+  "triangulated_points_3d": 1230437
+}

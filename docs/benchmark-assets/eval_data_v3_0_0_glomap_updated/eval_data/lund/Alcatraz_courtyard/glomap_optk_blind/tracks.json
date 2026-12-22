@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Alcatraz_courtyard",
+  "arm": "blind",
+  "input_views": 133,
+  "registered_views": 133,
+  "raw_keypoints_total": 1779480,
+  "verified_pairs": 7900,
+  "triangulated_points_3d": 86970
+}
