@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "doge_palace_council_chamber",
+  "arm": "blind",
+  "input_views": 176,
+  "registered_views": 176,
+  "raw_keypoints_total": 2021588,
+  "verified_pairs": 9191,
+  "triangulated_points_3d": 126365
+}

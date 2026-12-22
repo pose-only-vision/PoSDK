@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "basilica_di_san_petronio",
+  "arm": "blind",
+  "input_views": 334,
+  "registered_views": 334,
+  "raw_keypoints_total": 4558832,
+  "verified_pairs": 40343,
+  "triangulated_points_3d": 207495
+}

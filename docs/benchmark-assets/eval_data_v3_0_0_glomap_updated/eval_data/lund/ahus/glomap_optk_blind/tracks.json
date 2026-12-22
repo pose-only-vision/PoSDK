@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "ahus",
+  "arm": "blind",
+  "input_views": 800,
+  "registered_views": 800,
+  "raw_keypoints_total": 10301064,
+  "verified_pairs": 21197,
+  "triangulated_points_3d": 658045
+}

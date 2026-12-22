@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "LUsphinx",
+  "arm": "calib",
+  "input_views": 70,
+  "registered_views": 70,
+  "raw_keypoints_total": 792337,
+  "verified_pairs": 1191,
+  "triangulated_points_3d": 44407
+}

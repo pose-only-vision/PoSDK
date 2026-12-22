@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "StatLib",
+  "arm": "calib",
+  "input_views": 134,
+  "registered_views": 134,
+  "raw_keypoints_total": 1344729,
+  "verified_pairs": 4082,
+  "triangulated_points_3d": 85741
+}

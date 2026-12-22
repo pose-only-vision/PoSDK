@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "barcelona_modern_museum_ceiling",
+  "arm": "blind",
+  "input_views": 133,
+  "registered_views": 133,
+  "raw_keypoints_total": 1609856,
+  "verified_pairs": 8737,
+  "triangulated_points_3d": 97775
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Sri_Thendayuthapani",
+  "arm": "blind",
+  "input_views": 98,
+  "registered_views": 98,
+  "raw_keypoints_total": 1242795,
+  "verified_pairs": 4498,
+  "triangulated_points_3d": 52635
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "GustavIIAdolf",
+  "arm": "calib",
+  "input_views": 57,
+  "registered_views": 57,
+  "raw_keypoints_total": 745054,
+  "verified_pairs": 1299,
+  "triangulated_points_3d": 62656
+}

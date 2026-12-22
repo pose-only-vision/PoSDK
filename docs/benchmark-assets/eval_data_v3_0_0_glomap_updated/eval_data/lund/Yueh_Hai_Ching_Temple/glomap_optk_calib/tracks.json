@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Yueh_Hai_Ching_Temple",
+  "arm": "calib",
+  "input_views": 43,
+  "registered_views": 43,
+  "raw_keypoints_total": 533461,
+  "verified_pairs": 903,
+  "triangulated_points_3d": 37857
+}
