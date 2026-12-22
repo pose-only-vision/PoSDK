@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "boulders",
+  "arm": "calib",
+  "input_views": 26,
+  "registered_views": 26,
+  "raw_keypoints_total": 335873,
+  "verified_pairs": 178,
+  "triangulated_points_3d": 16077
+}

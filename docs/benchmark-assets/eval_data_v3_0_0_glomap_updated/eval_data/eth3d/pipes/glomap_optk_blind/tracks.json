@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "pipes",
+  "arm": "blind",
+  "input_views": 14,
+  "registered_views": 14,
+  "raw_keypoints_total": 159492,
+  "verified_pairs": 59,
+  "triangulated_points_3d": 3251
+}

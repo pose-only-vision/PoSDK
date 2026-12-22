@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "statue",
+  "arm": "calib",
+  "input_views": 11,
+  "registered_views": 11,
+  "raw_keypoints_total": 139546,
+  "verified_pairs": 50,
+  "triangulated_points_3d": 11290
+}

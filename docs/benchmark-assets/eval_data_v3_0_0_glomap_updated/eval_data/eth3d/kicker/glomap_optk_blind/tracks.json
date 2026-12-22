@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "kicker",
+  "arm": "blind",
+  "input_views": 31,
+  "registered_views": 31,
+  "raw_keypoints_total": 412896,
+  "verified_pairs": 250,
+  "triangulated_points_3d": 12134
+}

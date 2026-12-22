@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "door",
+  "arm": "calib",
+  "input_views": 7,
+  "registered_views": 7,
+  "raw_keypoints_total": 88258,
+  "verified_pairs": 21,
+  "triangulated_points_3d": 4702
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "bonn_rgbd",
+  "scene": "placing_nonobstructing_box",
+  "arm": "blind",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 46097,
+  "verified_pairs": 951,
+  "triangulated_points_3d": 2253
+}

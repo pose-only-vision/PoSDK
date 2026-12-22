@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "office",
+  "arm": "blind",
+  "input_views": 26,
+  "registered_views": 26,
+  "raw_keypoints_total": 171983,
+  "verified_pairs": 164,
+  "triangulated_points_3d": 5788
+}

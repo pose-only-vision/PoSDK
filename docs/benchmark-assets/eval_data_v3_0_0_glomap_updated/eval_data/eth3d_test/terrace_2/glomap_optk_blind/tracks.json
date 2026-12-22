@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "terrace_2",
+  "arm": "blind",
+  "input_views": 13,
+  "registered_views": 13,
+  "raw_keypoints_total": 94222,
+  "verified_pairs": 78,
+  "triangulated_points_3d": 5958
+}
