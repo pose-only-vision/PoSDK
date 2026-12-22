@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Yorkminster",
+  "arm": "blind",
+  "input_views": 3368,
+  "registered_views": 2421,
+  "raw_keypoints_total": 33220210,
+  "verified_pairs": 33455,
+  "triangulated_points_3d": 447211
+}

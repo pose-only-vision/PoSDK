@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-13-observatory-quarter-01",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 850473,
+  "verified_pairs": 2214,
+  "triangulated_points_3d": 2911
+}

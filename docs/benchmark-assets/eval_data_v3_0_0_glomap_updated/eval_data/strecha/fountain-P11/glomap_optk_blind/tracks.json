@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "strecha",
+  "scene": "fountain-P11",
+  "arm": "blind",
+  "input_views": 11,
+  "registered_views": 11,
+  "raw_keypoints_total": 131054,
+  "verified_pairs": 55,
+  "triangulated_points_3d": 14100
+}

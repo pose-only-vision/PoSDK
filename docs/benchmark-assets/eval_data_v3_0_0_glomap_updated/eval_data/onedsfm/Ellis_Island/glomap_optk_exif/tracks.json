@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Ellis_Island",
+  "arm": "blind",
+  "input_views": 2587,
+  "registered_views": 1899,
+  "raw_keypoints_total": 21689767,
+  "verified_pairs": 35139,
+  "triangulated_points_3d": 183533
+}

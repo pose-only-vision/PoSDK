@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Tower_of_London",
+  "arm": "blind",
+  "input_views": 1576,
+  "registered_views": 1087,
+  "raw_keypoints_total": 14747192,
+  "verified_pairs": 13665,
+  "triangulated_points_3d": 145463
+}

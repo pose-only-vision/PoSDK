@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Union_Square",
+  "arm": "blind",
+  "input_views": 5961,
+  "registered_views": 2541,
+  "raw_keypoints_total": 44931613,
+  "verified_pairs": 29670,
+  "triangulated_points_3d": 86882
+}

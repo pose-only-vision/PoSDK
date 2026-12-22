@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "NYC_Library",
+  "arm": "blind",
+  "input_views": 2550,
+  "registered_views": 1720,
+  "raw_keypoints_total": 21511898,
+  "verified_pairs": 20874,
+  "triangulated_points_3d": 171233
+}

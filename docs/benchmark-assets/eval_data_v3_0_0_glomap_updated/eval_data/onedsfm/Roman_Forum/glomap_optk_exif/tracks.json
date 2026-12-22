@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Roman_Forum",
+  "arm": "blind",
+  "input_views": 2364,
+  "registered_views": 1848,
+  "raw_keypoints_total": 23175385,
+  "verified_pairs": 26259,
+  "triangulated_points_3d": 289732
+}

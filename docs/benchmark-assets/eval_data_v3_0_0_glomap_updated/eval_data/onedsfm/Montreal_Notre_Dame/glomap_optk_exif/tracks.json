@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "onedsfm",
+  "scene": "Montreal_Notre_Dame",
+  "arm": "blind",
+  "input_views": 2298,
+  "registered_views": 1745,
+  "raw_keypoints_total": 20127569,
+  "verified_pairs": 43382,
+  "triangulated_points_3d": 288218
+}

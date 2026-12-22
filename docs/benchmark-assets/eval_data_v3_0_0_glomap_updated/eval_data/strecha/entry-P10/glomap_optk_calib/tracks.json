@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "strecha",
+  "scene": "entry-P10",
+  "arm": "calib",
+  "input_views": 10,
+  "registered_views": 10,
+  "raw_keypoints_total": 110092,
+  "verified_pairs": 45,
+  "triangulated_points_3d": 9361
+}

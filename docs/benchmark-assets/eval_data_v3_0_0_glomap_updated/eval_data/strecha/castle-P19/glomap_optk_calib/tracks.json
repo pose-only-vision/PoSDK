@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "strecha",
+  "scene": "castle-P19",
+  "arm": "calib",
+  "input_views": 19,
+  "registered_views": 19,
+  "raw_keypoints_total": 204259,
+  "verified_pairs": 148,
+  "triangulated_points_3d": 13505
+}
