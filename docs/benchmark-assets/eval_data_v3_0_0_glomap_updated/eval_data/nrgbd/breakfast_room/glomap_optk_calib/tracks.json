@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "nrgbd",
+  "scene": "breakfast_room",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 165402,
+  "verified_pairs": 6511,
+  "triangulated_points_3d": 10114
+}

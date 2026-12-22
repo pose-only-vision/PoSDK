@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "pumpkin",
+  "arm": "calib",
+  "input_views": 196,
+  "registered_views": 196,
+  "raw_keypoints_total": 1934813,
+  "verified_pairs": 11607,
+  "triangulated_points_3d": 110380
+}

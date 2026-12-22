@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "ystad_kloster",
+  "arm": "blind",
+  "input_views": 290,
+  "registered_views": 290,
+  "raw_keypoints_total": 3694782,
+  "verified_pairs": 16015,
+  "triangulated_points_3d": 227808
+}

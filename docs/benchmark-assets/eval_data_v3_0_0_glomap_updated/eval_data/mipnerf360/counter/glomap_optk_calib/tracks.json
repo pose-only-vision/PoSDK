@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "counter",
+  "arm": "calib",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 2747474,
+  "verified_pairs": 12847,
+  "triangulated_points_3d": 163382
+}

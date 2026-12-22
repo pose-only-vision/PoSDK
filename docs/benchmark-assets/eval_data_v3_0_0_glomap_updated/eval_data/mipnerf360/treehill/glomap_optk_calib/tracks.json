@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "treehill",
+  "arm": "calib",
+  "input_views": 141,
+  "registered_views": 141,
+  "raw_keypoints_total": 1909322,
+  "verified_pairs": 3799,
+  "triangulated_points_3d": 69185
+}

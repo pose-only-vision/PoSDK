@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "porta_san_donato",
+  "arm": "calib",
+  "input_views": 141,
+  "registered_views": 141,
+  "raw_keypoints_total": 1817507,
+  "verified_pairs": 9812,
+  "triangulated_points_3d": 89354
+}

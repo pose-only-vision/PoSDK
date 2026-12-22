@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "nrgbd",
+  "scene": "grey_white_room",
+  "arm": "blind",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 98325,
+  "verified_pairs": 3638,
+  "triangulated_points_3d": 6591
+}

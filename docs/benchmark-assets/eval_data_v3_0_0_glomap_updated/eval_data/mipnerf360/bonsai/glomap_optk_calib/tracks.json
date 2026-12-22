@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "bonsai",
+  "arm": "calib",
+  "input_views": 292,
+  "registered_views": 292,
+  "raw_keypoints_total": 3452225,
+  "verified_pairs": 20701,
+  "triangulated_points_3d": 232463
+}

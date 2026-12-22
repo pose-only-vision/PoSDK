@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "kitchen",
+  "arm": "calib",
+  "input_views": 279,
+  "registered_views": 279,
+  "raw_keypoints_total": 4454605,
+  "verified_pairs": 15004,
+  "triangulated_points_3d": 294889
+}
