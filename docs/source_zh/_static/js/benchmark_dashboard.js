@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
   dashboard.querySelectorAll('[data-bench-dataset]').forEach(button => {
     button.addEventListener('click', () => {
       dataset = button.dataset.benchDataset;
-      if (isV220 && search && search.value.trim() !== '' && dataset === 'overview') {
+      if (isV220 && search && search.value.trim() !== '' && (dataset === 'overview' || dataset === 'shared_sift_eth3d25')) {
         search.value = '';
       }
       update();
@@ -542,8 +542,9 @@ document.addEventListener('DOMContentLoaded', () => {
     setSpeed();
   });
   function initKittiWorkbench(root) {
-    const wbRoot = root.querySelector('#kitti-workbench');
-    if (!wbRoot) return;
+    root.querySelectorAll('.kitti-wb-card').forEach(wbRoot => {
+    const wbVar = wbRoot.dataset.wbVar || 'KITTI_WORKBENCH_DATA';
+    const getWbData = () => window[wbVar];
     const isZh = (wbRoot.dataset.lang || document.documentElement.lang || 'zh').toLowerCase().startsWith('zh');
     const L = isZh ? {
       waitScene: '等待含位姿轨迹的 KITTI 场景数据…',
@@ -613,6 +614,34 @@ document.addEventListener('DOMContentLoaded', () => {
       loadError: 'Could not load KITTI workbench data (kitti_workbench.js).'
     };
 
+    const WB_EN_REPLACEMENTS = [
+      ['★ KITTI GT 真值轨迹', '★ KITTI GT Trajectory'],
+      ['KITTI GT 真值轨迹', 'KITTI GT Trajectory'],
+      ['KITTI GT 真值', 'KITTI GT'],
+      ['大规模闭环', 'Large-Scale Loop'],
+      ['高速公路退化', 'Highway Degeneracy'],
+      ['8字交叉闭环', 'Figure-8 Loop'],
+      ['乡村道路', 'Country Road'],
+      ['无序长直道', 'Unordered Straight'],
+      ['市区多回环', 'Urban Multi-Loop'],
+      ['无序矩形闭环', 'Unordered Rectangular Loop'],
+      ['城市闭环 · 无双目先验', 'Urban Loop · No Stereo Prior'],
+      ['无序山区闭环', 'Unordered Mountain Loop'],
+      ['双目序列', 'Stereo Sequence'],
+      ['原生 COLMAP SIFT', 'Native COLMAP SIFT'],
+      ['同源 CoFEM v2.1', 'Shared CoFEM v2.1'],
+      ['CoFEM v2.2 无序', 'CoFEM v2.2 Unordered'],
+      ['共享 COLMAP SIFT', 'Shared COLMAP SIFT']
+    ];
+    function localizeWbText(val) {
+      let s = String(val ?? '');
+      if (isZh || !s) return s;
+      for (const [zhText, enText] of WB_EN_REPLACEMENTS) {
+        if (s.includes(zhText)) s = s.split(zhText).join(enText);
+      }
+      return s.replace(/(\d+v)\s+(?!·)/, '$1 · ');
+    }
+
     const PALETTE = ['#1d4ed8', '#ea580c', '#2563eb', '#f97316', '#7c3aed', '#0891b2', '#be185d', '#4f46e5', '#65a30d', '#475569'];
     const NAMED_COLORS = {
       __gt__: '#0f172a',
@@ -646,7 +675,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const esc = val => String(val ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
     function isPosdkArm(arm) {
       const a = String(arm || '').toLowerCase();
-      return a.startsWith('posdk') || a.startsWith('posfm') || a.startsWith('posts_') || a.startsWith('pomvg') || a.startsWith('auto_selfcalib') || a.startsWith('v60_') || a.startsWith('v61_') || a.startsWith('v52_') || a.startsWith('gen6_') || a.startsWith('ours');
+      return a.startsWith('posdk') || a.startsWith('posts_') || a.startsWith('pomvg') || a.startsWith('auto_selfcalib') || a.startsWith('v60_') || a.startsWith('v61_') || a.startsWith('v52_') || a.startsWith('gen6_') || a.startsWith('ours');
     }
     function fmtLengthMm(mm) {
       if (mm == null || !Number.isFinite(Number(mm))) return '—';
@@ -774,7 +803,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const allKeys = Object.keys(item.methods || {});
           const predCount = allKeys.filter(a => a !== '__gt__').length;
           const gtTag = item.has_gt ? 'GT + ' : '';
-          const titleDisp = item.display_title || k;
+          const titleDisp = localizeWbText(item.display_title || k);
           return `<option value="${esc(k)}">${esc(titleDisp)} (${gtTag}${predCount} ${esc(L.methodsUnit)} · ${item.view_ids.length} ${esc(L.viewsUnit)})</option>`;
         }).join('');
         if (keys.includes(prev)) sel.value = prev;
@@ -814,7 +843,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const shownArms = arms.filter(arm => {
           if (!schemeSearch) return true;
           const m = sceneObj.methods[arm];
-          return `${arm} ${m?.label || ''}`.toLowerCase().includes(schemeSearch);
+          return `${arm} ${m?.label || ''} ${localizeWbText(m?.label || '')}`.toLowerCase().includes(schemeSearch);
         });
         const chkDescriptors = shownArms.map(arm => {
           const m = sceneObj.methods[arm];
@@ -831,13 +860,14 @@ document.addEventListener('DOMContentLoaded', () => {
           const itemCls = ['scheme-item', isGt ? 'is-gt' : (isPosdk ? 'is-posdk' : (isGlomap ? 'is-glomap' : '')), !isVis ? 'is-muted' : ''].filter(Boolean).join(' ');
           const strokeDash = isGt ? '3,2' : (isBlind ? '5,3' : 'none');
           const strokeSwatch = `<svg class="wb-line-swatch" viewBox="0 0 22 10" width="22" height="10" aria-hidden="true"><line x1="1" y1="5" x2="21" y2="5" stroke="${esc(col)}" stroke-width="2.4" ${strokeDash !== 'none' ? `stroke-dasharray="${strokeDash}"` : ''}/></svg>`;
-          const sig = `${arm}:${m.label}:${m.total_views}:${medPos}:${medRot}:${isVis}`;
+          const mLabel = localizeWbText(m.label);
+          const sig = `${arm}:${mLabel}:${m.total_views}:${medPos}:${medRot}:${isVis}`;
           const htmlStr =
             `<label class="${itemCls}">` +
               `<input type="checkbox" class="plot-chk" data-wb-vis="${esc(arm)}" ${isVis ? 'checked' : ''}>` +
               `<input type="color" class="col-pick" data-wb-col="${esc(arm)}" value="${esc(col)}">` +
               `<span class="scheme-meta">` +
-                `<strong class="scheme-name">${strokeSwatch}${esc(m.label)}</strong>` +
+                `<strong class="scheme-name">${strokeSwatch}${esc(mLabel)}</strong>` +
                 `<span class="scheme-sub">${esc(subStats)}</span>` +
               `</span>` +
             `</label>`;
@@ -978,13 +1008,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const tf = computeSceneTransform(sceneObj, W, H, pad);
       const arms = Object.keys(sceneObj.methods || {});
       const vid = sceneObj.view_ids[hoverIdx] ?? 0;
+      const refLabel = localizeWbText(sceneObj.reference_label);
       if (curBadge) curBadge.textContent = L.cursorFmt(hoverIdx + 1, sceneObj.view_ids.length, vid);
-      if (precBadge) precBadge.textContent = L.precFmt(vid, sceneObj.reference_label);
+      if (precBadge) precBadge.textContent = L.precFmt(vid, refLabel);
 
       const hasRansac = arms.some(a => Boolean(sceneObj.methods[a]?.pca_ransac));
       const modeNote = hasRansac ? (alignMode === 'ransac' ? L.modeRansac : L.modeL2) : L.modeFallback;
       const parts = [
-        `<text x="14" y="22" font-size="12.2" font-weight="700" class="wb-svg-title">${esc(`${(sceneObj.dataset || '').toUpperCase()} / ${sceneObj.scene} · ${L.refSys}：${sceneObj.reference_label}${modeNote}`)}</text>`
+        `<text x="14" y="22" font-size="12.2" font-weight="700" class="wb-svg-title">${esc(`${(sceneObj.dataset || '').toUpperCase()} / ${sceneObj.scene} · ${L.refSys}${isZh ? '：' : ': '}${refLabel}${modeNote}`)}</text>`
       ];
 
       for (const arm of arms) {
@@ -1037,12 +1068,12 @@ document.addEventListener('DOMContentLoaded', () => {
         trajFoot.innerHTML =
           `<strong>${esc(L.cursorLabel)} <code>${vid}</code> (<code>#${hoverIdx + 1}/${sceneObj.view_ids.length}</code>)</strong>` +
           (refM ? ` · ${esc(L.refCoord)} <code>${esc(fmtPt(refM))}</code>` : '') +
-          (focusM && focusM !== refM ? ` · <strong>${esc(focusM.label)}</strong> ${esc(L.coordLabel)} <code>${esc(fmtPt(focusM))}</code>${focusScale != null && Number.isFinite(Number(focusScale)) ? ` (s_loc=${Number(focusScale).toFixed(3)}×)` : ''}` : '');
+          (focusM && focusM !== refM ? ` · <strong>${esc(localizeWbText(focusM.label))}</strong> ${esc(L.coordLabel)} <code>${esc(fmtPt(focusM))}</code>${focusScale != null && Number.isFinite(Number(focusScale)) ? ` (s_loc=${Number(focusScale).toFixed(3)}×)` : ''}` : '');
       }
 
       const errArms = arms.filter(a => !sceneObj.methods[a]?.is_gt);
       renderSeriesSvg('err-svg', sceneObj, errArms, {
-        title: L.posErrTitle(sceneObj.reference_label),
+        title: L.posErrTitle(refLabel),
         minCeil: 5.0,
         fmt: v => fmtLengthMm(v),
         getter: m => resolveMethodSeries(m).pos_diff_mm
@@ -1088,13 +1119,14 @@ document.addEventListener('DOMContentLoaded', () => {
           const pd = (ser.pos_diff_mm || [])[hoverIdx];
           const rd = (ser.rot_diff_deg || [])[hoverIdx];
           const medPos = ser.pos_med_mm !== undefined && ser.pos_med_mm !== null ? fmtLengthMm(ser.pos_med_mm) : (m.pos_diff_med ?? '—');
+          const mLabel = localizeWbText(m.label);
           const rowClasses = ['ro-row', 'ro-compact', isGt ? 'is-gt' : (isPosdk ? 'is-posdk' : (isGlomap ? 'is-glomap' : '')), !isVis ? 'is-muted' : ''].filter(Boolean).join(' ');
           return (
             `<li class="${rowClasses}">` +
               `<span class="ro-title-wrap">` +
                 `<input type="checkbox" class="plot-chk" data-ro-vis="${esc(arm)}" ${isVis ? 'checked' : ''} title="${esc(L.toggleTitle)}">` +
                 `<input type="color" class="col-pick" data-ro-col="${esc(arm)}" value="${esc(col)}" title="${esc(L.colorTitle)}">` +
-                `<strong class="ro-title-text" title="${esc(m.label)}">${esc(m.label)}</strong>` +
+                `<strong class="ro-title-text" title="${esc(mLabel)}">${esc(mLabel)}</strong>` +
               `</span>` +
               (isGt
                 ? `<span>${L.gtPosZero}</span><span>${L.gtRotZero}</span>`
@@ -1265,7 +1297,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       }
 
-      root.querySelectorAll('[data-wb-jump]').forEach(btn => {
+      (wbRoot.closest('.bench-dataset') || root).querySelectorAll('[data-wb-jump]').forEach(btn => {
         btn.addEventListener('click', () => {
           const targetKey = btn.dataset.wbJump;
           const sel = qs('#wb-scene-select');
@@ -1279,7 +1311,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function boot() {
       if (booted) return;
-      const dataObj = window.KITTI_WORKBENCH_DATA;
+      const dataObj = getWbData();
       if (!dataObj || !dataObj.scenes) return;
       booted = true;
       scenes = dataObj.scenes;
@@ -1294,33 +1326,58 @@ document.addEventListener('DOMContentLoaded', () => {
       if (foot) foot.textContent = L.loadError;
     }
 
-    if (window.KITTI_WORKBENCH_DATA && window.KITTI_WORKBENCH_DATA.scenes) {
+    const initData = getWbData();
+    if (initData && initData.scenes) {
       boot();
     } else {
       renderWorkbenchPlots();
-      const existingScript = document.querySelector('script[src*="kitti_workbench.js"]');
+      const targetSrc = wbRoot.dataset.wbSrc || '';
+      const existingScript = targetSrc
+        ? Array.from(document.querySelectorAll('script[src]')).find(s => s.getAttribute('src') === targetSrc)
+        : document.querySelector('script[src*="kitti_workbench.js"]');
       if (existingScript) {
         if (wbFailedScripts.has(existingScript) || wbLoadedScripts.has(existingScript)) {
           showLoadError();
         } else {
           existingScript.addEventListener('load', () => {
-            if (window.KITTI_WORKBENCH_DATA && window.KITTI_WORKBENCH_DATA.scenes) boot();
+            const loadedData = getWbData();
+            if (loadedData && loadedData.scenes) boot();
             else showLoadError();
           }, { once: true });
           existingScript.addEventListener('error', showLoadError, { once: true });
         }
-      } else if (wbRoot.dataset.wbSrc) {
+      } else if (targetSrc && /^https:\/\/raw\.githubusercontent\.com\//i.test(targetSrc)) {
+        window.fetch(targetSrc)
+          .then(resp => {
+            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+            return resp.text();
+          })
+          .then(txt => {
+            const start = txt.indexOf('={');
+            const altStart = txt.indexOf('= {');
+            const idx = start >= 0 ? start + 1 : (altStart >= 0 ? altStart + 2 : -1);
+            if (idx < 0) throw new Error('Invalid KITTI workbench payload');
+            const end = txt.lastIndexOf(';');
+            const parsed = JSON.parse(txt.slice(idx, end > idx ? end : txt.length));
+            window[wbVar] = parsed;
+            if (parsed && parsed.scenes) boot();
+            else showLoadError();
+          })
+          .catch(showLoadError);
+      } else if (targetSrc) {
         const sc = document.createElement('script');
-        sc.src = wbRoot.dataset.wbSrc;
+        sc.src = targetSrc;
         sc.defer = true;
         sc.addEventListener('load', () => {
-          if (window.KITTI_WORKBENCH_DATA && window.KITTI_WORKBENCH_DATA.scenes) boot();
+          const loadedData = getWbData();
+          if (loadedData && loadedData.scenes) boot();
           else showLoadError();
         }, { once: true });
         sc.addEventListener('error', showLoadError, { once: true });
         document.body.appendChild(sc);
       }
     }
+    });
   }
   function initV220Cloud3DViewer(root) {
     if (!root.classList.contains('benchmark-v220')) return;
@@ -3574,8 +3631,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const table = card.querySelector('table.v220-overview-table');
       if (!table) throw new Error('Summary table missing');
 
-      const title = (card.querySelector('.v220-summary-head h3')?.textContent || '').trim();
-      const subtitle = (card.querySelector('.v220-summary-head p')?.textContent || '').trim();
+      const title = (card.querySelector('.v220-summary-head h3, .v220-supp-head h3, h3')?.textContent || '').trim();
+      const subtitle = (card.querySelector('.v220-summary-head p, .v220-supp-head p')?.textContent || '').trim();
       const footNote = (card.querySelector('.bench-method-note.is-compact')?.textContent || '').replace(/\s+/g, ' ').trim();
       const chips = Array.from(card.querySelectorAll('.v220-legend-items > span')).map(el => ({
         text: el.textContent.trim(),
@@ -3717,7 +3774,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const footLines = wrapText(mCtx, footNote, tableW - 24);
 
       const topTitleH = titleLines.length * 26 + (subLines.length ? subLines.length * 18 + 6 : 0);
-      const legendH = 38;
+      const legendH = chips.length ? 38 : 12;
       const footH = footLines.length ? footLines.length * 17 + 22 : 0;
       const totalH = cardPad + topTitleH + legendH + headerH + bodyH + (footH ? footH + 14 : 0) + cardPad;
 
@@ -4041,7 +4098,8 @@ document.addEventListener('DOMContentLoaded', () => {
         window.requestAnimationFrame(() => {
           try {
             const canvas = exportSummaryCardPng(card);
-            const fname = `PoMVG_v3.0.0_Cross_Dataset_Benchmark_Summary_${isZh ? 'zh' : 'en'}.png`;
+            const fnameBase = btn.dataset.exportName || 'PoMVG_v3.0.0_Cross_Dataset_Benchmark_Summary';
+            const fname = `${fnameBase}_${isZh ? 'zh' : 'en'}.png`;
             const finish = url => {
               const a = document.createElement('a');
               a.href = url;
@@ -4082,9 +4140,71 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function initV220ScriptViewer(root) {
+    if (!root) return;
+    root.querySelectorAll('[data-script-toggle]').forEach(btn => {
+      const targetId = btn.dataset.scriptToggle;
+      const panel = targetId ? document.getElementById(targetId) : null;
+      if (!panel) return;
+      btn.addEventListener('click', () => {
+        const willOpen = panel.hidden;
+        panel.hidden = !willOpen;
+        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        const nextLabel = willOpen ? btn.dataset.closeLabel : btn.dataset.openLabel;
+        if (nextLabel) btn.textContent = nextLabel;
+      });
+    });
+
+    function copyTextFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+      ta.remove();
+      return ok;
+    }
+
+    root.querySelectorAll('[data-script-copy]').forEach(btn => {
+      const codeEl = document.getElementById(btn.dataset.scriptCopy || '');
+      if (!codeEl) return;
+      const idleLabel = btn.textContent.trim();
+      btn.addEventListener('click', () => {
+        const text = codeEl.textContent || '';
+        const flash = () => {
+          btn.textContent = btn.dataset.copiedLabel || 'Copied';
+          window.setTimeout(() => { btn.textContent = idleLabel; }, 1800);
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(flash, () => {
+            if (copyTextFallback(text)) flash();
+          });
+        } else if (copyTextFallback(text)) {
+          flash();
+        }
+      });
+    });
+
+    root.querySelectorAll('[data-script-newtab]').forEach(btn => {
+      const codeEl = document.getElementById(btn.dataset.scriptNewtab || '');
+      if (!codeEl) return;
+      btn.addEventListener('click', () => {
+        const blob = new Blob([codeEl.textContent || ''], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        window.open(url, '_blank', 'noopener');
+        window.setTimeout(() => URL.revokeObjectURL(url), 60000);
+      });
+    });
+  }
+
   initKittiWorkbench(dashboard);
   initV220Cloud3DViewer(dashboard);
   initV220SummaryPngExport(dashboard);
+  initV220ScriptViewer(dashboard);
   update();
   revealTarget(window.location.hash);
 });

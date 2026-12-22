@@ -390,6 +390,12 @@
     },
     "source_zh/version_history/index.rst": {
       "build": true
+    },
+    "source/benchmark_comparison/results_v3_0_0_glomap_updated.rst": {
+      "build": true
+    },
+    "source_zh/benchmark_comparison/results_v3_0_0_glomap_updated.rst": {
+      "build": true
     }
   }
 }

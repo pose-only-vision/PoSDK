@@ -9,6 +9,7 @@ tocdepth: 1
 **平台安装**
 [评测结果 (v2.1.1)](results.rst)
 [评测结果 (v3.0.0)](results_v3_0_0.rst)
+[评测结果 v3.0.0 (GLOMAP updated)](results_v3_0_0_glomap_updated.rst)
 :::
 
 本页对应 PoSDK GUI 中 **COLMAP Pipeline、OpenMVG Pipeline、GLOMAP Pipeline** 节点双击后打开的“安装、关联与测试”面板。已有可用程序时，直接关联即可；没有可用程序时，再从面板安装。

@@ -6,6 +6,7 @@ Evaluation Results (v3.0.0)
    :doc:`Platform Installation <installation>`
    :doc:`Evaluation Results (v2.1.1) <results>`
    **Evaluation Results (v3.0.0)**
+   :doc:`Evaluation Results v3.0.0 (GLOMAP updated) <results_v3_0_0_glomap_updated>`
 
 .. only:: html
 

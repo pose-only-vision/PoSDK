@@ -9,5 +9,11 @@
     "revision": "916388f2ebcc028bfa9b989c0f9f7335c9e3fabe",
     "manifest_sha256": "36647f95a9a2a68b11c78cc91a973518d1e3a13d581388b64e29ccfa3926909f",
     "prefix": "eval_data_v2_2_0"
+  },
+  "v3_0_0_glomap_updated": {
+    "branch": "docs-assets-v3.0.0-glomap-updated",
+    "revision": "43379ac80c5d8cacd472e57a5dba9b4741863fc3",
+    "manifest_sha256": "4dc17cf64d7b9a6133cb20ea5e5bbddc5961f6dba2ebdcfc78a37357036806d3",
+    "prefix": "eval_data_v3_0_0_glomap_updated"
   }
 }

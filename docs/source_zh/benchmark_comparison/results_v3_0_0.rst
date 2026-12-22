@@ -6,6 +6,7 @@
    :doc:`平台安装 <installation>`
    :doc:`评测结果 (v2.1.1) <results>`
    **评测结果 (v3.0.0)**
+   :doc:`评测结果 v3.0.0 (GLOMAP updated) <results_v3_0_0_glomap_updated>`
 
 .. only:: html
 
