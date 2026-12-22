@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
 # ==============================================================================
-# Exact COLMAP 4.2.1 Global (GLOMAP) reproduction script for the PoMVG v3.0.0
-# 12-benchmark CPU comparison (335 runs, 175 scenes, 130,541 views).
+# COLMAP 4.2.1 Global (GLOMAP) reproduction commands for the PoMVG v3.0.0
+# 12-benchmark CPU comparison (335 runs, 175 scenes, 130,541 unique input
+# views; 331 succeeded, 4 failed in the archived benchmark).
+# Requires benchmark-prepared inputs; evaluation is performed separately.
+# Excludes the separate Shared Common SIFT (ETH3D 25) tab (COLMAP 4.3.0.dev0 · 5b7955be).
 #
 # Tested binary:
 #   COLMAP 4.2.1 (Commit bd1fcf6 on 2026-09-29 without GPU support, std hash maps)
 #   SHA-256: 312ebdeee97ea0e5f1fcda56661707be927fc86b64c605ef026ff24d529c0113
-# Vocab tree (used for sequential loop detection & vocab_tree matching):
+# Vocab tree (used for vocab_tree matching):
 #   vocab_tree_faiss_flickr100K_words256K.bin
 #
 # Modes (--mode):
@@ -17,50 +20,65 @@
 #              f=1.2*max(W,H), cx=W/2, cy=H/2, k=0, prior_focal_length=0 on 4.2.1;
 #              source=2 on main), re-run geometric_verifier, run global_mapper with
 #              ba_refine_principal_point=1.
-#   onedsfm  : Keep COLMAP EXIF SIMPLE_RADIAL cameras (single_camera=0 allows EXIF
-#              reuse; 29,875 cameras across 52,428 input views in the 14 completed
-#              scenes), skip SQLite rewrite and separate geometric_verifier, use
-#              vocab_tree matching (num_images=100), run global_mapper with
-#              ba_refine_principal_point=1 (pass --refine-pp 0 to reproduce the
-#              Piazza_del_Popolo / Ellis_Island PP=0 sensitivity check).
+#   onedsfm  : Keep COLMAP EXIF SIMPLE_RADIAL cameras (single_camera=0 permits
+#              EXIF-based camera sharing; 29,875 observed database camera records
+#              across 52,428 input views and 34,466 registered views in the 14
+#              completed scenes), skip SQLite rewrite and separate
+#              geometric_verifier, use vocab_tree matching (num_images=100), run
+#              global_mapper with ba_refine_principal_point=1 (pass --refine-pp 0
+#              to reproduce the Piazza_del_Popolo / Ellis_Island PP=0 sensitivity
+#              check).
 #
 # Matcher selection (--matcher; default: auto):
 #   auto       : Selects vocab_tree (num_images=100) for --mode onedsfm or
 #                >500 input views, and exhaustive for <=500 views (matches the
-#                full-12 suite runner). Pass exhaustive|vocab_tree|sequential
-#                explicitly to override.
+#                full-12 suite runner). Pass exhaustive|vocab_tree explicitly
+#                to override.
 #   exhaustive : 140 scenes / 280 runs (<=497 views, incl. ETH3D & Strecha)
 #   vocab_tree : 35 scenes / 55 runs (1DSfM 15 + Lund >500 views: 9 + KITTI 11)
-#   sequential : 11 KITTI scenes / 22 runs (archived KITTI-Seq comparison tab;
-#                stereo-interleaved {idx:06d}_cam{2,3}.png with 2^k quadratic
-#                offsets & default period=10 loop queries)
+#   All 11 published KITTI scenes (22 runs) use vocab_tree(100).
+#   Historical KITTI-Seq results are excluded from this benchmark.
 #
 # Dataset input prep & evaluation (identical inputs fed to PoMVG & GLOMAP):
-#   - Direct raw dirs: ETH3D (dslr_images_undistorted), Strecha, 1DSfM, Lund.
+#   - 1DSfM: sorted raw images with original EXIF metadata.
+#   - ETH3D / Strecha: sorted GT-matched filenames (original filenames retained).
+#   - Lund: data.mat-matched views with valid projection decomposition, staged
+#     flat as {vid:06d}_{src.name} using the benchmark loader.
 #   - Preprocessed flat dirs: KITTI stereo merged as {idx:06d}_cam{2,3}.png;
-#     EuRoC active cam0 (>=0.05 m/s, <=180 views, radtan-undistorted); Oxford
+#     EuRoC active cam0 interval trimmed between first and last >=0.05 m/s
+#     samples, then subsampled to <=180 radtan-undistorted views; Oxford
 #     Spires cam0 (<=150 views, undistorted 1024x768, f=512); NRGBD (<=150
 #     views); TUM Dynamic / Bonn RGB-D (uniformly sampled, undistorted PINHOLE);
 #     Mip-NeRF 360 (images_4 outdoor / images_2 indoor).
-#   - Evaluation selects the largest submodel by registered views (sparse/0).
+#   - Evaluation selects the largest submodel by registered images across
+#     sparse/* (22 published runs produced multiple submodels; evaluation is
+#     external to this script).
 #
 # Archive reproducibility notes:
+#   - The archived runner shared one frontend database across paired Calib and
+#     Blind runs; pass --base-db <path> to copy a completed frontend DB and skip
+#     Stages 1-2.
 #   - Non-KITTI archived geometric_verifier logs (298 runs) omitted top-level
-#     --num_threads (COLMAP default -1, hardware concurrency). The KITTI
-#     vocab_tree(100) runs (22 runs) and this script pass explicit
+#     --num_threads (COLMAP default -1, hardware concurrency). The 22 KITTI
+#     vocab_tree(100) runs and this script's default pass explicit
 #     --num_threads "$THREADS".
-#   - Non-KITTI archived global_mapper logs (313 runs) passed
-#     --GlobalMapper.random_seed 0 only. COLMAP 4.2.1 defaults kDefaultPRNGSeed
-#     to 0 (src/colmap/math/random.cc), so passing --default_random_seed 0
-#     alongside --GlobalMapper.random_seed 0 matches those runs in PRNG state.
+#   - Non-KITTI archived global_mapper logs (312 runs; Vienna_Cathedral aborted
+#     during matching before global_mapper) passed --GlobalMapper.random_seed 0
+#     only. COLMAP 4.2.1 defaults kDefaultPRNGSeed to 0
+#     (src/colmap/math/random.cc), so passing --default_random_seed 0 alongside
+#     --GlobalMapper.random_seed 0 matches the archived seed configuration
+#     (multithreaded runs may still differ in PRNG consumption order).
+#   - Pass --archive-non-kitti to omit verifier --num_threads and mapper
+#     --default_random_seed 0, replaying the exact 298/312 non-KITTI CLI flags.
 #
 # Hardware / OS note:
-#   On Apple Silicon (M3 Ultra, 24P+8E), runs were pinned to 24 P-cores via
-#   macOS QoS (QOS_CLASS_USER_INITIATED) with inner BLAS capped to 1 thread.
+#   On Apple Silicon (M3 Ultra, 24P+8E), runs were executed with a 24-thread
+#   target and macOS QOS_CLASS_USER_INITIATED scheduling preference, with inner
+#   BLAS capped to 1 thread.
 #
-# Example (inspect exact commands without running):
+# Example (inspect exact commands using a prepared dir or GT-filtered list):
 #   ./reproduce_glomap_colmap421.sh --mode blind \
-#     --images /path/to/eth3d/courtyard/images/dslr_images_undistorted \
+#     --images /path/to/prepared/eth3d_courtyard_images \
 #     --out /tmp/colmap421_courtyard_blind --dry-run
 # ==============================================================================
 set -euo pipefail
@@ -75,6 +93,8 @@ IMAGE_LIST=""
 OUT_DIR=""
 CALIB_JSON=""
 REFINE_PP=""
+BASE_DB=""
+ARCHIVE_NON_KITTI=0
 DRY_RUN=0
 
 usage() {
@@ -94,6 +114,8 @@ while [[ $# -gt 0 ]]; do
     --out)        OUT_DIR="$2"; shift 2 ;;
     --calib-json) CALIB_JSON="$2"; shift 2 ;;
     --refine-pp)  REFINE_PP="$2"; shift 2 ;;
+    --base-db)    BASE_DB="$2"; shift 2 ;;
+    --archive-non-kitti) ARCHIVE_NON_KITTI=1; shift ;;
     --dry-run)    DRY_RUN=1; shift ;;
     -h|--help)    usage 0 ;;
     *)            echo "Unknown option: $1" >&2; usage 2 ;;
@@ -102,7 +124,7 @@ done
 
 [[ -n "$IMAGE_DIR" && -n "$OUT_DIR" ]] || { echo "ERROR: --images and --out are required." >&2; usage 2; }
 case "$MODE" in calib|blind|onedsfm) ;; *) echo "ERROR: --mode must be calib|blind|onedsfm" >&2; exit 2 ;; esac
-case "$MATCHER" in auto|exhaustive|sequential|vocab_tree) ;; *) echo "ERROR: --matcher must be auto|exhaustive|sequential|vocab_tree" >&2; exit 2 ;; esac
+case "$MATCHER" in auto|exhaustive|vocab_tree) ;; *) echo "ERROR: --matcher must be auto|exhaustive|vocab_tree" >&2; exit 2 ;; esac
 
 if [[ -z "$REFINE_PP" ]]; then
   if [[ "$MODE" == "calib" ]]; then REFINE_PP=0; else REFINE_PP=1; fi
@@ -119,7 +141,7 @@ if [[ "$MATCHER" == "auto" ]]; then
       N_VIEWS="$(python3 - "$IMAGE_DIR" <<'PY'
 import sys
 from pathlib import Path
-exts = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp", ".webp"}
+exts = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp"}
 d = Path(sys.argv[1])
 print(sum(1 for p in d.iterdir() if p.is_file() and not p.name.startswith("._") and p.suffix.lower() in exts))
 PY
@@ -134,7 +156,9 @@ PY
 fi
 
 if [[ "$DRY_RUN" -eq 0 ]]; then
-  if [[ "$MATCHER" == "vocab_tree" || "$MATCHER" == "sequential" ]]; then
+  if [[ -n "$BASE_DB" ]]; then
+    [[ -f "$BASE_DB" ]] || { echo "ERROR: --base-db not found: $BASE_DB" >&2; exit 2; }
+  elif [[ "$MATCHER" == "vocab_tree" ]]; then
     [[ -f "$VOCAB_TREE" ]] || { echo "ERROR: vocab tree not found: $VOCAB_TREE (pass --vocab-tree or set VOCAB_TREE=...)" >&2; exit 2; }
   fi
   if [[ "$MODE" == "calib" ]]; then
@@ -149,26 +173,33 @@ export TBB_NUM_THREADS="$THREADS"
 export OPENBLAS_NUM_THREADS="1"
 export VECLIB_MAXIMUM_THREADS="1"
 export MKL_NUM_THREADS="1"
+export POSDK_NUM_THREADS="$THREADS"
+export RAYON_NUM_THREADS="$THREADS"
 
 DB_PATH="${OUT_DIR}/database.db"
 SPARSE_DIR="${OUT_DIR}/sparse"
 
 run_cmd() {
-  echo "+ $*"
+  printf '+'
+  printf ' %q' "$@"
+  printf '\n'
   if [[ "$DRY_RUN" -eq 0 ]]; then
     "$@"
   fi
 }
 
 if [[ "$DRY_RUN" -eq 0 ]]; then
+  rm -rf "$SPARSE_DIR"
   mkdir -p "$OUT_DIR" "$SPARSE_DIR"
   rm -f "$DB_PATH"
-  if [[ -z "$IMAGE_LIST" ]]; then
+  echo "# [provenance] colmap version: $("$COLMAP_BIN" --help 2>&1 | head -n 1 || true)"
+  echo "# [provenance] colmap sha256 : $(python3 -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$COLMAP_BIN" 2>/dev/null || echo unavailable)"
+  if [[ -z "$BASE_DB" && -z "$IMAGE_LIST" ]]; then
     IMAGE_LIST="${OUT_DIR}/image_list.txt"
     python3 - "$IMAGE_DIR" "$IMAGE_LIST" <<'PY'
 import sys
 from pathlib import Path
-exts = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp", ".webp"}
+exts = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp"}
 img_dir, out_list = Path(sys.argv[1]), Path(sys.argv[2])
 names = sorted(p.name for p in img_dir.iterdir() if p.is_file() and not p.name.startswith("._") and p.suffix.lower() in exts)
 out_list.write_text("\n".join(names) + "\n", encoding="utf-8")
@@ -178,57 +209,57 @@ else
   IMAGE_LIST="${IMAGE_LIST:-${OUT_DIR}/image_list.txt}"
 fi
 
-# 1. Feature extraction (CPU SIFT, per-image SIMPLE_RADIAL initially)
-run_cmd "$COLMAP_BIN" feature_extractor \
-  --database_path "$DB_PATH" \
-  --image_path "$IMAGE_DIR" \
-  --image_list_path "$IMAGE_LIST" \
-  --ImageReader.camera_model SIMPLE_RADIAL \
-  --ImageReader.single_camera 0 \
-  --FeatureExtraction.use_gpu 0 \
-  --FeatureExtraction.num_threads "$THREADS" \
-  --default_random_seed 0
+if [[ -n "$BASE_DB" ]]; then
+  echo "# [shared frontend] copying --base-db $BASE_DB -> $DB_PATH (skipping Stages 1-2)"
+  if [[ "$DRY_RUN" -eq 0 ]]; then
+    cp "$BASE_DB" "$DB_PATH"
+  fi
+else
+  # 1. Feature extraction (CPU SIFT, per-image SIMPLE_RADIAL initially)
+  run_cmd "$COLMAP_BIN" feature_extractor \
+    --database_path "$DB_PATH" \
+    --image_path "$IMAGE_DIR" \
+    --image_list_path "$IMAGE_LIST" \
+    --ImageReader.camera_model SIMPLE_RADIAL \
+    --ImageReader.single_camera 0 \
+    --FeatureExtraction.use_gpu 0 \
+    --FeatureExtraction.num_threads "$THREADS" \
+    --default_random_seed 0
 
-# 2. Feature matching (CPU brute-force SIFT, relative pose enabled, seed=0)
-case "$MATCHER" in
-  exhaustive)
-    run_cmd "$COLMAP_BIN" exhaustive_matcher \
-      --database_path "$DB_PATH" \
-      --FeatureMatching.type SIFT_BRUTEFORCE \
-      --FeatureMatching.use_gpu 0 \
-      --FeatureMatching.num_threads "$THREADS" \
-      --TwoViewGeometry.compute_relative_pose 1 \
-      --TwoViewGeometry.random_seed 0 \
-      --default_random_seed 0
-    ;;
-  sequential)
-    run_cmd "$COLMAP_BIN" sequential_matcher \
-      --database_path "$DB_PATH" \
-      --FeatureMatching.type SIFT_BRUTEFORCE \
-      --FeatureMatching.use_gpu 0 \
-      --FeatureMatching.num_threads "$THREADS" \
-      --SequentialMatching.overlap 20 \
-      --SequentialMatching.quadratic_overlap 1 \
-      --SequentialMatching.loop_detection 1 \
-      --SequentialMatching.vocab_tree_path "$VOCAB_TREE" \
-      --TwoViewGeometry.compute_relative_pose 1 \
-      --TwoViewGeometry.random_seed 0 \
-      --default_random_seed 0
-    ;;
-  vocab_tree)
-    run_cmd "$COLMAP_BIN" vocab_tree_matcher \
-      --database_path "$DB_PATH" \
-      --FeatureMatching.type SIFT_BRUTEFORCE \
-      --FeatureMatching.use_gpu 0 \
-      --FeatureMatching.num_threads "$THREADS" \
-      --VocabTreeMatching.vocab_tree_path "$VOCAB_TREE" \
-      --VocabTreeMatching.num_images 100 \
-      --VocabTreeMatching.num_threads "$THREADS" \
-      --TwoViewGeometry.compute_relative_pose 1 \
-      --TwoViewGeometry.random_seed 0 \
-      --default_random_seed 0
-    ;;
-esac
+  # 2. Feature matching (CPU brute-force SIFT, relative pose enabled, seed=0)
+  case "$MATCHER" in
+    exhaustive)
+      run_cmd "$COLMAP_BIN" exhaustive_matcher \
+        --database_path "$DB_PATH" \
+        --FeatureMatching.type SIFT_BRUTEFORCE \
+        --FeatureMatching.use_gpu 0 \
+        --FeatureMatching.num_threads "$THREADS" \
+        --TwoViewGeometry.compute_relative_pose 1 \
+        --TwoViewGeometry.random_seed 0 \
+        --default_random_seed 0
+      ;;
+    vocab_tree)
+      run_cmd "$COLMAP_BIN" vocab_tree_matcher \
+        --database_path "$DB_PATH" \
+        --FeatureMatching.type SIFT_BRUTEFORCE \
+        --FeatureMatching.use_gpu 0 \
+        --FeatureMatching.num_threads "$THREADS" \
+        --VocabTreeMatching.vocab_tree_path "$VOCAB_TREE" \
+        --VocabTreeMatching.num_images 100 \
+        --VocabTreeMatching.num_threads "$THREADS" \
+        --TwoViewGeometry.compute_relative_pose 1 \
+        --TwoViewGeometry.random_seed 0 \
+        --default_random_seed 0
+      ;;
+  esac
+fi
+
+VERIFY_ARGS=(--num_threads "$THREADS")
+MAPPER_ARGS=(--default_random_seed 0)
+if [[ "$ARCHIVE_NON_KITTI" -eq 1 ]]; then
+  VERIFY_ARGS=()
+  MAPPER_ARGS=()
+fi
 
 # 3. Camera model/rig rewrite + geometric re-verification (skipped for onedsfm)
 if [[ "$MODE" == "blind" ]]; then
@@ -272,7 +303,7 @@ PY
   fi
   run_cmd "$COLMAP_BIN" geometric_verifier \
     --database_path "$DB_PATH" \
-    --num_threads "$THREADS" \
+    ${VERIFY_ARGS[@]+"${VERIFY_ARGS[@]}"} \
     --TwoViewGeometry.compute_relative_pose 1 \
     --TwoViewGeometry.random_seed 0 \
     --default_random_seed 0
@@ -291,6 +322,13 @@ cam_cols = [r[1] for r in cur.execute("PRAGMA table_info(cameras)").fetchall()]
 last_col = "source" if "source" in cam_cols else "prior_focal_length"
 flag_val = 1
 imgs = cur.execute("SELECT image_id, name FROM images ORDER BY image_id").fetchall()
+db_names = [Path(name).name for _, name in imgs]
+if len(db_names) != len(img_map):
+    raise RuntimeError(f"DB image count {len(db_names)} != calibration manifest count {len(img_map)}")
+if len(set(db_names)) != len(db_names):
+    raise RuntimeError("Duplicate database image basenames")
+if set(db_names) != set(img_map):
+    raise RuntimeError("DB and calibration image basenames differ")
 cid_to_db, new_cams, img_to_cid = {}, [], []
 for img_id, name in imgs:
     oc = str(img_map[Path(name).name])
@@ -318,7 +356,7 @@ PY
   fi
   run_cmd "$COLMAP_BIN" geometric_verifier \
     --database_path "$DB_PATH" \
-    --num_threads "$THREADS" \
+    ${VERIFY_ARGS[@]+"${VERIFY_ARGS[@]}"} \
     --TwoViewGeometry.compute_relative_pose 1 \
     --TwoViewGeometry.random_seed 0 \
     --default_random_seed 0
@@ -337,4 +375,4 @@ run_cmd "$COLMAP_BIN" global_mapper \
   --GlobalMapper.ba_refine_extra_params 1 \
   --GlobalMapper.ba_refine_principal_point "$REFINE_PP" \
   --GlobalMapper.random_seed 0 \
-  --default_random_seed 0
+  ${MAPPER_ARGS[@]+"${MAPPER_ARGS[@]}"}

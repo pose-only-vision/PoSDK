@@ -869,6 +869,7 @@ body.benchmark-page .wy-nav-content{max-width:1450px!important}.benchmark-dashbo
   white-space:nowrap;
 }
 .benchmark-v220 .bench-results th.col-left,
+.benchmark-v220 .bench-results td.col-left,
 .benchmark-v220 .bench-results td.col-method,
 .benchmark-v220 .bench-results th.col-method,
 .benchmark-v220 .bench-results th.v220-ds-cell{

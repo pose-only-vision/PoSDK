@@ -1326,6 +1326,25 @@ document.addEventListener('DOMContentLoaded', () => {
       if (foot) foot.textContent = L.loadError;
     }
 
+    function loadViaFetch(src) {
+      window.fetch(src)
+        .then(resp => {
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          return resp.text();
+        })
+        .then(txt => {
+          const eq = txt.indexOf('=');
+          const brace = eq >= 0 ? txt.indexOf('{', eq) : txt.indexOf('{');
+          const end = txt.lastIndexOf('}');
+          if (brace < 0 || end <= brace) throw new Error('Invalid KITTI workbench payload');
+          const parsed = JSON.parse(txt.slice(brace, end + 1));
+          window[wbVar] = parsed;
+          if (parsed && parsed.scenes) boot();
+          else showLoadError();
+        })
+        .catch(showLoadError);
+    }
+
     const initData = getWbData();
     if (initData && initData.scenes) {
       boot();
@@ -1335,35 +1354,23 @@ document.addEventListener('DOMContentLoaded', () => {
       const existingScript = targetSrc
         ? Array.from(document.querySelectorAll('script[src]')).find(s => s.getAttribute('src') === targetSrc)
         : document.querySelector('script[src*="kitti_workbench.js"]');
-      if (existingScript) {
+      if (targetSrc && /^https:\/\/raw\.githubusercontent\.com\//i.test(targetSrc)) {
+        loadViaFetch(targetSrc);
+      } else if (existingScript) {
         if (wbFailedScripts.has(existingScript) || wbLoadedScripts.has(existingScript)) {
-          showLoadError();
+          if (/^https?:\/\//i.test(targetSrc)) loadViaFetch(targetSrc);
+          else showLoadError();
         } else {
           existingScript.addEventListener('load', () => {
             const loadedData = getWbData();
             if (loadedData && loadedData.scenes) boot();
             else showLoadError();
           }, { once: true });
-          existingScript.addEventListener('error', showLoadError, { once: true });
-        }
-      } else if (targetSrc && /^https:\/\/raw\.githubusercontent\.com\//i.test(targetSrc)) {
-        window.fetch(targetSrc)
-          .then(resp => {
-            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-            return resp.text();
-          })
-          .then(txt => {
-            const start = txt.indexOf('={');
-            const altStart = txt.indexOf('= {');
-            const idx = start >= 0 ? start + 1 : (altStart >= 0 ? altStart + 2 : -1);
-            if (idx < 0) throw new Error('Invalid KITTI workbench payload');
-            const end = txt.lastIndexOf(';');
-            const parsed = JSON.parse(txt.slice(idx, end > idx ? end : txt.length));
-            window[wbVar] = parsed;
-            if (parsed && parsed.scenes) boot();
+          existingScript.addEventListener('error', () => {
+            if (/^https?:\/\//i.test(targetSrc)) loadViaFetch(targetSrc);
             else showLoadError();
-          })
-          .catch(showLoadError);
+          }, { once: true });
+        }
       } else if (targetSrc) {
         const sc = document.createElement('script');
         sc.src = targetSrc;
@@ -1373,7 +1380,10 @@ document.addEventListener('DOMContentLoaded', () => {
           if (loadedData && loadedData.scenes) boot();
           else showLoadError();
         }, { once: true });
-        sc.addEventListener('error', showLoadError, { once: true });
+        sc.addEventListener('error', () => {
+          if (/^https?:\/\//i.test(targetSrc)) loadViaFetch(targetSrc);
+          else showLoadError();
+        }, { once: true });
         document.body.appendChild(sc);
       }
     }
