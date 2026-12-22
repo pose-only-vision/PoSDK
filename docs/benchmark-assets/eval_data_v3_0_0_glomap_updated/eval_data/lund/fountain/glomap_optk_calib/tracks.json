@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "fountain",
+  "arm": "calib",
+  "input_views": 14,
+  "registered_views": 14,
+  "raw_keypoints_total": 219378,
+  "verified_pairs": 91,
+  "triangulated_points_3d": 23451
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "eglise",
+  "arm": "calib",
+  "input_views": 85,
+  "registered_views": 85,
+  "raw_keypoints_total": 1127723,
+  "verified_pairs": 3568,
+  "triangulated_points_3d": 58647
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "fine_arts_palace",
+  "arm": "blind",
+  "input_views": 281,
+  "registered_views": 281,
+  "raw_keypoints_total": 3878065,
+  "verified_pairs": 38371,
+  "triangulated_points_3d": 134208
+}

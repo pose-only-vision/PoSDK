@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "kronan",
+  "arm": "calib",
+  "input_views": 131,
+  "registered_views": 131,
+  "raw_keypoints_total": 1597017,
+  "verified_pairs": 6703,
+  "triangulated_points_3d": 61893
+}

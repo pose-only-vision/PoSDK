@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "nikolaiI",
+  "arm": "calib",
+  "input_views": 98,
+  "registered_views": 98,
+  "raw_keypoints_total": 1245937,
+  "verified_pairs": 4301,
+  "triangulated_points_3d": 92114
+}

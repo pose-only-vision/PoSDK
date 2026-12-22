@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "duomo",
+  "arm": "blind",
+  "input_views": 1774,
+  "registered_views": 1774,
+  "raw_keypoints_total": 23058691,
+  "verified_pairs": 103181,
+  "triangulated_points_3d": 1364445
+}

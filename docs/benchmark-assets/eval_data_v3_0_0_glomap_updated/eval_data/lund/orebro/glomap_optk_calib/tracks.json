@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "orebro",
+  "arm": "calib",
+  "input_views": 761,
+  "registered_views": 761,
+  "raw_keypoints_total": 9905037,
+  "verified_pairs": 42306,
+  "triangulated_points_3d": 392930
+}

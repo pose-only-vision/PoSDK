@@ -1,0 +1,11 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "plaza_de_armas",
+  "arm": "blind",
+  "input_views": 240,
+  "registered_views": 240,
+  "raw_keypoints_total": 3389745,
+  "verified_pairs": 28674,
+  "triangulated_points_3d": 106392
+}
