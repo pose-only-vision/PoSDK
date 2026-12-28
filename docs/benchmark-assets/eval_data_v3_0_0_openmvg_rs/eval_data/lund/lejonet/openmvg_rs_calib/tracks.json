@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "lejonet",
+  "arm": "calib",
+  "input_views": 368,
+  "registered_views": 368,
+  "raw_keypoints_total": 2118021,
+  "verified_pairs": 16164,
+  "tracks_total": 194098,
+  "multiview_tracks_ge3": 127681,
+  "triangulated_points_3d": 160391
+}

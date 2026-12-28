@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "kings_college_front",
+  "arm": "blind",
+  "input_views": 328,
+  "registered_views": 328,
+  "raw_keypoints_total": 1149498,
+  "verified_pairs": 30843,
+  "tracks_total": 68298,
+  "multiview_tracks_ge3": 45190,
+  "triangulated_points_3d": 53739
+}

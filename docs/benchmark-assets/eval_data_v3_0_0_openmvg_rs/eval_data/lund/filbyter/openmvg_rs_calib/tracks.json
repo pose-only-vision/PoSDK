@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "filbyter",
+  "arm": "calib",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 122511,
+  "verified_pairs": 227,
+  "tracks_total": 15277,
+  "multiview_tracks_ge3": 5545,
+  "triangulated_points_3d": 11455
+}

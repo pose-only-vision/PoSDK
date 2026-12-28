@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "door",
+  "arm": "calib",
+  "input_views": 12,
+  "registered_views": 12,
+  "raw_keypoints_total": 71700,
+  "verified_pairs": 66,
+  "tracks_total": 12153,
+  "multiview_tracks_ge3": 8628,
+  "triangulated_points_3d": 12141
+}

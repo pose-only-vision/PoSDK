@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "golden_statue",
+  "arm": "calib",
+  "input_views": 18,
+  "registered_views": 18,
+  "raw_keypoints_total": 82263,
+  "verified_pairs": 135,
+  "tracks_total": 13872,
+  "multiview_tracks_ge3": 7715,
+  "triangulated_points_3d": 12992
+}

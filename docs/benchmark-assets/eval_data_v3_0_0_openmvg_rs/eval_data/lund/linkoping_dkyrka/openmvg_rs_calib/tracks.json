@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "linkoping_dkyrka",
+  "arm": "calib",
+  "input_views": 537,
+  "registered_views": 537,
+  "raw_keypoints_total": 3091152,
+  "verified_pairs": 20118,
+  "tracks_total": 278353,
+  "multiview_tracks_ge3": 173453,
+  "triangulated_points_3d": 234629
+}
