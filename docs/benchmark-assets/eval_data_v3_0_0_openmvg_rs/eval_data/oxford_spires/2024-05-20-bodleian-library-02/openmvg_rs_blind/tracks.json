@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "oxford_spires",
+  "scene": "2024-05-20-bodleian-library-02",
+  "arm": "blind",
+  "input_views": 150,
+  "registered_views": 43,
+  "raw_keypoints_total": 341480,
+  "verified_pairs": 647,
+  "tracks_total": 23843,
+  "multiview_tracks_ge3": 1582,
+  "triangulated_points_3d": 4341
+}

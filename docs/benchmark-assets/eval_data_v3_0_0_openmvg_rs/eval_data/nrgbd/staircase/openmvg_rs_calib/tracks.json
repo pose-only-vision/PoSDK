@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "nrgbd",
+  "scene": "staircase",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 70202,
+  "verified_pairs": 1704,
+  "tracks_total": 9144,
+  "multiview_tracks_ge3": 4838,
+  "triangulated_points_3d": 8512
+}

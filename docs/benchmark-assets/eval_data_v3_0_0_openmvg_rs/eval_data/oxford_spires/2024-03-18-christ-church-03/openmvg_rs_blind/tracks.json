@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-18-christ-church-03",
+  "arm": "blind",
+  "input_views": 150,
+  "registered_views": 52,
+  "raw_keypoints_total": 202458,
+  "verified_pairs": 1612,
+  "tracks_total": 16371,
+  "multiview_tracks_ge3": 1825,
+  "triangulated_points_3d": 4903
+}

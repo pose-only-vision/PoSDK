@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "nrgbd",
+  "scene": "kitchen",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 149,
+  "raw_keypoints_total": 52573,
+  "verified_pairs": 1580,
+  "tracks_total": 6949,
+  "multiview_tracks_ge3": 4131,
+  "triangulated_points_3d": 6553
+}

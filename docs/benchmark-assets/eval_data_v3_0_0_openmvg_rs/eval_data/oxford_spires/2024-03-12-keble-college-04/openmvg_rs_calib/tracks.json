@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-12-keble-college-04",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 144,
+  "raw_keypoints_total": 417863,
+  "verified_pairs": 1102,
+  "tracks_total": 25815,
+  "multiview_tracks_ge3": 8446,
+  "triangulated_points_3d": 22731
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "nrgbd",
+  "scene": "whiteroom",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 150,
+  "raw_keypoints_total": 65896,
+  "verified_pairs": 3451,
+  "tracks_total": 7196,
+  "multiview_tracks_ge3": 4553,
+  "triangulated_points_3d": 6759
+}

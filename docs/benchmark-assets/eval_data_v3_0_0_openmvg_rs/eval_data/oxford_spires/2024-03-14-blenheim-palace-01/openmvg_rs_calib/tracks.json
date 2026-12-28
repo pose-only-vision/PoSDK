@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "oxford_spires",
+  "scene": "2024-03-14-blenheim-palace-01",
+  "arm": "calib",
+  "input_views": 150,
+  "registered_views": 123,
+  "raw_keypoints_total": 364993,
+  "verified_pairs": 1282,
+  "tracks_total": 22069,
+  "multiview_tracks_ge3": 6202,
+  "triangulated_points_3d": 14624
+}

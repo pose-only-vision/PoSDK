@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "tum_dynamic",
+  "scene": "walking_xyz",
+  "arm": "calib",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 41002,
+  "verified_pairs": 784,
+  "tracks_total": 4101,
+  "multiview_tracks_ge3": 1182,
+  "triangulated_points_3d": 1520
+}

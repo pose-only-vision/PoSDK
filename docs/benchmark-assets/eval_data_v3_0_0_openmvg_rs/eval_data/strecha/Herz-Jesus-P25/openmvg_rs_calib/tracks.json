@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "strecha",
+  "scene": "Herz-Jesus-P25",
+  "arm": "calib",
+  "input_views": 25,
+  "registered_views": 25,
+  "raw_keypoints_total": 168243,
+  "verified_pairs": 255,
+  "tracks_total": 23536,
+  "multiview_tracks_ge3": 12537,
+  "triangulated_points_3d": 22086
+}
