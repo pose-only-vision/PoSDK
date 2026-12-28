@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Fort_Channing_gate",
+  "arm": "calib",
+  "input_views": 27,
+  "registered_views": 27,
+  "raw_keypoints_total": 153088,
+  "verified_pairs": 349,
+  "tracks_total": 16983,
+  "multiview_tracks_ge3": 11539,
+  "triangulated_points_3d": 16411
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Sri_Mariamman",
+  "arm": "blind",
+  "input_views": 222,
+  "registered_views": 167,
+  "raw_keypoints_total": 865632,
+  "verified_pairs": 12817,
+  "tracks_total": 100438,
+  "multiview_tracks_ge3": 38443,
+  "triangulated_points_3d": 49894
+}

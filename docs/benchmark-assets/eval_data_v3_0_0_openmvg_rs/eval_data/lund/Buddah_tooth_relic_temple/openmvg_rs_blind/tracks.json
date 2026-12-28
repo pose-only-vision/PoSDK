@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Buddah_tooth_relic_temple",
+  "arm": "blind",
+  "input_views": 162,
+  "registered_views": 162,
+  "raw_keypoints_total": 593363,
+  "verified_pairs": 9074,
+  "tracks_total": 62049,
+  "multiview_tracks_ge3": 26777,
+  "triangulated_points_3d": 35424
+}

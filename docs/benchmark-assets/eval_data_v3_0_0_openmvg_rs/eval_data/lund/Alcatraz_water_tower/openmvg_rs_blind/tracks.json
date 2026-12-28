@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Alcatraz_water_tower",
+  "arm": "blind",
+  "input_views": 172,
+  "registered_views": 172,
+  "raw_keypoints_total": 544459,
+  "verified_pairs": 14701,
+  "tracks_total": 48114,
+  "multiview_tracks_ge3": 26252,
+  "triangulated_points_3d": 31800
+}
