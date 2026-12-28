@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "facade",
+  "arm": "calib",
+  "input_views": 76,
+  "registered_views": 76,
+  "raw_keypoints_total": 347228,
+  "verified_pairs": 1411,
+  "tracks_total": 40651,
+  "multiview_tracks_ge3": 20904,
+  "triangulated_points_3d": 35395
+}

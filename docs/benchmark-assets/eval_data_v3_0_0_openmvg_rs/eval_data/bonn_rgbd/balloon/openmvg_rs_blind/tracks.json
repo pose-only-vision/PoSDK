@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "bonn_rgbd",
+  "scene": "balloon",
+  "arm": "blind",
+  "input_views": 45,
+  "registered_views": 44,
+  "raw_keypoints_total": 20770,
+  "verified_pairs": 692,
+  "tracks_total": 2160,
+  "multiview_tracks_ge3": 966,
+  "triangulated_points_3d": 1249
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "kicker",
+  "arm": "calib",
+  "input_views": 31,
+  "registered_views": 30,
+  "raw_keypoints_total": 50430,
+  "verified_pairs": 210,
+  "tracks_total": 5535,
+  "multiview_tracks_ge3": 2140,
+  "triangulated_points_3d": 4838
+}

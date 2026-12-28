@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "bridge",
+  "arm": "calib",
+  "input_views": 110,
+  "registered_views": 110,
+  "raw_keypoints_total": 329768,
+  "verified_pairs": 897,
+  "tracks_total": 43842,
+  "multiview_tracks_ge3": 13982,
+  "triangulated_points_3d": 36670
+}

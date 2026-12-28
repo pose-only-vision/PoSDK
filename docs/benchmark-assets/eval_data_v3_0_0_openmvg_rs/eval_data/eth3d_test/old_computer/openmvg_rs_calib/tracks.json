@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "old_computer",
+  "arm": "calib",
+  "input_views": 54,
+  "registered_views": 54,
+  "raw_keypoints_total": 31244,
+  "verified_pairs": 332,
+  "tracks_total": 4206,
+  "multiview_tracks_ge3": 1210,
+  "triangulated_points_3d": 2245
+}

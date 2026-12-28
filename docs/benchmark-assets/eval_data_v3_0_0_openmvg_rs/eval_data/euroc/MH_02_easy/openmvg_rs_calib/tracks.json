@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "euroc",
+  "scene": "MH_02_easy",
+  "arm": "calib",
+  "input_views": 180,
+  "registered_views": 180,
+  "raw_keypoints_total": 227718,
+  "verified_pairs": 4438,
+  "tracks_total": 24286,
+  "multiview_tracks_ge3": 11462,
+  "triangulated_points_3d": 19244
+}

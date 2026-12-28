@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d",
+  "scene": "pipes",
+  "arm": "calib",
+  "input_views": 14,
+  "registered_views": 14,
+  "raw_keypoints_total": 18874,
+  "verified_pairs": 34,
+  "tracks_total": 1444,
+  "multiview_tracks_ge3": 303,
+  "triangulated_points_3d": 1395
+}

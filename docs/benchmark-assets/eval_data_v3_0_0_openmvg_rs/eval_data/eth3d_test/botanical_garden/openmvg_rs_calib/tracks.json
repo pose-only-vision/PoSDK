@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "eth3d_test",
+  "scene": "botanical_garden",
+  "arm": "calib",
+  "input_views": 30,
+  "registered_views": 30,
+  "raw_keypoints_total": 203343,
+  "verified_pairs": 129,
+  "tracks_total": 12758,
+  "multiview_tracks_ge3": 3393,
+  "triangulated_points_3d": 8012
+}

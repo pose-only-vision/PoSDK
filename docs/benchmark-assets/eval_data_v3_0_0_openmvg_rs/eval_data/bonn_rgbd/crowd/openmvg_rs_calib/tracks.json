@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "bonn_rgbd",
+  "scene": "crowd",
+  "arm": "calib",
+  "input_views": 45,
+  "registered_views": 45,
+  "raw_keypoints_total": 20765,
+  "verified_pairs": 628,
+  "tracks_total": 1482,
+  "multiview_tracks_ge3": 990,
+  "triangulated_points_3d": 1172
+}
