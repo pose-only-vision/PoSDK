@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "UofT",
+  "arm": "blind",
+  "input_views": 77,
+  "registered_views": 77,
+  "raw_keypoints_total": 326380,
+  "verified_pairs": 2789,
+  "tracks_total": 27669,
+  "multiview_tracks_ge3": 18213,
+  "triangulated_points_3d": 23020
+}

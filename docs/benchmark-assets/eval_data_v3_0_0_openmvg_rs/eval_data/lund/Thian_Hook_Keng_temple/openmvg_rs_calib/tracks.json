@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "Thian_Hook_Keng_temple",
+  "arm": "calib",
+  "input_views": 138,
+  "registered_views": 138,
+  "raw_keypoints_total": 563263,
+  "verified_pairs": 4884,
+  "tracks_total": 76616,
+  "multiview_tracks_ge3": 29374,
+  "triangulated_points_3d": 39401
+}

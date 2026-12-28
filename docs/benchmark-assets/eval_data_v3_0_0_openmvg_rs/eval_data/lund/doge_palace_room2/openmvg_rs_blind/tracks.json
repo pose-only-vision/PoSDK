@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "doge_palace_room2",
+  "arm": "blind",
+  "input_views": 50,
+  "registered_views": 50,
+  "raw_keypoints_total": 245433,
+  "verified_pairs": 656,
+  "tracks_total": 36028,
+  "multiview_tracks_ge3": 22733,
+  "triangulated_points_3d": 30695
+}

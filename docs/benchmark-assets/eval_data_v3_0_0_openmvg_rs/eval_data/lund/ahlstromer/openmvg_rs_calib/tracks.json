@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "ahlstromer",
+  "arm": "calib",
+  "input_views": 40,
+  "registered_views": 40,
+  "raw_keypoints_total": 84542,
+  "verified_pairs": 295,
+  "tracks_total": 13122,
+  "multiview_tracks_ge3": 5825,
+  "triangulated_points_3d": 11512
+}

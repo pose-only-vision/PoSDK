@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "barcelona_cath",
+  "arm": "calib",
+  "input_views": 177,
+  "registered_views": 177,
+  "raw_keypoints_total": 1069035,
+  "verified_pairs": 6862,
+  "tracks_total": 106895,
+  "multiview_tracks_ge3": 71980,
+  "triangulated_points_3d": 97173
+}

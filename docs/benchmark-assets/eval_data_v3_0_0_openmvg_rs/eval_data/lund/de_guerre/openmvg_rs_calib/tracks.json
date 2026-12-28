@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "de_guerre",
+  "arm": "calib",
+  "input_views": 35,
+  "registered_views": 35,
+  "raw_keypoints_total": 136133,
+  "verified_pairs": 529,
+  "tracks_total": 20343,
+  "multiview_tracks_ge3": 11732,
+  "triangulated_points_3d": 18796
+}

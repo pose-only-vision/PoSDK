@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "carlsten",
+  "arm": "calib",
+  "input_views": 1160,
+  "registered_views": 721,
+  "raw_keypoints_total": 5995881,
+  "verified_pairs": 130199,
+  "tracks_total": 463513,
+  "multiview_tracks_ge3": 164664,
+  "triangulated_points_3d": 221104
+}

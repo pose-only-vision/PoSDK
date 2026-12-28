@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "buddah",
+  "arm": "calib",
+  "input_views": 322,
+  "registered_views": 322,
+  "raw_keypoints_total": 1007987,
+  "verified_pairs": 11842,
+  "tracks_total": 90197,
+  "multiview_tracks_ge3": 53418,
+  "triangulated_points_3d": 74029
+}
