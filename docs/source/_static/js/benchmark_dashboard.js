@@ -665,9 +665,12 @@ document.addEventListener('DOMContentLoaded', () => {
       pomvg_v220_auto: '#1d4ed8',
       auto_selfcalib: '#1d4ed8',
       openmvg_rs_g_sift: '#7c3aed',
-      openmvg_rs_global_optk: '#dc2626'
+      openmvg_rs_global_optk: '#dc2626',
+      openmvg_rs_calib: '#ea580c',
+      openmvg_rs_blind: '#ea580c',
+      openmvg_rs_exif: '#ea580c'
     };
-    const isGlomapWbArm = arm => /^glomap/i.test(String(arm || ''));
+    const isGlomapWbArm = arm => /^(glomap|openmvg)/i.test(String(arm || ''));
     const isBlindWbArm = arm => /blind/i.test(String(arm || ''));
 
     const qs = sel => wbRoot.querySelector(sel);
@@ -1492,7 +1495,10 @@ document.addEventListener('DOMContentLoaded', () => {
       glomap_optk_calib: '#ea580c',
       glomap_optk_exif: '#ea580c',
       glomap_optk: '#ea580c',
-      glomap_optk_blind: '#ea580c'
+      glomap_optk_blind: '#ea580c',
+      openmvg_rs_calib: '#ea580c',
+      openmvg_rs_blind: '#ea580c',
+      openmvg_rs_exif: '#ea580c'
     };
 
     const DEFAULT_ZOOM = 0.20;

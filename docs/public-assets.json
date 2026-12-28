@@ -15,5 +15,11 @@
     "revision": "43379ac80c5d8cacd472e57a5dba9b4741863fc3",
     "manifest_sha256": "4dc17cf64d7b9a6133cb20ea5e5bbddc5961f6dba2ebdcfc78a37357036806d3",
     "prefix": "eval_data_v3_0_0_glomap_updated"
+  },
+  "v3_0_0_openmvg_rs": {
+    "branch": "docs-assets-v3.0.0-openmvg-rs",
+    "revision": "9735aaf7dc3d6ca13d7e8b75991905c4db8470f6",
+    "manifest_sha256": "8c7b2a83a7e213f2b15216a3e36f52cff076972041d557c9eb6efdab0cc29de4",
+    "prefix": "eval_data_v3_0_0_openmvg_rs"
   }
 }

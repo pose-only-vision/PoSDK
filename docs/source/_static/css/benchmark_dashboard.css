@@ -1789,6 +1789,60 @@ body.benchmark-page .wy-nav-content{max-width:1450px!important}.benchmark-dashbo
 .benchmark-v220 .v220-cloud-stage.is-dragging{
   cursor:grabbing!important;
 }
+.benchmark-v220 .current-cloud-grid figure.v220-cloud-card.is-failed-card,
+.benchmark-v220 .current-cloud-grid figure.v220-cloud-card.is-failed-card.is-blind-regime{
+  border-color:#fca5a5!important;
+}
+.benchmark-v220 .current-cloud-grid figure.v220-cloud-card.is-failed-card figcaption{
+  background:#fef2f2;
+  border-bottom-color:#fecaca;
+}
+.benchmark-v220 .v220-fail-pill{
+  font-size:10.5px;
+  font-weight:700;
+  color:#dc2626;
+  background:#fee2e2;
+  border:1px solid #fca5a5;
+  border-radius:999px;
+  padding:2px 8px;
+  white-space:nowrap;
+}
+.benchmark-v220 .v220-failed-stage{
+  width:100%;
+  aspect-ratio:16 / 9;
+  background:#0f172a;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:20px 24px;
+  text-align:center;
+  box-sizing:border-box;
+}
+.benchmark-v220 .v220-failed-badge{
+  color:#f87171;
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:0.08em;
+  border:1.5px solid rgba(248,113,113,0.55);
+  background:rgba(239,68,68,0.14);
+  padding:6px 18px;
+  border-radius:8px;
+}
+.benchmark-v220 .v220-failed-reason{
+  color:#fca5a5;
+  font-size:12.5px;
+  font-weight:600;
+  max-width:92%;
+  line-height:1.5;
+  word-break:break-word;
+}
+.benchmark-v220 .v220-failed-meta{
+  color:#94a3b8;
+  font-size:11.5px;
+  font-variant-numeric:tabular-nums;
+}
 .benchmark-v220 .v220-cloud-stage.is-pan-dragging{
   cursor:move!important;
 }

@@ -7,6 +7,7 @@
    **评测结果 (v2.1.1)**
    :doc:`评测结果 (v3.0.0) <results_v3_0_0>`
    :doc:`评测结果 v3.0.0 (GLOMAP updated) <results_v3_0_0_glomap_updated>`
+   :doc:`评测结果 v3.0.0 (OpenMVG-rs-Global) <results_v3_0_0_openmvg_rs>`
 
 .. only:: html
 
