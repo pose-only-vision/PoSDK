@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "room",
+  "arm": "calib",
+  "input_views": 311,
+  "registered_views": 311,
+  "raw_keypoints_total": 872141,
+  "verified_pairs": 16774,
+  "tracks_total": 91335,
+  "multiview_tracks_ge3": 54239,
+  "triangulated_points_3d": 73339
+}

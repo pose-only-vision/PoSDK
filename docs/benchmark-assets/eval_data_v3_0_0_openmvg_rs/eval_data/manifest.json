@@ -1,0 +1,2921 @@
+{
+  "schema": "posdk.benchmark-assets.v220.v1",
+  "files": [
+    {
+      "path": "bonn_rgbd/balloon/cloud3d.js",
+      "bytes": 111350
+    },
+    {
+      "path": "bonn_rgbd/balloon/openmvg_rs_blind/pca.png",
+      "bytes": 11118
+    },
+    {
+      "path": "bonn_rgbd/balloon/openmvg_rs_calib/pca.png",
+      "bytes": 12092
+    },
+    {
+      "path": "bonn_rgbd/balloon/pomvg_v220_blind_auto/pca.png",
+      "bytes": 22529
+    },
+    {
+      "path": "bonn_rgbd/balloon/pomvg_v220_calib_auto/pca.png",
+      "bytes": 22496
+    },
+    {
+      "path": "bonn_rgbd/balloon_tracking/cloud3d.js",
+      "bytes": 126831
+    },
+    {
+      "path": "bonn_rgbd/balloon_tracking/openmvg_rs_blind/pca.png",
+      "bytes": 15873
+    },
+    {
+      "path": "bonn_rgbd/balloon_tracking/openmvg_rs_calib/pca.png",
+      "bytes": 15855
+    },
+    {
+      "path": "bonn_rgbd/balloon_tracking/pomvg_v220_blind_auto/pca.png",
+      "bytes": 20627
+    },
+    {
+      "path": "bonn_rgbd/balloon_tracking/pomvg_v220_calib_auto/pca.png",
+      "bytes": 20845
+    },
+    {
+      "path": "bonn_rgbd/crowd/cloud3d.js",
+      "bytes": 132733
+    },
+    {
+      "path": "bonn_rgbd/crowd/openmvg_rs_blind/pca.png",
+      "bytes": 1485
+    },
+    {
+      "path": "bonn_rgbd/crowd/openmvg_rs_calib/pca.png",
+      "bytes": 10194
+    },
+    {
+      "path": "bonn_rgbd/crowd/pomvg_v220_blind_auto/pca.png",
+      "bytes": 27231
+    },
+    {
+      "path": "bonn_rgbd/crowd/pomvg_v220_calib_auto/pca.png",
+      "bytes": 27492
+    },
+    {
+      "path": "bonn_rgbd/crowd2/cloud3d.js",
+      "bytes": 38791
+    },
+    {
+      "path": "bonn_rgbd/crowd2/openmvg_rs_calib/pca.png",
+      "bytes": 5069
+    },
+    {
+      "path": "bonn_rgbd/crowd2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 9497
+    },
+    {
+      "path": "bonn_rgbd/crowd2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 9302
+    },
+    {
+      "path": "bonn_rgbd/moving_obstructing_box/cloud3d.js",
+      "bytes": 55782
+    },
+    {
+      "path": "bonn_rgbd/moving_obstructing_box/openmvg_rs_calib/pca.png",
+      "bytes": 7719
+    },
+    {
+      "path": "bonn_rgbd/moving_obstructing_box/pomvg_v220_blind_auto/pca.png",
+      "bytes": 7677
+    },
+    {
+      "path": "bonn_rgbd/moving_obstructing_box/pomvg_v220_calib_auto/pca.png",
+      "bytes": 7177
+    },
+    {
+      "path": "bonn_rgbd/person_tracking/cloud3d.js",
+      "bytes": 172762
+    },
+    {
+      "path": "bonn_rgbd/person_tracking/openmvg_rs_blind/pca.png",
+      "bytes": 15090
+    },
+    {
+      "path": "bonn_rgbd/person_tracking/openmvg_rs_calib/pca.png",
+      "bytes": 13413
+    },
+    {
+      "path": "bonn_rgbd/person_tracking/pomvg_v220_blind_auto/pca.png",
+      "bytes": 24641
+    },
+    {
+      "path": "bonn_rgbd/person_tracking/pomvg_v220_calib_auto/pca.png",
+      "bytes": 23431
+    },
+    {
+      "path": "bonn_rgbd/placing_nonobstructing_box/cloud3d.js",
+      "bytes": 122594
+    },
+    {
+      "path": "bonn_rgbd/placing_nonobstructing_box/openmvg_rs_blind/pca.png",
+      "bytes": 12618
+    },
+    {
+      "path": "bonn_rgbd/placing_nonobstructing_box/pomvg_v220_blind_auto/pca.png",
+      "bytes": 23852
+    },
+    {
+      "path": "bonn_rgbd/placing_nonobstructing_box/pomvg_v220_calib_auto/pca.png",
+      "bytes": 37929
+    },
+    {
+      "path": "bonn_rgbd/synchronous2/cloud3d.js",
+      "bytes": 40243
+    },
+    {
+      "path": "bonn_rgbd/synchronous2/openmvg_rs_calib/pca.png",
+      "bytes": 1537
+    },
+    {
+      "path": "bonn_rgbd/synchronous2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 9550
+    },
+    {
+      "path": "bonn_rgbd/synchronous2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 14011
+    },
+    {
+      "path": "eth3d/courtyard/cloud3d.js",
+      "bytes": 1290419
+    },
+    {
+      "path": "eth3d/courtyard/openmvg_rs_calib/pca.png",
+      "bytes": 62879
+    },
+    {
+      "path": "eth3d/courtyard/pomvg_v220_blind_auto/pca.png",
+      "bytes": 104641
+    },
+    {
+      "path": "eth3d/courtyard/pomvg_v220_calib_auto/pca.png",
+      "bytes": 104739
+    },
+    {
+      "path": "eth3d/delivery_area/cloud3d.js",
+      "bytes": 1279100
+    },
+    {
+      "path": "eth3d/delivery_area/openmvg_rs_calib/pca.png",
+      "bytes": 66572
+    },
+    {
+      "path": "eth3d/delivery_area/pomvg_v220_blind_auto/pca.png",
+      "bytes": 104081
+    },
+    {
+      "path": "eth3d/delivery_area/pomvg_v220_calib_auto/pca.png",
+      "bytes": 103986
+    },
+    {
+      "path": "eth3d/electro/cloud3d.js",
+      "bytes": 843798
+    },
+    {
+      "path": "eth3d/electro/openmvg_rs_calib/pca.png",
+      "bytes": 26528
+    },
+    {
+      "path": "eth3d/electro/pomvg_v220_blind_auto/pca.png",
+      "bytes": 66354
+    },
+    {
+      "path": "eth3d/electro/pomvg_v220_calib_auto/pca.png",
+      "bytes": 66265
+    },
+    {
+      "path": "eth3d/facade/cloud3d.js",
+      "bytes": 1517011
+    },
+    {
+      "path": "eth3d/facade/openmvg_rs_calib/pca.png",
+      "bytes": 102440
+    },
+    {
+      "path": "eth3d/facade/pomvg_v220_blind_auto/pca.png",
+      "bytes": 145985
+    },
+    {
+      "path": "eth3d/facade/pomvg_v220_calib_auto/pca.png",
+      "bytes": 145502
+    },
+    {
+      "path": "eth3d/kicker/cloud3d.js",
+      "bytes": 591699
+    },
+    {
+      "path": "eth3d/kicker/openmvg_rs_calib/pca.png",
+      "bytes": 26951
+    },
+    {
+      "path": "eth3d/kicker/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52257
+    },
+    {
+      "path": "eth3d/kicker/pomvg_v220_calib_auto/pca.png",
+      "bytes": 52256
+    },
+    {
+      "path": "eth3d/meadow/cloud3d.js",
+      "bytes": 63655
+    },
+    {
+      "path": "eth3d/meadow/openmvg_rs_calib/pca.png",
+      "bytes": 8885
+    },
+    {
+      "path": "eth3d/meadow/pomvg_v220_blind_auto/pca.png",
+      "bytes": 7745
+    },
+    {
+      "path": "eth3d/meadow/pomvg_v220_calib_auto/pca.png",
+      "bytes": 7763
+    },
+    {
+      "path": "eth3d/office/cloud3d.js",
+      "bytes": 344942
+    },
+    {
+      "path": "eth3d/office/openmvg_rs_calib/pca.png",
+      "bytes": 5560
+    },
+    {
+      "path": "eth3d/office/pomvg_v220_blind_auto/pca.png",
+      "bytes": 13364
+    },
+    {
+      "path": "eth3d/office/pomvg_v220_calib_auto/pca.png",
+      "bytes": 13479
+    },
+    {
+      "path": "eth3d/pipes/cloud3d.js",
+      "bytes": 188694
+    },
+    {
+      "path": "eth3d/pipes/openmvg_rs_calib/pca.png",
+      "bytes": 10215
+    },
+    {
+      "path": "eth3d/pipes/pomvg_v220_blind_auto/pca.png",
+      "bytes": 23883
+    },
+    {
+      "path": "eth3d/pipes/pomvg_v220_calib_auto/pca.png",
+      "bytes": 23920
+    },
+    {
+      "path": "eth3d/playground/cloud3d.js",
+      "bytes": 677828
+    },
+    {
+      "path": "eth3d/playground/openmvg_rs_calib/pca.png",
+      "bytes": 32155
+    },
+    {
+      "path": "eth3d/playground/pomvg_v220_blind_auto/pca.png",
+      "bytes": 53600
+    },
+    {
+      "path": "eth3d/playground/pomvg_v220_calib_auto/pca.png",
+      "bytes": 54083
+    },
+    {
+      "path": "eth3d/relief/cloud3d.js",
+      "bytes": 1215664
+    },
+    {
+      "path": "eth3d/relief/openmvg_rs_calib/pca.png",
+      "bytes": 39276
+    },
+    {
+      "path": "eth3d/relief/pomvg_v220_blind_auto/pca.png",
+      "bytes": 66017
+    },
+    {
+      "path": "eth3d/relief/pomvg_v220_calib_auto/pca.png",
+      "bytes": 66050
+    },
+    {
+      "path": "eth3d/relief_2/cloud3d.js",
+      "bytes": 1188775
+    },
+    {
+      "path": "eth3d/relief_2/openmvg_rs_calib/pca.png",
+      "bytes": 37859
+    },
+    {
+      "path": "eth3d/relief_2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 82130
+    },
+    {
+      "path": "eth3d/relief_2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 82098
+    },
+    {
+      "path": "eth3d/terrace/cloud3d.js",
+      "bytes": 873092
+    },
+    {
+      "path": "eth3d/terrace/openmvg_rs_calib/pca.png",
+      "bytes": 31534
+    },
+    {
+      "path": "eth3d/terrace/pomvg_v220_blind_auto/pca.png",
+      "bytes": 76922
+    },
+    {
+      "path": "eth3d/terrace/pomvg_v220_calib_auto/pca.png",
+      "bytes": 77622
+    },
+    {
+      "path": "eth3d/terrains/cloud3d.js",
+      "bytes": 1274819
+    },
+    {
+      "path": "eth3d/terrains/openmvg_rs_blind/pca.png",
+      "bytes": 27164
+    },
+    {
+      "path": "eth3d/terrains/openmvg_rs_calib/pca.png",
+      "bytes": 34147
+    },
+    {
+      "path": "eth3d/terrains/pomvg_v220_blind_auto/pca.png",
+      "bytes": 71184
+    },
+    {
+      "path": "eth3d/terrains/pomvg_v220_calib_auto/pca.png",
+      "bytes": 71271
+    },
+    {
+      "path": "eth3d_test/botanical_garden/cloud3d.js",
+      "bytes": 506141
+    },
+    {
+      "path": "eth3d_test/botanical_garden/openmvg_rs_calib/pca.png",
+      "bytes": 32649
+    },
+    {
+      "path": "eth3d_test/botanical_garden/pomvg_v220_blind_auto/pca.png",
+      "bytes": 30378
+    },
+    {
+      "path": "eth3d_test/botanical_garden/pomvg_v220_calib_auto/pca.png",
+      "bytes": 30406
+    },
+    {
+      "path": "eth3d_test/boulders/cloud3d.js",
+      "bytes": 773960
+    },
+    {
+      "path": "eth3d_test/boulders/openmvg_rs_calib/pca.png",
+      "bytes": 43046
+    },
+    {
+      "path": "eth3d_test/boulders/pomvg_v220_blind_auto/pca.png",
+      "bytes": 63438
+    },
+    {
+      "path": "eth3d_test/boulders/pomvg_v220_calib_auto/pca.png",
+      "bytes": 63300
+    },
+    {
+      "path": "eth3d_test/bridge/cloud3d.js",
+      "bytes": 1633948
+    },
+    {
+      "path": "eth3d_test/bridge/openmvg_rs_blind/pca.png",
+      "bytes": 19452
+    },
+    {
+      "path": "eth3d_test/bridge/openmvg_rs_calib/pca.png",
+      "bytes": 49975
+    },
+    {
+      "path": "eth3d_test/bridge/pomvg_v220_blind_auto/pca.png",
+      "bytes": 68788
+    },
+    {
+      "path": "eth3d_test/bridge/pomvg_v220_calib_auto/pca.png",
+      "bytes": 68522
+    },
+    {
+      "path": "eth3d_test/door/cloud3d.js",
+      "bytes": 335209
+    },
+    {
+      "path": "eth3d_test/door/openmvg_rs_blind/pca.png",
+      "bytes": 13346
+    },
+    {
+      "path": "eth3d_test/door/openmvg_rs_calib/pca.png",
+      "bytes": 15310
+    },
+    {
+      "path": "eth3d_test/door/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52466
+    },
+    {
+      "path": "eth3d_test/door/pomvg_v220_calib_auto/pca.png",
+      "bytes": 52449
+    },
+    {
+      "path": "eth3d_test/exhibition_hall/cloud3d.js",
+      "bytes": 1187721
+    },
+    {
+      "path": "eth3d_test/exhibition_hall/openmvg_rs_calib/pca.png",
+      "bytes": 30725
+    },
+    {
+      "path": "eth3d_test/exhibition_hall/pomvg_v220_blind_auto/pca.png",
+      "bytes": 115354
+    },
+    {
+      "path": "eth3d_test/exhibition_hall/pomvg_v220_calib_auto/pca.png",
+      "bytes": 115499
+    },
+    {
+      "path": "eth3d_test/lecture_room/cloud3d.js",
+      "bytes": 1014166
+    },
+    {
+      "path": "eth3d_test/lecture_room/openmvg_rs_calib/pca.png",
+      "bytes": 14610
+    },
+    {
+      "path": "eth3d_test/lecture_room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 90930
+    },
+    {
+      "path": "eth3d_test/lecture_room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 91048
+    },
+    {
+      "path": "eth3d_test/living_room/cloud3d.js",
+      "bytes": 1208722
+    },
+    {
+      "path": "eth3d_test/living_room/openmvg_rs_calib/pca.png",
+      "bytes": 51312
+    },
+    {
+      "path": "eth3d_test/living_room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 144836
+    },
+    {
+      "path": "eth3d_test/living_room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 145147
+    },
+    {
+      "path": "eth3d_test/lounge/cloud3d.js",
+      "bytes": 58627
+    },
+    {
+      "path": "eth3d_test/lounge/openmvg_rs_blind/pca.png",
+      "bytes": 1723
+    },
+    {
+      "path": "eth3d_test/lounge/openmvg_rs_calib/pca.png",
+      "bytes": 5545
+    },
+    {
+      "path": "eth3d_test/lounge/pomvg_v220_blind_auto/pca.png",
+      "bytes": 9599
+    },
+    {
+      "path": "eth3d_test/lounge/pomvg_v220_calib_auto/pca.png",
+      "bytes": 9548
+    },
+    {
+      "path": "eth3d_test/observatory/cloud3d.js",
+      "bytes": 1166170
+    },
+    {
+      "path": "eth3d_test/observatory/openmvg_rs_calib/pca.png",
+      "bytes": 28195
+    },
+    {
+      "path": "eth3d_test/observatory/pomvg_v220_blind_auto/pca.png",
+      "bytes": 72052
+    },
+    {
+      "path": "eth3d_test/observatory/pomvg_v220_calib_auto/pca.png",
+      "bytes": 71754
+    },
+    {
+      "path": "eth3d_test/old_computer/cloud3d.js",
+      "bytes": 418347
+    },
+    {
+      "path": "eth3d_test/old_computer/openmvg_rs_calib/pca.png",
+      "bytes": 15427
+    },
+    {
+      "path": "eth3d_test/old_computer/pomvg_v220_blind_auto/pca.png",
+      "bytes": 41157
+    },
+    {
+      "path": "eth3d_test/old_computer/pomvg_v220_calib_auto/pca.png",
+      "bytes": 37982
+    },
+    {
+      "path": "eth3d_test/statue/cloud3d.js",
+      "bytes": 1029853
+    },
+    {
+      "path": "eth3d_test/statue/openmvg_rs_calib/pca.png",
+      "bytes": 25458
+    },
+    {
+      "path": "eth3d_test/statue/pomvg_v220_blind_auto/pca.png",
+      "bytes": 91406
+    },
+    {
+      "path": "eth3d_test/statue/pomvg_v220_calib_auto/pca.png",
+      "bytes": 91387
+    },
+    {
+      "path": "eth3d_test/terrace_2/cloud3d.js",
+      "bytes": 413122
+    },
+    {
+      "path": "eth3d_test/terrace_2/openmvg_rs_calib/pca.png",
+      "bytes": 15009
+    },
+    {
+      "path": "eth3d_test/terrace_2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 46810
+    },
+    {
+      "path": "eth3d_test/terrace_2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 47023
+    },
+    {
+      "path": "euroc/MH_01_easy/cloud3d.js",
+      "bytes": 1083679
+    },
+    {
+      "path": "euroc/MH_01_easy/openmvg_rs_calib/pca.png",
+      "bytes": 44752
+    },
+    {
+      "path": "euroc/MH_01_easy/pomvg_v220_blind_auto/pca.png",
+      "bytes": 57849
+    },
+    {
+      "path": "euroc/MH_01_easy/pomvg_v220_calib_auto/pca.png",
+      "bytes": 58047
+    },
+    {
+      "path": "euroc/MH_02_easy/cloud3d.js",
+      "bytes": 1212877
+    },
+    {
+      "path": "euroc/MH_02_easy/openmvg_rs_calib/pca.png",
+      "bytes": 45586
+    },
+    {
+      "path": "euroc/MH_02_easy/pomvg_v220_blind_auto/pca.png",
+      "bytes": 49875
+    },
+    {
+      "path": "euroc/MH_02_easy/pomvg_v220_calib_auto/pca.png",
+      "bytes": 49781
+    },
+    {
+      "path": "euroc/MH_03_medium/cloud3d.js",
+      "bytes": 967044
+    },
+    {
+      "path": "euroc/MH_03_medium/openmvg_rs_calib/pca.png",
+      "bytes": 41964
+    },
+    {
+      "path": "euroc/MH_03_medium/pomvg_v220_blind_auto/pca.png",
+      "bytes": 53624
+    },
+    {
+      "path": "euroc/MH_03_medium/pomvg_v220_calib_auto/pca.png",
+      "bytes": 53511
+    },
+    {
+      "path": "euroc/MH_04_difficult/cloud3d.js",
+      "bytes": 811018
+    },
+    {
+      "path": "euroc/MH_04_difficult/openmvg_rs_calib/pca.png",
+      "bytes": 39221
+    },
+    {
+      "path": "euroc/MH_04_difficult/pomvg_v220_blind_auto/pca.png",
+      "bytes": 50110
+    },
+    {
+      "path": "euroc/MH_04_difficult/pomvg_v220_calib_auto/pca.png",
+      "bytes": 50193
+    },
+    {
+      "path": "euroc/MH_05_difficult/cloud3d.js",
+      "bytes": 922882
+    },
+    {
+      "path": "euroc/MH_05_difficult/openmvg_rs_calib/pca.png",
+      "bytes": 41179
+    },
+    {
+      "path": "euroc/MH_05_difficult/pomvg_v220_blind_auto/pca.png",
+      "bytes": 48406
+    },
+    {
+      "path": "euroc/MH_05_difficult/pomvg_v220_calib_auto/pca.png",
+      "bytes": 48880
+    },
+    {
+      "path": "euroc/V1_01_easy/cloud3d.js",
+      "bytes": 1310302
+    },
+    {
+      "path": "euroc/V1_01_easy/openmvg_rs_calib/pca.png",
+      "bytes": 45481
+    },
+    {
+      "path": "euroc/V1_01_easy/pomvg_v220_blind_auto/pca.png",
+      "bytes": 59896
+    },
+    {
+      "path": "euroc/V1_01_easy/pomvg_v220_calib_auto/pca.png",
+      "bytes": 59272
+    },
+    {
+      "path": "euroc/V1_02_medium/cloud3d.js",
+      "bytes": 943261
+    },
+    {
+      "path": "euroc/V1_02_medium/openmvg_rs_calib/pca.png",
+      "bytes": 33169
+    },
+    {
+      "path": "euroc/V1_02_medium/pomvg_v220_blind_auto/pca.png",
+      "bytes": 42586
+    },
+    {
+      "path": "euroc/V1_02_medium/pomvg_v220_calib_auto/pca.png",
+      "bytes": 42631
+    },
+    {
+      "path": "euroc/V1_03_difficult/cloud3d.js",
+      "bytes": 619014
+    },
+    {
+      "path": "euroc/V1_03_difficult/openmvg_rs_calib/pca.png",
+      "bytes": 29906
+    },
+    {
+      "path": "euroc/V1_03_difficult/pomvg_v220_blind_auto/pca.png",
+      "bytes": 34328
+    },
+    {
+      "path": "euroc/V1_03_difficult/pomvg_v220_calib_auto/pca.png",
+      "bytes": 34250
+    },
+    {
+      "path": "euroc/V2_01_easy/cloud3d.js",
+      "bytes": 1193028
+    },
+    {
+      "path": "euroc/V2_01_easy/openmvg_rs_calib/pca.png",
+      "bytes": 38760
+    },
+    {
+      "path": "euroc/V2_01_easy/pomvg_v220_blind_auto/pca.png",
+      "bytes": 48605
+    },
+    {
+      "path": "euroc/V2_01_easy/pomvg_v220_calib_auto/pca.png",
+      "bytes": 48735
+    },
+    {
+      "path": "euroc/V2_02_medium/cloud3d.js",
+      "bytes": 761072
+    },
+    {
+      "path": "euroc/V2_02_medium/openmvg_rs_calib/pca.png",
+      "bytes": 40359
+    },
+    {
+      "path": "euroc/V2_02_medium/pomvg_v220_blind_auto/pca.png",
+      "bytes": 48862
+    },
+    {
+      "path": "euroc/V2_02_medium/pomvg_v220_calib_auto/pca.png",
+      "bytes": 48750
+    },
+    {
+      "path": "euroc/V2_03_difficult/cloud3d.js",
+      "bytes": 456357
+    },
+    {
+      "path": "euroc/V2_03_difficult/openmvg_rs_calib/pca.png",
+      "bytes": 24349
+    },
+    {
+      "path": "euroc/V2_03_difficult/pomvg_v220_blind_auto/pca.png",
+      "bytes": 27007
+    },
+    {
+      "path": "euroc/V2_03_difficult/pomvg_v220_calib_auto/pca.png",
+      "bytes": 27279
+    },
+    {
+      "path": "kitti/Seq00/cloud3d.js",
+      "bytes": 1104679
+    },
+    {
+      "path": "kitti/Seq00/pomvg_v220_blind_auto/pca.png",
+      "bytes": 57167
+    },
+    {
+      "path": "kitti/Seq00/pomvg_v220_calib_auto/pca.png",
+      "bytes": 57007
+    },
+    {
+      "path": "kitti/Seq01/cloud3d.js",
+      "bytes": 1104403
+    },
+    {
+      "path": "kitti/Seq01/pomvg_v220_blind_auto/pca.png",
+      "bytes": 45719
+    },
+    {
+      "path": "kitti/Seq01/pomvg_v220_calib_auto/pca.png",
+      "bytes": 45500
+    },
+    {
+      "path": "kitti/Seq02/cloud3d.js",
+      "bytes": 1104751
+    },
+    {
+      "path": "kitti/Seq02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 71705
+    },
+    {
+      "path": "kitti/Seq02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 71437
+    },
+    {
+      "path": "kitti/Seq03/cloud3d.js",
+      "bytes": 1105592
+    },
+    {
+      "path": "kitti/Seq03/pomvg_v220_blind_auto/pca.png",
+      "bytes": 46872
+    },
+    {
+      "path": "kitti/Seq03/pomvg_v220_calib_auto/pca.png",
+      "bytes": 46272
+    },
+    {
+      "path": "kitti/Seq04/cloud3d.js",
+      "bytes": 1659432
+    },
+    {
+      "path": "kitti/Seq04/openmvg_rs_calib/pca.png",
+      "bytes": 39631
+    },
+    {
+      "path": "kitti/Seq04/pomvg_v220_blind_auto/pca.png",
+      "bytes": 28500
+    },
+    {
+      "path": "kitti/Seq04/pomvg_v220_calib_auto/pca.png",
+      "bytes": 54248
+    },
+    {
+      "path": "kitti/Seq05/cloud3d.js",
+      "bytes": 1104121
+    },
+    {
+      "path": "kitti/Seq05/pomvg_v220_blind_auto/pca.png",
+      "bytes": 77038
+    },
+    {
+      "path": "kitti/Seq05/pomvg_v220_calib_auto/pca.png",
+      "bytes": 77341
+    },
+    {
+      "path": "kitti/Seq06/cloud3d.js",
+      "bytes": 1104157
+    },
+    {
+      "path": "kitti/Seq06/pomvg_v220_blind_auto/pca.png",
+      "bytes": 70574
+    },
+    {
+      "path": "kitti/Seq06/pomvg_v220_calib_auto/pca.png",
+      "bytes": 70695
+    },
+    {
+      "path": "kitti/Seq07/cloud3d.js",
+      "bytes": 1104296
+    },
+    {
+      "path": "kitti/Seq07/pomvg_v220_blind_auto/pca.png",
+      "bytes": 73372
+    },
+    {
+      "path": "kitti/Seq07/pomvg_v220_calib_auto/pca.png",
+      "bytes": 73772
+    },
+    {
+      "path": "kitti/Seq08/cloud3d.js",
+      "bytes": 1104849
+    },
+    {
+      "path": "kitti/Seq08/pomvg_v220_blind_auto/pca.png",
+      "bytes": 69458
+    },
+    {
+      "path": "kitti/Seq08/pomvg_v220_calib_auto/pca.png",
+      "bytes": 68902
+    },
+    {
+      "path": "kitti/Seq09/cloud3d.js",
+      "bytes": 1104529
+    },
+    {
+      "path": "kitti/Seq09/pomvg_v220_blind_auto/pca.png",
+      "bytes": 74641
+    },
+    {
+      "path": "kitti/Seq09/pomvg_v220_calib_auto/pca.png",
+      "bytes": 74995
+    },
+    {
+      "path": "kitti/Seq10/cloud3d.js",
+      "bytes": 1103854
+    },
+    {
+      "path": "kitti/Seq10/pomvg_v220_blind_auto/pca.png",
+      "bytes": 35636
+    },
+    {
+      "path": "kitti/Seq10/pomvg_v220_calib_auto/pca.png",
+      "bytes": 35104
+    },
+    {
+      "path": "lund/Alcatraz_courtyard/cloud3d.js",
+      "bytes": 1787951
+    },
+    {
+      "path": "lund/Alcatraz_courtyard/openmvg_rs_blind/pca.png",
+      "bytes": 60997
+    },
+    {
+      "path": "lund/Alcatraz_courtyard/openmvg_rs_calib/pca.png",
+      "bytes": 62843
+    },
+    {
+      "path": "lund/Alcatraz_courtyard/pomvg_v220_blind_auto/pca.png",
+      "bytes": 54494
+    },
+    {
+      "path": "lund/Alcatraz_courtyard/pomvg_v220_calib_auto/pca.png",
+      "bytes": 54462
+    },
+    {
+      "path": "lund/Alcatraz_water_tower/cloud3d.js",
+      "bytes": 1686103
+    },
+    {
+      "path": "lund/Alcatraz_water_tower/openmvg_rs_blind/pca.png",
+      "bytes": 54754
+    },
+    {
+      "path": "lund/Alcatraz_water_tower/openmvg_rs_calib/pca.png",
+      "bytes": 54705
+    },
+    {
+      "path": "lund/Alcatraz_water_tower/pomvg_v220_blind_auto/pca.png",
+      "bytes": 53776
+    },
+    {
+      "path": "lund/Alcatraz_water_tower/pomvg_v220_calib_auto/pca.png",
+      "bytes": 53643
+    },
+    {
+      "path": "lund/Alcatraz_west_side_gardens/cloud3d.js",
+      "bytes": 2240640
+    },
+    {
+      "path": "lund/Alcatraz_west_side_gardens/openmvg_rs_blind/pca.png",
+      "bytes": 118480
+    },
+    {
+      "path": "lund/Alcatraz_west_side_gardens/openmvg_rs_calib/pca.png",
+      "bytes": 122341
+    },
+    {
+      "path": "lund/Alcatraz_west_side_gardens/pomvg_v220_blind_auto/pca.png",
+      "bytes": 110859
+    },
+    {
+      "path": "lund/Alcatraz_west_side_gardens/pomvg_v220_calib_auto/pca.png",
+      "bytes": 110960
+    },
+    {
+      "path": "lund/Buddah_tooth_relic_temple/cloud3d.js",
+      "bytes": 1895097
+    },
+    {
+      "path": "lund/Buddah_tooth_relic_temple/openmvg_rs_blind/pca.png",
+      "bytes": 64414
+    },
+    {
+      "path": "lund/Buddah_tooth_relic_temple/openmvg_rs_calib/pca.png",
+      "bytes": 65237
+    },
+    {
+      "path": "lund/Buddah_tooth_relic_temple/pomvg_v220_blind_auto/pca.png",
+      "bytes": 54148
+    },
+    {
+      "path": "lund/Buddah_tooth_relic_temple/pomvg_v220_calib_auto/pca.png",
+      "bytes": 49095
+    },
+    {
+      "path": "lund/Fort_Channing_gate/cloud3d.js",
+      "bytes": 827206
+    },
+    {
+      "path": "lund/Fort_Channing_gate/openmvg_rs_blind/pca.png",
+      "bytes": 38270
+    },
+    {
+      "path": "lund/Fort_Channing_gate/openmvg_rs_calib/pca.png",
+      "bytes": 39036
+    },
+    {
+      "path": "lund/Fort_Channing_gate/pomvg_v220_blind_auto/pca.png",
+      "bytes": 33606
+    },
+    {
+      "path": "lund/Fort_Channing_gate/pomvg_v220_calib_auto/pca.png",
+      "bytes": 33656
+    },
+    {
+      "path": "lund/GustavIIAdolf/cloud3d.js",
+      "bytes": 983587
+    },
+    {
+      "path": "lund/GustavIIAdolf/openmvg_rs_blind/pca.png",
+      "bytes": 58690
+    },
+    {
+      "path": "lund/GustavIIAdolf/openmvg_rs_calib/pca.png",
+      "bytes": 58737
+    },
+    {
+      "path": "lund/GustavIIAdolf/pomvg_v220_blind_auto/pca.png",
+      "bytes": 62168
+    },
+    {
+      "path": "lund/GustavIIAdolf/pomvg_v220_calib_auto/pca.png",
+      "bytes": 63149
+    },
+    {
+      "path": "lund/LUsphinx/cloud3d.js",
+      "bytes": 2159477
+    },
+    {
+      "path": "lund/LUsphinx/openmvg_rs_blind/pca.png",
+      "bytes": 75218
+    },
+    {
+      "path": "lund/LUsphinx/openmvg_rs_calib/pca.png",
+      "bytes": 75336
+    },
+    {
+      "path": "lund/LUsphinx/pomvg_v220_blind_auto/pca.png",
+      "bytes": 68961
+    },
+    {
+      "path": "lund/LUsphinx/pomvg_v220_calib_auto/pca.png",
+      "bytes": 78372
+    },
+    {
+      "path": "lund/Sri_Mariamman/cloud3d.js",
+      "bytes": 1650246
+    },
+    {
+      "path": "lund/Sri_Mariamman/openmvg_rs_blind/pca.png",
+      "bytes": 75394
+    },
+    {
+      "path": "lund/Sri_Mariamman/pomvg_v220_blind_auto/pca.png",
+      "bytes": 87295
+    },
+    {
+      "path": "lund/Sri_Mariamman/pomvg_v220_calib_auto/pca.png",
+      "bytes": 87358
+    },
+    {
+      "path": "lund/Sri_Thendayuthapani/cloud3d.js",
+      "bytes": 1589595
+    },
+    {
+      "path": "lund/Sri_Thendayuthapani/openmvg_rs_blind/pca.png",
+      "bytes": 69151
+    },
+    {
+      "path": "lund/Sri_Thendayuthapani/openmvg_rs_calib/pca.png",
+      "bytes": 68187
+    },
+    {
+      "path": "lund/Sri_Thendayuthapani/pomvg_v220_blind_auto/pca.png",
+      "bytes": 70081
+    },
+    {
+      "path": "lund/Sri_Thendayuthapani/pomvg_v220_calib_auto/pca.png",
+      "bytes": 69934
+    },
+    {
+      "path": "lund/Sri_Veeramakaliamman/cloud3d.js",
+      "bytes": 2130451
+    },
+    {
+      "path": "lund/Sri_Veeramakaliamman/openmvg_rs_blind/pca.png",
+      "bytes": 59233
+    },
+    {
+      "path": "lund/Sri_Veeramakaliamman/openmvg_rs_calib/pca.png",
+      "bytes": 60458
+    },
+    {
+      "path": "lund/Sri_Veeramakaliamman/pomvg_v220_blind_auto/pca.png",
+      "bytes": 54786
+    },
+    {
+      "path": "lund/Sri_Veeramakaliamman/pomvg_v220_calib_auto/pca.png",
+      "bytes": 54772
+    },
+    {
+      "path": "lund/St_Erik/cloud3d.js",
+      "bytes": 1746723
+    },
+    {
+      "path": "lund/St_Erik/openmvg_rs_blind/pca.png",
+      "bytes": 65938
+    },
+    {
+      "path": "lund/St_Erik/openmvg_rs_calib/pca.png",
+      "bytes": 66081
+    },
+    {
+      "path": "lund/St_Erik/pomvg_v220_blind_auto/pca.png",
+      "bytes": 55627
+    },
+    {
+      "path": "lund/St_Erik/pomvg_v220_calib_auto/pca.png",
+      "bytes": 56785
+    },
+    {
+      "path": "lund/StatLib/cloud3d.js",
+      "bytes": 1921158
+    },
+    {
+      "path": "lund/StatLib/openmvg_rs_blind/pca.png",
+      "bytes": 37396
+    },
+    {
+      "path": "lund/StatLib/openmvg_rs_calib/pca.png",
+      "bytes": 37131
+    },
+    {
+      "path": "lund/StatLib/pomvg_v220_blind_auto/pca.png",
+      "bytes": 40948
+    },
+    {
+      "path": "lund/StatLib/pomvg_v220_calib_auto/pca.png",
+      "bytes": 41537
+    },
+    {
+      "path": "lund/Thian_Hook_Keng_temple/cloud3d.js",
+      "bytes": 2053652
+    },
+    {
+      "path": "lund/Thian_Hook_Keng_temple/openmvg_rs_blind/pca.png",
+      "bytes": 64975
+    },
+    {
+      "path": "lund/Thian_Hook_Keng_temple/openmvg_rs_calib/pca.png",
+      "bytes": 66289
+    },
+    {
+      "path": "lund/Thian_Hook_Keng_temple/pomvg_v220_blind_auto/pca.png",
+      "bytes": 55547
+    },
+    {
+      "path": "lund/Thian_Hook_Keng_temple/pomvg_v220_calib_auto/pca.png",
+      "bytes": 56123
+    },
+    {
+      "path": "lund/UofT/cloud3d.js",
+      "bytes": 1255812
+    },
+    {
+      "path": "lund/UofT/openmvg_rs_blind/pca.png",
+      "bytes": 57374
+    },
+    {
+      "path": "lund/UofT/openmvg_rs_calib/pca.png",
+      "bytes": 56927
+    },
+    {
+      "path": "lund/UofT/pomvg_v220_blind_auto/pca.png",
+      "bytes": 54248
+    },
+    {
+      "path": "lund/UofT/pomvg_v220_calib_auto/pca.png",
+      "bytes": 54409
+    },
+    {
+      "path": "lund/Yueh_Hai_Ching_Temple/cloud3d.js",
+      "bytes": 1127246
+    },
+    {
+      "path": "lund/Yueh_Hai_Ching_Temple/openmvg_rs_blind/pca.png",
+      "bytes": 63730
+    },
+    {
+      "path": "lund/Yueh_Hai_Ching_Temple/openmvg_rs_calib/pca.png",
+      "bytes": 63763
+    },
+    {
+      "path": "lund/Yueh_Hai_Ching_Temple/pomvg_v220_blind_auto/pca.png",
+      "bytes": 63138
+    },
+    {
+      "path": "lund/Yueh_Hai_Ching_Temple/pomvg_v220_calib_auto/pca.png",
+      "bytes": 64405
+    },
+    {
+      "path": "lund/ahlstromer/cloud3d.js",
+      "bytes": 549599
+    },
+    {
+      "path": "lund/ahlstromer/openmvg_rs_blind/pca.png",
+      "bytes": 37808
+    },
+    {
+      "path": "lund/ahlstromer/openmvg_rs_calib/pca.png",
+      "bytes": 46149
+    },
+    {
+      "path": "lund/ahlstromer/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52191
+    },
+    {
+      "path": "lund/ahlstromer/pomvg_v220_calib_auto/pca.png",
+      "bytes": 51827
+    },
+    {
+      "path": "lund/ahus/cloud3d.js",
+      "bytes": 2211180
+    },
+    {
+      "path": "lund/ahus/openmvg_rs_blind/pca.png",
+      "bytes": 114830
+    },
+    {
+      "path": "lund/ahus/openmvg_rs_calib/pca.png",
+      "bytes": 114343
+    },
+    {
+      "path": "lund/ahus/pomvg_v220_blind_auto/pca.png",
+      "bytes": 100120
+    },
+    {
+      "path": "lund/ahus/pomvg_v220_calib_auto/pca.png",
+      "bytes": 98044
+    },
+    {
+      "path": "lund/barcelona_cath/cloud3d.js",
+      "bytes": 2194972
+    },
+    {
+      "path": "lund/barcelona_cath/openmvg_rs_blind/pca.png",
+      "bytes": 109010
+    },
+    {
+      "path": "lund/barcelona_cath/openmvg_rs_calib/pca.png",
+      "bytes": 108031
+    },
+    {
+      "path": "lund/barcelona_cath/pomvg_v220_blind_auto/pca.png",
+      "bytes": 112829
+    },
+    {
+      "path": "lund/barcelona_cath/pomvg_v220_calib_auto/pca.png",
+      "bytes": 112716
+    },
+    {
+      "path": "lund/barcelona_cath_dome/cloud3d.js",
+      "bytes": 1971573
+    },
+    {
+      "path": "lund/barcelona_cath_dome/openmvg_rs_blind/pca.png",
+      "bytes": 67188
+    },
+    {
+      "path": "lund/barcelona_cath_dome/openmvg_rs_calib/pca.png",
+      "bytes": 62505
+    },
+    {
+      "path": "lund/barcelona_cath_dome/pomvg_v220_blind_auto/pca.png",
+      "bytes": 64278
+    },
+    {
+      "path": "lund/barcelona_cath_dome/pomvg_v220_calib_auto/pca.png",
+      "bytes": 64344
+    },
+    {
+      "path": "lund/barcelona_modern_museum_ceiling/cloud3d.js",
+      "bytes": 2186868
+    },
+    {
+      "path": "lund/barcelona_modern_museum_ceiling/openmvg_rs_blind/pca.png",
+      "bytes": 121026
+    },
+    {
+      "path": "lund/barcelona_modern_museum_ceiling/openmvg_rs_calib/pca.png",
+      "bytes": 120505
+    },
+    {
+      "path": "lund/barcelona_modern_museum_ceiling/pomvg_v220_blind_auto/pca.png",
+      "bytes": 131564
+    },
+    {
+      "path": "lund/barcelona_modern_museum_ceiling/pomvg_v220_calib_auto/pca.png",
+      "bytes": 131375
+    },
+    {
+      "path": "lund/basilica_di_san_petronio/cloud3d.js",
+      "bytes": 2223394
+    },
+    {
+      "path": "lund/basilica_di_san_petronio/openmvg_rs_blind/pca.png",
+      "bytes": 66966
+    },
+    {
+      "path": "lund/basilica_di_san_petronio/openmvg_rs_calib/pca.png",
+      "bytes": 67984
+    },
+    {
+      "path": "lund/basilica_di_san_petronio/pomvg_v220_blind_auto/pca.png",
+      "bytes": 67307
+    },
+    {
+      "path": "lund/basilica_di_san_petronio/pomvg_v220_calib_auto/pca.png",
+      "bytes": 67390
+    },
+    {
+      "path": "lund/buddah/cloud3d.js",
+      "bytes": 2221482
+    },
+    {
+      "path": "lund/buddah/openmvg_rs_blind/pca.png",
+      "bytes": 73239
+    },
+    {
+      "path": "lund/buddah/openmvg_rs_calib/pca.png",
+      "bytes": 72858
+    },
+    {
+      "path": "lund/buddah/pomvg_v220_blind_auto/pca.png",
+      "bytes": 65392
+    },
+    {
+      "path": "lund/buddah/pomvg_v220_calib_auto/pca.png",
+      "bytes": 66669
+    },
+    {
+      "path": "lund/carlsten/cloud3d.js",
+      "bytes": 2212280
+    },
+    {
+      "path": "lund/carlsten/openmvg_rs_blind/pca.png",
+      "bytes": 59068
+    },
+    {
+      "path": "lund/carlsten/openmvg_rs_calib/pca.png",
+      "bytes": 48468
+    },
+    {
+      "path": "lund/carlsten/pomvg_v220_blind_auto/pca.png",
+      "bytes": 63491
+    },
+    {
+      "path": "lund/carlsten/pomvg_v220_calib_auto/pca.png",
+      "bytes": 63979
+    },
+    {
+      "path": "lund/de_guerre/cloud3d.js",
+      "bytes": 981220
+    },
+    {
+      "path": "lund/de_guerre/openmvg_rs_blind/pca.png",
+      "bytes": 64513
+    },
+    {
+      "path": "lund/de_guerre/openmvg_rs_calib/pca.png",
+      "bytes": 63966
+    },
+    {
+      "path": "lund/de_guerre/pomvg_v220_blind_auto/pca.png",
+      "bytes": 60560
+    },
+    {
+      "path": "lund/de_guerre/pomvg_v220_calib_auto/pca.png",
+      "bytes": 63035
+    },
+    {
+      "path": "lund/dkyrkan4/cloud3d.js",
+      "bytes": 1103606
+    },
+    {
+      "path": "lund/dkyrkan4/pomvg_v220_blind_auto/pca.png",
+      "bytes": 71575
+    },
+    {
+      "path": "lund/dkyrkan4/pomvg_v220_calib_auto/pca.png",
+      "bytes": 75899
+    },
+    {
+      "path": "lund/doge_palace/cloud3d.js",
+      "bytes": 2207381
+    },
+    {
+      "path": "lund/doge_palace/openmvg_rs_blind/pca.png",
+      "bytes": 78944
+    },
+    {
+      "path": "lund/doge_palace/openmvg_rs_calib/pca.png",
+      "bytes": 79428
+    },
+    {
+      "path": "lund/doge_palace/pomvg_v220_blind_auto/pca.png",
+      "bytes": 79722
+    },
+    {
+      "path": "lund/doge_palace/pomvg_v220_calib_auto/pca.png",
+      "bytes": 80076
+    },
+    {
+      "path": "lund/doge_palace_council_chamber/cloud3d.js",
+      "bytes": 2194854
+    },
+    {
+      "path": "lund/doge_palace_council_chamber/openmvg_rs_blind/pca.png",
+      "bytes": 190681
+    },
+    {
+      "path": "lund/doge_palace_council_chamber/openmvg_rs_calib/pca.png",
+      "bytes": 186065
+    },
+    {
+      "path": "lund/doge_palace_council_chamber/pomvg_v220_blind_auto/pca.png",
+      "bytes": 197066
+    },
+    {
+      "path": "lund/doge_palace_council_chamber/pomvg_v220_calib_auto/pca.png",
+      "bytes": 197528
+    },
+    {
+      "path": "lund/doge_palace_room1/cloud3d.js",
+      "bytes": 1669890
+    },
+    {
+      "path": "lund/doge_palace_room1/openmvg_rs_blind/pca.png",
+      "bytes": 111135
+    },
+    {
+      "path": "lund/doge_palace_room1/openmvg_rs_calib/pca.png",
+      "bytes": 110248
+    },
+    {
+      "path": "lund/doge_palace_room1/pomvg_v220_blind_auto/pca.png",
+      "bytes": 110241
+    },
+    {
+      "path": "lund/doge_palace_room1/pomvg_v220_calib_auto/pca.png",
+      "bytes": 110608
+    },
+    {
+      "path": "lund/doge_palace_room2/cloud3d.js",
+      "bytes": 1640251
+    },
+    {
+      "path": "lund/doge_palace_room2/openmvg_rs_blind/pca.png",
+      "bytes": 92460
+    },
+    {
+      "path": "lund/doge_palace_room2/openmvg_rs_calib/pca.png",
+      "bytes": 91219
+    },
+    {
+      "path": "lund/doge_palace_room2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 95731
+    },
+    {
+      "path": "lund/doge_palace_room2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 95837
+    },
+    {
+      "path": "lund/doge_palace_room3/cloud3d.js",
+      "bytes": 1848829
+    },
+    {
+      "path": "lund/doge_palace_room3/openmvg_rs_blind/pca.png",
+      "bytes": 110214
+    },
+    {
+      "path": "lund/doge_palace_room3/openmvg_rs_calib/pca.png",
+      "bytes": 108420
+    },
+    {
+      "path": "lund/doge_palace_room3/pomvg_v220_blind_auto/pca.png",
+      "bytes": 92508
+    },
+    {
+      "path": "lund/doge_palace_room3/pomvg_v220_calib_auto/pca.png",
+      "bytes": 93004
+    },
+    {
+      "path": "lund/doge_palace_room4/cloud3d.js",
+      "bytes": 2171910
+    },
+    {
+      "path": "lund/doge_palace_room4/openmvg_rs_blind/pca.png",
+      "bytes": 100431
+    },
+    {
+      "path": "lund/doge_palace_room4/openmvg_rs_calib/pca.png",
+      "bytes": 97857
+    },
+    {
+      "path": "lund/doge_palace_room4/pomvg_v220_blind_auto/pca.png",
+      "bytes": 102158
+    },
+    {
+      "path": "lund/doge_palace_room4/pomvg_v220_calib_auto/pca.png",
+      "bytes": 102074
+    },
+    {
+      "path": "lund/doge_palace_room5/cloud3d.js",
+      "bytes": 1193085
+    },
+    {
+      "path": "lund/doge_palace_room5/openmvg_rs_blind/pca.png",
+      "bytes": 97509
+    },
+    {
+      "path": "lund/doge_palace_room5/openmvg_rs_calib/pca.png",
+      "bytes": 94348
+    },
+    {
+      "path": "lund/doge_palace_room5/pomvg_v220_blind_auto/pca.png",
+      "bytes": 79053
+    },
+    {
+      "path": "lund/doge_palace_room5/pomvg_v220_calib_auto/pca.png",
+      "bytes": 91161
+    },
+    {
+      "path": "lund/doge_palace_staircase1/cloud3d.js",
+      "bytes": 648963
+    },
+    {
+      "path": "lund/doge_palace_staircase1/openmvg_rs_blind/pca.png",
+      "bytes": 28890
+    },
+    {
+      "path": "lund/doge_palace_staircase1/openmvg_rs_calib/pca.png",
+      "bytes": 30217
+    },
+    {
+      "path": "lund/doge_palace_staircase1/pomvg_v220_blind_auto/pca.png",
+      "bytes": 30455
+    },
+    {
+      "path": "lund/doge_palace_staircase1/pomvg_v220_calib_auto/pca.png",
+      "bytes": 30532
+    },
+    {
+      "path": "lund/doge_palace_staircase2/cloud3d.js",
+      "bytes": 944479
+    },
+    {
+      "path": "lund/doge_palace_staircase2/openmvg_rs_blind/pca.png",
+      "bytes": 58984
+    },
+    {
+      "path": "lund/doge_palace_staircase2/openmvg_rs_calib/pca.png",
+      "bytes": 59410
+    },
+    {
+      "path": "lund/doge_palace_staircase2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 57760
+    },
+    {
+      "path": "lund/doge_palace_staircase2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 61511
+    },
+    {
+      "path": "lund/door/cloud3d.js",
+      "bytes": 622875
+    },
+    {
+      "path": "lund/door/openmvg_rs_blind/pca.png",
+      "bytes": 60640
+    },
+    {
+      "path": "lund/door/openmvg_rs_calib/pca.png",
+      "bytes": 60030
+    },
+    {
+      "path": "lund/door/pomvg_v220_blind_auto/pca.png",
+      "bytes": 61526
+    },
+    {
+      "path": "lund/door/pomvg_v220_calib_auto/pca.png",
+      "bytes": 61728
+    },
+    {
+      "path": "lund/duomo/cloud3d.js",
+      "bytes": 1104656
+    },
+    {
+      "path": "lund/duomo/pomvg_v220_blind_auto/pca.png",
+      "bytes": 88496
+    },
+    {
+      "path": "lund/duomo/pomvg_v220_calib_auto/pca.png",
+      "bytes": 88905
+    },
+    {
+      "path": "lund/eglise/cloud3d.js",
+      "bytes": 1194536
+    },
+    {
+      "path": "lund/eglise/openmvg_rs_blind/pca.png",
+      "bytes": 31677
+    },
+    {
+      "path": "lund/eglise/openmvg_rs_calib/pca.png",
+      "bytes": 35276
+    },
+    {
+      "path": "lund/eglise/pomvg_v220_blind_auto/pca.png",
+      "bytes": 38048
+    },
+    {
+      "path": "lund/eglise/pomvg_v220_calib_auto/pca.png",
+      "bytes": 38507
+    },
+    {
+      "path": "lund/eglise_int/cloud3d.js",
+      "bytes": 1104202
+    },
+    {
+      "path": "lund/eglise_int/pomvg_v220_blind_auto/pca.png",
+      "bytes": 113477
+    },
+    {
+      "path": "lund/eglise_int/pomvg_v220_calib_auto/pca.png",
+      "bytes": 112511
+    },
+    {
+      "path": "lund/filbyter/cloud3d.js",
+      "bytes": 547066
+    },
+    {
+      "path": "lund/filbyter/openmvg_rs_blind/pca.png",
+      "bytes": 28297
+    },
+    {
+      "path": "lund/filbyter/openmvg_rs_calib/pca.png",
+      "bytes": 28574
+    },
+    {
+      "path": "lund/filbyter/pomvg_v220_blind_auto/pca.png",
+      "bytes": 31102
+    },
+    {
+      "path": "lund/filbyter/pomvg_v220_calib_auto/pca.png",
+      "bytes": 31014
+    },
+    {
+      "path": "lund/fine_arts_palace/cloud3d.js",
+      "bytes": 2019827
+    },
+    {
+      "path": "lund/fine_arts_palace/openmvg_rs_blind/pca.png",
+      "bytes": 78859
+    },
+    {
+      "path": "lund/fine_arts_palace/openmvg_rs_calib/pca.png",
+      "bytes": 78750
+    },
+    {
+      "path": "lund/fine_arts_palace/pomvg_v220_blind_auto/pca.png",
+      "bytes": 62481
+    },
+    {
+      "path": "lund/fine_arts_palace/pomvg_v220_calib_auto/pca.png",
+      "bytes": 64001
+    },
+    {
+      "path": "lund/fountain/cloud3d.js",
+      "bytes": 580908
+    },
+    {
+      "path": "lund/fountain/openmvg_rs_blind/pca.png",
+      "bytes": 43989
+    },
+    {
+      "path": "lund/fountain/openmvg_rs_calib/pca.png",
+      "bytes": 43860
+    },
+    {
+      "path": "lund/fountain/pomvg_v220_blind_auto/pca.png",
+      "bytes": 43110
+    },
+    {
+      "path": "lund/fountain/pomvg_v220_calib_auto/pca.png",
+      "bytes": 43750
+    },
+    {
+      "path": "lund/gbg/cloud3d.js",
+      "bytes": 1376328
+    },
+    {
+      "path": "lund/gbg/openmvg_rs_blind/pca.png",
+      "bytes": 67719
+    },
+    {
+      "path": "lund/gbg/openmvg_rs_calib/pca.png",
+      "bytes": 67984
+    },
+    {
+      "path": "lund/gbg/pomvg_v220_blind_auto/pca.png",
+      "bytes": 58543
+    },
+    {
+      "path": "lund/gbg/pomvg_v220_calib_auto/pca.png",
+      "bytes": 58631
+    },
+    {
+      "path": "lund/golden_statue/cloud3d.js",
+      "bytes": 613167
+    },
+    {
+      "path": "lund/golden_statue/openmvg_rs_blind/pca.png",
+      "bytes": 59350
+    },
+    {
+      "path": "lund/golden_statue/openmvg_rs_calib/pca.png",
+      "bytes": 58910
+    },
+    {
+      "path": "lund/golden_statue/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52297
+    },
+    {
+      "path": "lund/golden_statue/pomvg_v220_calib_auto/pca.png",
+      "bytes": 53007
+    },
+    {
+      "path": "lund/kings_college_front/cloud3d.js",
+      "bytes": 2222303
+    },
+    {
+      "path": "lund/kings_college_front/openmvg_rs_blind/pca.png",
+      "bytes": 51498
+    },
+    {
+      "path": "lund/kings_college_front/openmvg_rs_calib/pca.png",
+      "bytes": 48793
+    },
+    {
+      "path": "lund/kings_college_front/pomvg_v220_blind_auto/pca.png",
+      "bytes": 41930
+    },
+    {
+      "path": "lund/kings_college_front/pomvg_v220_calib_auto/pca.png",
+      "bytes": 41930
+    },
+    {
+      "path": "lund/kings_college_int/cloud3d.js",
+      "bytes": 2227509
+    },
+    {
+      "path": "lund/kings_college_int/openmvg_rs_blind/pca.png",
+      "bytes": 102744
+    },
+    {
+      "path": "lund/kings_college_int/openmvg_rs_calib/pca.png",
+      "bytes": 102481
+    },
+    {
+      "path": "lund/kings_college_int/pomvg_v220_blind_auto/pca.png",
+      "bytes": 96519
+    },
+    {
+      "path": "lund/kings_college_int/pomvg_v220_calib_auto/pca.png",
+      "bytes": 97463
+    },
+    {
+      "path": "lund/kronan/cloud3d.js",
+      "bytes": 2101583
+    },
+    {
+      "path": "lund/kronan/openmvg_rs_blind/pca.png",
+      "bytes": 93603
+    },
+    {
+      "path": "lund/kronan/openmvg_rs_calib/pca.png",
+      "bytes": 91824
+    },
+    {
+      "path": "lund/kronan/pomvg_v220_blind_auto/pca.png",
+      "bytes": 90723
+    },
+    {
+      "path": "lund/kronan/pomvg_v220_calib_auto/pca.png",
+      "bytes": 91010
+    },
+    {
+      "path": "lund/lejonet/cloud3d.js",
+      "bytes": 2230459
+    },
+    {
+      "path": "lund/lejonet/openmvg_rs_blind/pca.png",
+      "bytes": 83289
+    },
+    {
+      "path": "lund/lejonet/openmvg_rs_calib/pca.png",
+      "bytes": 85495
+    },
+    {
+      "path": "lund/lejonet/pomvg_v220_blind_auto/pca.png",
+      "bytes": 75497
+    },
+    {
+      "path": "lund/lejonet/pomvg_v220_calib_auto/pca.png",
+      "bytes": 74818
+    },
+    {
+      "path": "lund/linkoping_dkyrka/cloud3d.js",
+      "bytes": 2211728
+    },
+    {
+      "path": "lund/linkoping_dkyrka/openmvg_rs_blind/pca.png",
+      "bytes": 76223
+    },
+    {
+      "path": "lund/linkoping_dkyrka/openmvg_rs_calib/pca.png",
+      "bytes": 75130
+    },
+    {
+      "path": "lund/linkoping_dkyrka/pomvg_v220_blind_auto/pca.png",
+      "bytes": 65392
+    },
+    {
+      "path": "lund/linkoping_dkyrka/pomvg_v220_calib_auto/pca.png",
+      "bytes": 65393
+    },
+    {
+      "path": "lund/nijo/cloud3d.js",
+      "bytes": 1306859
+    },
+    {
+      "path": "lund/nijo/openmvg_rs_blind/pca.png",
+      "bytes": 38349
+    },
+    {
+      "path": "lund/nijo/openmvg_rs_calib/pca.png",
+      "bytes": 38559
+    },
+    {
+      "path": "lund/nijo/pomvg_v220_blind_auto/pca.png",
+      "bytes": 67624
+    },
+    {
+      "path": "lund/nijo/pomvg_v220_calib_auto/pca.png",
+      "bytes": 77124
+    },
+    {
+      "path": "lund/nikolaiI/cloud3d.js",
+      "bytes": 1090271
+    },
+    {
+      "path": "lund/nikolaiI/pomvg_v220_blind_auto/pca.png",
+      "bytes": 65822
+    },
+    {
+      "path": "lund/nikolaiI/pomvg_v220_calib_auto/pca.png",
+      "bytes": 66366
+    },
+    {
+      "path": "lund/orebro/cloud3d.js",
+      "bytes": 1104734
+    },
+    {
+      "path": "lund/orebro/pomvg_v220_blind_auto/pca.png",
+      "bytes": 90067
+    },
+    {
+      "path": "lund/orebro/pomvg_v220_calib_auto/pca.png",
+      "bytes": 90089
+    },
+    {
+      "path": "lund/park_gate/cloud3d.js",
+      "bytes": 838849
+    },
+    {
+      "path": "lund/park_gate/openmvg_rs_blind/pca.png",
+      "bytes": 42776
+    },
+    {
+      "path": "lund/park_gate/openmvg_rs_calib/pca.png",
+      "bytes": 42868
+    },
+    {
+      "path": "lund/park_gate/pomvg_v220_blind_auto/pca.png",
+      "bytes": 33223
+    },
+    {
+      "path": "lund/park_gate/pomvg_v220_calib_auto/pca.png",
+      "bytes": 35975
+    },
+    {
+      "path": "lund/plaza_de_armas/cloud3d.js",
+      "bytes": 1551961
+    },
+    {
+      "path": "lund/plaza_de_armas/openmvg_rs_blind/pca.png",
+      "bytes": 43054
+    },
+    {
+      "path": "lund/plaza_de_armas/openmvg_rs_calib/pca.png",
+      "bytes": 42988
+    },
+    {
+      "path": "lund/plaza_de_armas/pomvg_v220_blind_auto/pca.png",
+      "bytes": 39745
+    },
+    {
+      "path": "lund/plaza_de_armas/pomvg_v220_calib_auto/pca.png",
+      "bytes": 40268
+    },
+    {
+      "path": "lund/porta_san_donato/cloud3d.js",
+      "bytes": 2024585
+    },
+    {
+      "path": "lund/porta_san_donato/openmvg_rs_blind/pca.png",
+      "bytes": 55584
+    },
+    {
+      "path": "lund/porta_san_donato/openmvg_rs_calib/pca.png",
+      "bytes": 54809
+    },
+    {
+      "path": "lund/porta_san_donato/pomvg_v220_blind_auto/pca.png",
+      "bytes": 43123
+    },
+    {
+      "path": "lund/porta_san_donato/pomvg_v220_calib_auto/pca.png",
+      "bytes": 43264
+    },
+    {
+      "path": "lund/pumpkin/cloud3d.js",
+      "bytes": 2198390
+    },
+    {
+      "path": "lund/pumpkin/openmvg_rs_blind/pca.png",
+      "bytes": 128247
+    },
+    {
+      "path": "lund/pumpkin/openmvg_rs_calib/pca.png",
+      "bytes": 127891
+    },
+    {
+      "path": "lund/pumpkin/pomvg_v220_blind_auto/pca.png",
+      "bytes": 131922
+    },
+    {
+      "path": "lund/pumpkin/pomvg_v220_calib_auto/pca.png",
+      "bytes": 130802
+    },
+    {
+      "path": "lund/round_church/cloud3d.js",
+      "bytes": 1413038
+    },
+    {
+      "path": "lund/round_church/openmvg_rs_blind/pca.png",
+      "bytes": 45087
+    },
+    {
+      "path": "lund/round_church/openmvg_rs_calib/pca.png",
+      "bytes": 44985
+    },
+    {
+      "path": "lund/round_church/pomvg_v220_blind_auto/pca.png",
+      "bytes": 38888
+    },
+    {
+      "path": "lund/round_church/pomvg_v220_calib_auto/pca.png",
+      "bytes": 39795
+    },
+    {
+      "path": "lund/san_marco/cloud3d.js",
+      "bytes": 1104185
+    },
+    {
+      "path": "lund/san_marco/pomvg_v220_blind_auto/pca.png",
+      "bytes": 56753
+    },
+    {
+      "path": "lund/san_marco/pomvg_v220_calib_auto/pca.png",
+      "bytes": 55965
+    },
+    {
+      "path": "lund/smolny/cloud3d.js",
+      "bytes": 1012956
+    },
+    {
+      "path": "lund/smolny/openmvg_rs_blind/pca.png",
+      "bytes": 51060
+    },
+    {
+      "path": "lund/smolny/openmvg_rs_calib/pca.png",
+      "bytes": 50356
+    },
+    {
+      "path": "lund/smolny/pomvg_v220_blind_auto/pca.png",
+      "bytes": 45526
+    },
+    {
+      "path": "lund/smolny/pomvg_v220_calib_auto/pca.png",
+      "bytes": 46226
+    },
+    {
+      "path": "lund/spilled_blood/cloud3d.js",
+      "bytes": 1105408
+    },
+    {
+      "path": "lund/spilled_blood/pomvg_v220_blind_auto/pca.png",
+      "bytes": 97688
+    },
+    {
+      "path": "lund/spilled_blood/pomvg_v220_calib_auto/pca.png",
+      "bytes": 98159
+    },
+    {
+      "path": "lund/urbanII/cloud3d.js",
+      "bytes": 1745877
+    },
+    {
+      "path": "lund/urbanII/openmvg_rs_blind/pca.png",
+      "bytes": 46707
+    },
+    {
+      "path": "lund/urbanII/openmvg_rs_calib/pca.png",
+      "bytes": 47031
+    },
+    {
+      "path": "lund/urbanII/pomvg_v220_blind_auto/pca.png",
+      "bytes": 61913
+    },
+    {
+      "path": "lund/urbanII/pomvg_v220_calib_auto/pca.png",
+      "bytes": 60946
+    },
+    {
+      "path": "lund/uwo2/cloud3d.js",
+      "bytes": 2226052
+    },
+    {
+      "path": "lund/uwo2/openmvg_rs_blind/pca.png",
+      "bytes": 102265
+    },
+    {
+      "path": "lund/uwo2/openmvg_rs_calib/pca.png",
+      "bytes": 105942
+    },
+    {
+      "path": "lund/uwo2/pomvg_v220_blind_auto/pca.png",
+      "bytes": 83774
+    },
+    {
+      "path": "lund/uwo2/pomvg_v220_calib_auto/pca.png",
+      "bytes": 83958
+    },
+    {
+      "path": "lund/vasa_statue/cloud3d.js",
+      "bytes": 506344
+    },
+    {
+      "path": "lund/vasa_statue/openmvg_rs_blind/pca.png",
+      "bytes": 28274
+    },
+    {
+      "path": "lund/vasa_statue/openmvg_rs_calib/pca.png",
+      "bytes": 28348
+    },
+    {
+      "path": "lund/vasa_statue/pomvg_v220_blind_auto/pca.png",
+      "bytes": 32334
+    },
+    {
+      "path": "lund/vasa_statue/pomvg_v220_calib_auto/pca.png",
+      "bytes": 32327
+    },
+    {
+      "path": "lund/vercingetorix/cloud3d.js",
+      "bytes": 334045
+    },
+    {
+      "path": "lund/vercingetorix/openmvg_rs_blind/pca.png",
+      "bytes": 57659
+    },
+    {
+      "path": "lund/vercingetorix/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52880
+    },
+    {
+      "path": "lund/vercingetorix/pomvg_v220_calib_auto/pca.png",
+      "bytes": 57772
+    },
+    {
+      "path": "lund/ystad_kloster/cloud3d.js",
+      "bytes": 2215946
+    },
+    {
+      "path": "lund/ystad_kloster/openmvg_rs_blind/pca.png",
+      "bytes": 165478
+    },
+    {
+      "path": "lund/ystad_kloster/openmvg_rs_calib/pca.png",
+      "bytes": 165330
+    },
+    {
+      "path": "lund/ystad_kloster/pomvg_v220_blind_auto/pca.png",
+      "bytes": 158267
+    },
+    {
+      "path": "lund/ystad_kloster/pomvg_v220_calib_auto/pca.png",
+      "bytes": 158459
+    },
+    {
+      "path": "mipnerf360/bicycle/cloud3d.js",
+      "bytes": 1648279
+    },
+    {
+      "path": "mipnerf360/bicycle/openmvg_rs_calib/pca.png",
+      "bytes": 104760
+    },
+    {
+      "path": "mipnerf360/bicycle/pomvg_v220_blind_auto/pca.png",
+      "bytes": 91251
+    },
+    {
+      "path": "mipnerf360/bicycle/pomvg_v220_calib_auto/pca.png",
+      "bytes": 91443
+    },
+    {
+      "path": "mipnerf360/bonsai/cloud3d.js",
+      "bytes": 1660172
+    },
+    {
+      "path": "mipnerf360/bonsai/openmvg_rs_calib/pca.png",
+      "bytes": 59246
+    },
+    {
+      "path": "mipnerf360/bonsai/pomvg_v220_blind_auto/pca.png",
+      "bytes": 51507
+    },
+    {
+      "path": "mipnerf360/bonsai/pomvg_v220_calib_auto/pca.png",
+      "bytes": 51275
+    },
+    {
+      "path": "mipnerf360/counter/cloud3d.js",
+      "bytes": 2206510
+    },
+    {
+      "path": "mipnerf360/counter/openmvg_rs_blind/pca.png",
+      "bytes": 159868
+    },
+    {
+      "path": "mipnerf360/counter/openmvg_rs_calib/pca.png",
+      "bytes": 160905
+    },
+    {
+      "path": "mipnerf360/counter/pomvg_v220_blind_auto/pca.png",
+      "bytes": 136926
+    },
+    {
+      "path": "mipnerf360/counter/pomvg_v220_calib_auto/pca.png",
+      "bytes": 136664
+    },
+    {
+      "path": "mipnerf360/flowers/cloud3d.js",
+      "bytes": 1092368
+    },
+    {
+      "path": "mipnerf360/flowers/openmvg_rs_calib/pca.png",
+      "bytes": 82652
+    },
+    {
+      "path": "mipnerf360/flowers/pomvg_v220_blind_auto/pca.png",
+      "bytes": 53376
+    },
+    {
+      "path": "mipnerf360/flowers/pomvg_v220_calib_auto/pca.png",
+      "bytes": 52292
+    },
+    {
+      "path": "mipnerf360/garden/cloud3d.js",
+      "bytes": 1647406
+    },
+    {
+      "path": "mipnerf360/garden/openmvg_rs_calib/pca.png",
+      "bytes": 160943
+    },
+    {
+      "path": "mipnerf360/garden/pomvg_v220_blind_auto/pca.png",
+      "bytes": 148427
+    },
+    {
+      "path": "mipnerf360/garden/pomvg_v220_calib_auto/pca.png",
+      "bytes": 148002
+    },
+    {
+      "path": "mipnerf360/kitchen/cloud3d.js",
+      "bytes": 2213839
+    },
+    {
+      "path": "mipnerf360/kitchen/openmvg_rs_blind/pca.png",
+      "bytes": 191285
+    },
+    {
+      "path": "mipnerf360/kitchen/openmvg_rs_calib/pca.png",
+      "bytes": 192103
+    },
+    {
+      "path": "mipnerf360/kitchen/pomvg_v220_blind_auto/pca.png",
+      "bytes": 194643
+    },
+    {
+      "path": "mipnerf360/kitchen/pomvg_v220_calib_auto/pca.png",
+      "bytes": 193658
+    },
+    {
+      "path": "mipnerf360/room/cloud3d.js",
+      "bytes": 2219680
+    },
+    {
+      "path": "mipnerf360/room/openmvg_rs_blind/pca.png",
+      "bytes": 98158
+    },
+    {
+      "path": "mipnerf360/room/openmvg_rs_calib/pca.png",
+      "bytes": 98697
+    },
+    {
+      "path": "mipnerf360/room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 84586
+    },
+    {
+      "path": "mipnerf360/room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 84736
+    },
+    {
+      "path": "mipnerf360/stump/cloud3d.js",
+      "bytes": 1243213
+    },
+    {
+      "path": "mipnerf360/stump/openmvg_rs_calib/pca.png",
+      "bytes": 84676
+    },
+    {
+      "path": "mipnerf360/stump/pomvg_v220_blind_auto/pca.png",
+      "bytes": 67619
+    },
+    {
+      "path": "mipnerf360/stump/pomvg_v220_calib_auto/pca.png",
+      "bytes": 67652
+    },
+    {
+      "path": "mipnerf360/treehill/cloud3d.js",
+      "bytes": 1340958
+    },
+    {
+      "path": "mipnerf360/treehill/openmvg_rs_calib/pca.png",
+      "bytes": 77812
+    },
+    {
+      "path": "mipnerf360/treehill/pomvg_v220_blind_auto/pca.png",
+      "bytes": 88704
+    },
+    {
+      "path": "mipnerf360/treehill/pomvg_v220_calib_auto/pca.png",
+      "bytes": 87917
+    },
+    {
+      "path": "nrgbd/breakfast_room/cloud3d.js",
+      "bytes": 342362
+    },
+    {
+      "path": "nrgbd/breakfast_room/openmvg_rs_calib/pca.png",
+      "bytes": 27296
+    },
+    {
+      "path": "nrgbd/breakfast_room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 52391
+    },
+    {
+      "path": "nrgbd/breakfast_room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 51866
+    },
+    {
+      "path": "nrgbd/complete_kitchen/cloud3d.js",
+      "bytes": 631713
+    },
+    {
+      "path": "nrgbd/complete_kitchen/openmvg_rs_calib/pca.png",
+      "bytes": 24112
+    },
+    {
+      "path": "nrgbd/complete_kitchen/pomvg_v220_blind_auto/pca.png",
+      "bytes": 59527
+    },
+    {
+      "path": "nrgbd/complete_kitchen/pomvg_v220_calib_auto/pca.png",
+      "bytes": 59894
+    },
+    {
+      "path": "nrgbd/green_room/cloud3d.js",
+      "bytes": 246593
+    },
+    {
+      "path": "nrgbd/green_room/openmvg_rs_calib/pca.png",
+      "bytes": 16251
+    },
+    {
+      "path": "nrgbd/green_room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 30360
+    },
+    {
+      "path": "nrgbd/green_room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 30432
+    },
+    {
+      "path": "nrgbd/grey_white_room/cloud3d.js",
+      "bytes": 344554
+    },
+    {
+      "path": "nrgbd/grey_white_room/openmvg_rs_calib/pca.png",
+      "bytes": 21394
+    },
+    {
+      "path": "nrgbd/grey_white_room/pomvg_v220_blind_auto/pca.png",
+      "bytes": 40199
+    },
+    {
+      "path": "nrgbd/grey_white_room/pomvg_v220_calib_auto/pca.png",
+      "bytes": 40937
+    },
+    {
+      "path": "nrgbd/kitchen/cloud3d.js",
+      "bytes": 660645
+    },
+    {
+      "path": "nrgbd/kitchen/openmvg_rs_calib/pca.png",
+      "bytes": 37748
+    },
+    {
+      "path": "nrgbd/kitchen/pomvg_v220_blind_auto/pca.png",
+      "bytes": 89624
+    },
+    {
+      "path": "nrgbd/kitchen/pomvg_v220_calib_auto/pca.png",
+      "bytes": 89173
+    },
+    {
+      "path": "nrgbd/morning_apartment/cloud3d.js",
+      "bytes": 461643
+    },
+    {
+      "path": "nrgbd/morning_apartment/openmvg_rs_calib/pca.png",
+      "bytes": 24088
+    },
+    {
+      "path": "nrgbd/morning_apartment/pomvg_v220_blind_auto/pca.png",
+      "bytes": 55847
+    },
+    {
+      "path": "nrgbd/morning_apartment/pomvg_v220_calib_auto/pca.png",
+      "bytes": 56201
+    },
+    {
+      "path": "nrgbd/staircase/cloud3d.js",
+      "bytes": 857259
+    },
+    {
+      "path": "nrgbd/staircase/openmvg_rs_calib/pca.png",
+      "bytes": 42845
+    },
+    {
+      "path": "nrgbd/staircase/pomvg_v220_blind_auto/pca.png",
+      "bytes": 92363
+    },
+    {
+      "path": "nrgbd/staircase/pomvg_v220_calib_auto/pca.png",
+      "bytes": 92244
+    },
+    {
+      "path": "nrgbd/thin_geometry/cloud3d.js",
+      "bytes": 202846
+    },
+    {
+      "path": "nrgbd/thin_geometry/openmvg_rs_calib/pca.png",
+      "bytes": 12693
+    },
+    {
+      "path": "nrgbd/thin_geometry/pomvg_v220_blind_auto/pca.png",
+      "bytes": 21308
+    },
+    {
+      "path": "nrgbd/thin_geometry/pomvg_v220_calib_auto/pca.png",
+      "bytes": 21547
+    },
+    {
+      "path": "nrgbd/whiteroom/cloud3d.js",
+      "bytes": 594172
+    },
+    {
+      "path": "nrgbd/whiteroom/openmvg_rs_calib/pca.png",
+      "bytes": 40656
+    },
+    {
+      "path": "nrgbd/whiteroom/pomvg_v220_blind_auto/pca.png",
+      "bytes": 79650
+    },
+    {
+      "path": "nrgbd/whiteroom/pomvg_v220_calib_auto/pca.png",
+      "bytes": 79572
+    },
+    {
+      "path": "onedsfm/Alamo/cloud3d.js",
+      "bytes": 557111
+    },
+    {
+      "path": "onedsfm/Alamo/pomvg_v220_auto/pca.png",
+      "bytes": 59426
+    },
+    {
+      "path": "onedsfm/Ellis_Island/cloud3d.js",
+      "bytes": 557940
+    },
+    {
+      "path": "onedsfm/Ellis_Island/pomvg_v220_auto/pca.png",
+      "bytes": 237100
+    },
+    {
+      "path": "onedsfm/Gendarmenmarkt/cloud3d.js",
+      "bytes": 553733
+    },
+    {
+      "path": "onedsfm/Gendarmenmarkt/pomvg_v220_auto/pca.png",
+      "bytes": 64740
+    },
+    {
+      "path": "onedsfm/Madrid_Metropolis/cloud3d.js",
+      "bytes": 558064
+    },
+    {
+      "path": "onedsfm/Madrid_Metropolis/pomvg_v220_auto/pca.png",
+      "bytes": 44873
+    },
+    {
+      "path": "onedsfm/Montreal_Notre_Dame/cloud3d.js",
+      "bytes": 559829
+    },
+    {
+      "path": "onedsfm/Montreal_Notre_Dame/pomvg_v220_auto/pca.png",
+      "bytes": 52387
+    },
+    {
+      "path": "onedsfm/NYC_Library/cloud3d.js",
+      "bytes": 562290
+    },
+    {
+      "path": "onedsfm/NYC_Library/pomvg_v220_auto/pca.png",
+      "bytes": 81084
+    },
+    {
+      "path": "onedsfm/Notre_Dame/cloud3d.js",
+      "bytes": 555976
+    },
+    {
+      "path": "onedsfm/Notre_Dame/pomvg_v220_auto/pca.png",
+      "bytes": 194339
+    },
+    {
+      "path": "onedsfm/Piazza_del_Popolo/cloud3d.js",
+      "bytes": 554474
+    },
+    {
+      "path": "onedsfm/Piazza_del_Popolo/pomvg_v220_auto/pca.png",
+      "bytes": 42971
+    },
+    {
+      "path": "onedsfm/Piccadilly/cloud3d.js",
+      "bytes": 552682
+    },
+    {
+      "path": "onedsfm/Piccadilly/pomvg_v220_auto/pca.png",
+      "bytes": 56969
+    },
+    {
+      "path": "onedsfm/Roman_Forum/cloud3d.js",
+      "bytes": 552946
+    },
+    {
+      "path": "onedsfm/Roman_Forum/pomvg_v220_auto/pca.png",
+      "bytes": 50469
+    },
+    {
+      "path": "onedsfm/Tower_of_London/cloud3d.js",
+      "bytes": 553955
+    },
+    {
+      "path": "onedsfm/Tower_of_London/pomvg_v220_auto/pca.png",
+      "bytes": 40356
+    },
+    {
+      "path": "onedsfm/Trafalgar/cloud3d.js",
+      "bytes": 551989
+    },
+    {
+      "path": "onedsfm/Trafalgar/pomvg_v220_auto/pca.png",
+      "bytes": 64505
+    },
+    {
+      "path": "onedsfm/Union_Square/cloud3d.js",
+      "bytes": 552820
+    },
+    {
+      "path": "onedsfm/Union_Square/pomvg_v220_auto/pca.png",
+      "bytes": 34023
+    },
+    {
+      "path": "onedsfm/Vienna_Cathedral/cloud3d.js",
+      "bytes": 555556
+    },
+    {
+      "path": "onedsfm/Vienna_Cathedral/pomvg_v220_auto/pca.png",
+      "bytes": 110301
+    },
+    {
+      "path": "onedsfm/Yorkminster/cloud3d.js",
+      "bytes": 553131
+    },
+    {
+      "path": "onedsfm/Yorkminster/pomvg_v220_auto/pca.png",
+      "bytes": 83846
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-02/cloud3d.js",
+      "bytes": 1561918
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-02/openmvg_rs_blind/pca.png",
+      "bytes": 16356
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-02/openmvg_rs_calib/pca.png",
+      "bytes": 56508
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 41165
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 41078
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-03/cloud3d.js",
+      "bytes": 1418024
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-03/openmvg_rs_blind/pca.png",
+      "bytes": 24716
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-03/openmvg_rs_calib/pca.png",
+      "bytes": 55317
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-03/pomvg_v220_blind_auto/pca.png",
+      "bytes": 39284
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-03/pomvg_v220_calib_auto/pca.png",
+      "bytes": 39210
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-04/cloud3d.js",
+      "bytes": 1161291
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-04/openmvg_rs_blind/pca.png",
+      "bytes": 22080
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-04/openmvg_rs_calib/pca.png",
+      "bytes": 47456
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-04/pomvg_v220_blind_auto/pca.png",
+      "bytes": 39920
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-04/pomvg_v220_calib_auto/pca.png",
+      "bytes": 39983
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-05/cloud3d.js",
+      "bytes": 1088877
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-05/openmvg_rs_calib/pca.png",
+      "bytes": 47892
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-05/pomvg_v220_blind_auto/pca.png",
+      "bytes": 38082
+    },
+    {
+      "path": "oxford_spires/2024-03-12-keble-college-05/pomvg_v220_calib_auto/pca.png",
+      "bytes": 38000
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-01/cloud3d.js",
+      "bytes": 840607
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-01/openmvg_rs_blind/pca.png",
+      "bytes": 19705
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-01/openmvg_rs_calib/pca.png",
+      "bytes": 26421
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-01/pomvg_v220_blind_auto/pca.png",
+      "bytes": 37302
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-01/pomvg_v220_calib_auto/pca.png",
+      "bytes": 38065
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-02/cloud3d.js",
+      "bytes": 892155
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-02/openmvg_rs_blind/pca.png",
+      "bytes": 18833
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-02/openmvg_rs_calib/pca.png",
+      "bytes": 48336
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 30706
+    },
+    {
+      "path": "oxford_spires/2024-03-13-observatory-quarter-02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 33991
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-01/cloud3d.js",
+      "bytes": 784064
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-01/openmvg_rs_blind/pca.png",
+      "bytes": 16161
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-01/openmvg_rs_calib/pca.png",
+      "bytes": 32773
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-01/pomvg_v220_blind_auto/pca.png",
+      "bytes": 27760
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-01/pomvg_v220_calib_auto/pca.png",
+      "bytes": 27867
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-02/cloud3d.js",
+      "bytes": 823723
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-02/openmvg_rs_calib/pca.png",
+      "bytes": 36368
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 32805
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 34921
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-05/cloud3d.js",
+      "bytes": 894662
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-05/openmvg_rs_calib/pca.png",
+      "bytes": 39207
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-05/pomvg_v220_blind_auto/pca.png",
+      "bytes": 42448
+    },
+    {
+      "path": "oxford_spires/2024-03-14-blenheim-palace-05/pomvg_v220_calib_auto/pca.png",
+      "bytes": 42395
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-02/cloud3d.js",
+      "bytes": 398957
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-02/openmvg_rs_blind/pca.png",
+      "bytes": 7582
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-02/openmvg_rs_calib/pca.png",
+      "bytes": 7816
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 16989
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 17005
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-03/cloud3d.js",
+      "bytes": 942147
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-03/openmvg_rs_blind/pca.png",
+      "bytes": 18167
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-03/openmvg_rs_calib/pca.png",
+      "bytes": 28650
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-03/pomvg_v220_blind_auto/pca.png",
+      "bytes": 38959
+    },
+    {
+      "path": "oxford_spires/2024-03-18-christ-church-03/pomvg_v220_calib_auto/pca.png",
+      "bytes": 38812
+    },
+    {
+      "path": "oxford_spires/2024-03-20-christ-church-05/cloud3d.js",
+      "bytes": 194742
+    },
+    {
+      "path": "oxford_spires/2024-03-20-christ-church-05/openmvg_rs_calib/pca.png",
+      "bytes": 16385
+    },
+    {
+      "path": "oxford_spires/2024-03-20-christ-church-05/pomvg_v220_blind_auto/pca.png",
+      "bytes": 15746
+    },
+    {
+      "path": "oxford_spires/2024-03-20-christ-church-05/pomvg_v220_calib_auto/pca.png",
+      "bytes": 15760
+    },
+    {
+      "path": "oxford_spires/2024-05-20-bodleian-library-02/cloud3d.js",
+      "bytes": 442268
+    },
+    {
+      "path": "oxford_spires/2024-05-20-bodleian-library-02/openmvg_rs_blind/pca.png",
+      "bytes": 11767
+    },
+    {
+      "path": "oxford_spires/2024-05-20-bodleian-library-02/openmvg_rs_calib/pca.png",
+      "bytes": 17393
+    },
+    {
+      "path": "oxford_spires/2024-05-20-bodleian-library-02/pomvg_v220_blind_auto/pca.png",
+      "bytes": 22779
+    },
+    {
+      "path": "oxford_spires/2024-05-20-bodleian-library-02/pomvg_v220_calib_auto/pca.png",
+      "bytes": 22940
+    },
+    {
+      "path": "strecha/Herz-Jesus-P25/cloud3d.js",
+      "bytes": 1350204
+    },
+    {
+      "path": "strecha/Herz-Jesus-P25/openmvg_rs_calib/pca.png",
+      "bytes": 107513
+    },
+    {
+      "path": "strecha/Herz-Jesus-P25/pomvg_v220_blind_auto/pca.png",
+      "bytes": 158807
+    },
+    {
+      "path": "strecha/Herz-Jesus-P25/pomvg_v220_calib_auto/pca.png",
+      "bytes": 158768
+    },
+    {
+      "path": "strecha/Herz-Jesus-P8/cloud3d.js",
+      "bytes": 779043
+    },
+    {
+      "path": "strecha/Herz-Jesus-P8/openmvg_rs_blind/pca.png",
+      "bytes": 56404
+    },
+    {
+      "path": "strecha/Herz-Jesus-P8/openmvg_rs_calib/pca.png",
+      "bytes": 57369
+    },
+    {
+      "path": "strecha/Herz-Jesus-P8/pomvg_v220_blind_auto/pca.png",
+      "bytes": 116762
+    },
+    {
+      "path": "strecha/Herz-Jesus-P8/pomvg_v220_calib_auto/pca.png",
+      "bytes": 116719
+    },
+    {
+      "path": "strecha/castle-P19/cloud3d.js",
+      "bytes": 748735
+    },
+    {
+      "path": "strecha/castle-P19/openmvg_rs_calib/pca.png",
+      "bytes": 50171
+    },
+    {
+      "path": "strecha/castle-P19/pomvg_v220_blind_auto/pca.png",
+      "bytes": 81735
+    },
+    {
+      "path": "strecha/castle-P19/pomvg_v220_calib_auto/pca.png",
+      "bytes": 81745
+    },
+    {
+      "path": "strecha/castle-P30/cloud3d.js",
+      "bytes": 1388458
+    },
+    {
+      "path": "strecha/castle-P30/openmvg_rs_blind/pca.png",
+      "bytes": 61490
+    },
+    {
+      "path": "strecha/castle-P30/openmvg_rs_calib/pca.png",
+      "bytes": 81150
+    },
+    {
+      "path": "strecha/castle-P30/pomvg_v220_blind_auto/pca.png",
+      "bytes": 113977
+    },
+    {
+      "path": "strecha/castle-P30/pomvg_v220_calib_auto/pca.png",
+      "bytes": 114318
+    },
+    {
+      "path": "strecha/entry-P10/cloud3d.js",
+      "bytes": 556929
+    },
+    {
+      "path": "strecha/entry-P10/openmvg_rs_calib/pca.png",
+      "bytes": 59650
+    },
+    {
+      "path": "strecha/entry-P10/pomvg_v220_blind_auto/pca.png",
+      "bytes": 84841
+    },
+    {
+      "path": "strecha/entry-P10/pomvg_v220_calib_auto/pca.png",
+      "bytes": 84900
+    },
+    {
+      "path": "strecha/fountain-P11/cloud3d.js",
+      "bytes": 1298759
+    },
+    {
+      "path": "strecha/fountain-P11/openmvg_rs_blind/pca.png",
+      "bytes": 62679
+    },
+    {
+      "path": "strecha/fountain-P11/openmvg_rs_calib/pca.png",
+      "bytes": 73941
+    },
+    {
+      "path": "strecha/fountain-P11/pomvg_v220_blind_auto/pca.png",
+      "bytes": 143054
+    },
+    {
+      "path": "strecha/fountain-P11/pomvg_v220_calib_auto/pca.png",
+      "bytes": 143107
+    },
+    {
+      "path": "tum_dynamic/walking_halfsphere/cloud3d.js",
+      "bytes": 145818
+    },
+    {
+      "path": "tum_dynamic/walking_halfsphere/openmvg_rs_calib/pca.png",
+      "bytes": 9760
+    },
+    {
+      "path": "tum_dynamic/walking_halfsphere/pomvg_v220_blind_auto/pca.png",
+      "bytes": 23165
+    },
+    {
+      "path": "tum_dynamic/walking_halfsphere/pomvg_v220_calib_auto/pca.png",
+      "bytes": 22649
+    },
+    {
+      "path": "tum_dynamic/walking_rpy/cloud3d.js",
+      "bytes": 74133
+    },
+    {
+      "path": "tum_dynamic/walking_rpy/pomvg_v220_blind_auto/pca.png",
+      "bytes": 16285
+    },
+    {
+      "path": "tum_dynamic/walking_rpy/pomvg_v220_calib_auto/pca.png",
+      "bytes": 17243
+    },
+    {
+      "path": "tum_dynamic/walking_static/cloud3d.js",
+      "bytes": 8143
+    },
+    {
+      "path": "tum_dynamic/walking_static/pomvg_v220_blind_auto/pca.png",
+      "bytes": 2412
+    },
+    {
+      "path": "tum_dynamic/walking_static/pomvg_v220_calib_auto/pca.png",
+      "bytes": 2487
+    },
+    {
+      "path": "tum_dynamic/walking_xyz/cloud3d.js",
+      "bytes": 131795
+    },
+    {
+      "path": "tum_dynamic/walking_xyz/openmvg_rs_calib/pca.png",
+      "bytes": 9143
+    },
+    {
+      "path": "tum_dynamic/walking_xyz/pomvg_v220_blind_auto/pca.png",
+      "bytes": 21142
+    },
+    {
+      "path": "tum_dynamic/walking_xyz/pomvg_v220_calib_auto/pca.png",
+      "bytes": 21109
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "round_church",
+  "arm": "blind",
+  "input_views": 92,
+  "registered_views": 92,
+  "raw_keypoints_total": 434378,
+  "verified_pairs": 3282,
+  "tracks_total": 37125,
+  "multiview_tracks_ge3": 19867,
+  "triangulated_points_3d": 26496
+}

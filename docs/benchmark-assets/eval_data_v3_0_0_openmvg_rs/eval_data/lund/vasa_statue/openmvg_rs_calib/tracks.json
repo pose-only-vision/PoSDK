@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "vasa_statue",
+  "arm": "calib",
+  "input_views": 18,
+  "registered_views": 18,
+  "raw_keypoints_total": 64789,
+  "verified_pairs": 150,
+  "tracks_total": 11533,
+  "multiview_tracks_ge3": 6077,
+  "triangulated_points_3d": 9029
+}

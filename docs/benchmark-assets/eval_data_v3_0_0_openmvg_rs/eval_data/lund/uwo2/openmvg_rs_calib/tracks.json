@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "lund",
+  "scene": "uwo2",
+  "arm": "calib",
+  "input_views": 692,
+  "registered_views": 692,
+  "raw_keypoints_total": 3329939,
+  "verified_pairs": 37279,
+  "tracks_total": 306603,
+  "multiview_tracks_ge3": 130817,
+  "triangulated_points_3d": 185326
+}

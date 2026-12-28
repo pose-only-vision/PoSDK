@@ -1,0 +1,13 @@
+{
+  "schema": "posdk.tracks_summary.v1",
+  "dataset": "mipnerf360",
+  "scene": "flowers",
+  "arm": "calib",
+  "input_views": 173,
+  "registered_views": 173,
+  "raw_keypoints_total": 746997,
+  "verified_pairs": 1878,
+  "tracks_total": 68045,
+  "multiview_tracks_ge3": 18844,
+  "triangulated_points_3d": 46901
+}
